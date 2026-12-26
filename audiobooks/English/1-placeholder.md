@@ -1,1 +1,1 @@
-This folder is for English-only files.
+This folder is for English files only.
