@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Starter Villain",
+    "author": "John Scalzi",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Charlie": 2.5,
+    "Fitzer": 2.5,
+    "Jake": 2.5,
+    "Baldwin": 2.5,
+    "Mathilde": 2.5,
+    "Hera": 2.5,
+    "Persephone": 2.5,
+    "Toby": 2.5,
+    "Morrison": 2.5,
+    "Lombardo": 2.5,
+    "Anton": 2.5,
+    "LaGuardia": 2.5,
+    "Volcano": 2.5,
+    "Lombardy": 2.5,
+    "Chicago": 2.5,
+    "Hoffman": 2.5,
+    "Estates": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Sleeping Beauties",
+    "author": "Stephen King",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Clint": 2.5,
+    "Norcross": 2.5,
+    "Lila": 2.5,
+    "Evie": 2.5,
+    "Frank": 2.5,
+    "Geary": 2.5,
+    "Elaine": 2.5,
+    "Michaela": 2.5,
+    "Don": 2.5,
+    "Peters": 2.5,
+    "Dooling": 2.5,
+    "Appalachia": 2.5,
+    "Aurora": 2.5
+  },
+  "replacements": {}
+}

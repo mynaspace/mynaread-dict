@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Cloud Cuckoo Land",
+    "author": "Anthony Doerr",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Anna": 2.5,
+    "Omeir": 2.5,
+    "Zeno": 2.5,
+    "Ninis": 2.5,
+    "Seymour": 2.5,
+    "Konstance": 2.5,
+    "Marian": 2.5,
+    "Sybil": 2.5,
+    "Aethon": 2.5,
+    "Antonius": 2.5,
+    "Diogenes": 2.5,
+    "Argos": 2.5,
+    "Constantinople": 2.5,
+    "Lakeport": 2.5,
+    "Idaho": 2.5,
+    "Rex": 2.5,
+    "Trustyfriend": 2.5,
+    "Atlas": 2.5,
+    "Aristophanes": 2.5,
+    "Ottoman": 2.5,
+    "Mehmed": 2.5
+  },
+  "replacements": {}
+}

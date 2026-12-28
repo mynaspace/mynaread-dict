@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "title": "Pachinko",
+    "author": "Min Jin Lee",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Sunja": 2.5,
+    "Hoonie": 2.5,
+    "Yangjin": 2.5,
+    "Koh": 2.5,
+    "Hansu": 2.5,
+    "Baek": 2.5,
+    "Isak": 2.5,
+    "Noa": 2.5,
+    "Mozasu": 2.5,
+    "Solomon": 2.5,
+    "Kyunghee": 2.5,
+    "Yoseb": 2.5,
+    "Yumi": 2.5,
+    "Etsuko": 2.5,
+    "Hana": 2.5,
+    "Phoebe": 2.5,
+    "Kato": 2.5,
+    "Goro": 2.5,
+    "Yeongdo": 2.5,
+    "Busan": 2.5,
+    "Osaka": 2.5,
+    "Ikaino": 2.5,
+    "Tokyo": 2.5,
+    "Zainichi": 2.5,
+    "Pachinko": 2.5,
+    "kimchi": 2.5,
+    "ajumma": 2.5
+  },
+  "replacements": {}
+}

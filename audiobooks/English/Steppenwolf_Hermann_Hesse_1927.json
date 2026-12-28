@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "Steppenwolf",
+    "author": "Hermann Hesse",
+    "publication_year": "1927",
+    "language": "en"
+  },
+  "hotwords": {
+    "Harry": 2.5,
+    "Haller": 2.5,
+    "Hermine": 2.5,
+    "Pablo": 2.5,
+    "Maria": 2.5,
+    "Goethe": 2.5,
+    "Mozart": 2.5,
+    "Steppenwolf": 2.5
+  },
+  "replacements": {}
+}

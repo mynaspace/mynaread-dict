@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "Blaze",
+    "author": "Stephen King",
+    "publication_year": "2007",
+    "language": "en"
+  },
+  "hotwords": {
+    "Clayton": 2.5,
+    "Blaisdell": 2.5,
+    "Blaze": 2.5,
+    "George": 2.5,
+    "Rackley": 2.5,
+    "Joe": 2.5,
+    "Gerard": 2.5,
+    "Derry": 2.5,
+    "Hetton": 2.5
+  },
+  "replacements": {}
+}

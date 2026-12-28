@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "title": "The Winternight Trilogy",
+    "author": "Katherine Arden",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Vasya": 2.5,
+    "Vasilisa": 2.5,
+    "Petrovna": 2.5,
+    "Morozko": 2.5,
+    "Solovey": 2.5,
+    "Pyotr": 2.5,
+    "Vladimirovich": 2.5,
+    "Alyosha": 2.5,
+    "Sasha": 2.5,
+    "Olga": 2.5,
+    "Irina": 2.5,
+    "Anna": 2.5,
+    "Ivanovna": 2.5,
+    "Konstantin": 2.5,
+    "Nikonovich": 2.5,
+    "Dmitrii": 2.5,
+    "Ivanovich": 2.5,
+    "Medved": 2.5,
+    "Lesnoi": 2.5,
+    "leshy": 2.5,
+    "domovoi": 2.5,
+    "rusalka": 2.5,
+    "vazila": 2.5,
+    "bannik": 2.5,
+    "chyert": 2.5,
+    "Lesnaya": 2.5,
+    "Zemlya": 2.5,
+    "Moscow": 2.5,
+    "Rus": 2.5,
+    "Tatar": 2.5,
+    "Kasyan": 2.5,
+    "Polunochnitsa": 2.5
+  },
+  "replacements": {}
+}

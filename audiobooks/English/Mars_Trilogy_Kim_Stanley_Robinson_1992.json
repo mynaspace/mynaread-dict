@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "title": "Mars Trilogy",
+    "author": "Kim Stanley Robinson",
+    "publication_year": "1992",
+    "language": "en"
+  },
+  "hotwords": {
+    "John": 2.5,
+    "Boone": 2.5,
+    "Frank": 2.5,
+    "Chalmers": 2.5,
+    "Maya": 2.5,
+    "Toitovna": 2.5,
+    "Sax": 2.5,
+    "Russell": 2.5,
+    "Ann": 2.5,
+    "Clayborne": 2.5,
+    "Hiroko": 2.5,
+    "Ai": 2.5,
+    "Nadia": 2.5,
+    "Chernyshevsky": 2.5,
+    "Arkady": 2.5,
+    "Bogdanov": 2.5,
+    "Michel": 2.5,
+    "Duval": 2.5,
+    "Phyllis": 2.5,
+    "Boyle": 2.5,
+    "Nirgal": 2.5,
+    "Coyote": 2.5,
+    "Desmond": 2.5,
+    "Olympus": 2.5,
+    "Mons": 2.5,
+    "Tharsis": 2.5,
+    "Areology": 2.5,
+    "bogdanovist": 2.5,
+    "terraforming": 2.5,
+    "Underhill": 2.5,
+    "Sabishii": 2.5,
+    "Zygote": 2.5
+  },
+  "replacements": {}
+}

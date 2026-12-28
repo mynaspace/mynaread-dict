@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Forever War",
+    "author": "Joe Haldeman",
+    "publication_year": "1974",
+    "language": "en"
+  },
+  "hotwords": {
+    "William": 2.5,
+    "Mandella": 2.5,
+    "Marygay": 2.5,
+    "Potter": 2.5,
+    "Stargate": 2.5,
+    "Taurans": 2.5,
+    "Aleph": 2.5,
+    "Yod": 2.5,
+    "Charon": 2.5,
+    "UNEF": 2.5,
+    "collapsar": 2.5,
+    "time-dilation": 2.5
+  },
+  "replacements": {}
+}

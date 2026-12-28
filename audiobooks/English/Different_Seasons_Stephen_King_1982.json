@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Different Seasons",
+    "author": "Stephen King",
+    "publication_year": "1982",
+    "language": "en"
+  },
+  "hotwords": {
+    "Andy": 2.5,
+    "Dufresne": 2.5,
+    "Shawshank": 2.5,
+    "Todd": 2.5,
+    "Bowden": 2.5,
+    "Arthur": 2.5,
+    "Denker": 2.5,
+    "Dussander": 2.5,
+    "Gordie": 2.5,
+    "Lachance": 2.5,
+    "Chris": 2.5,
+    "Chambers": 2.5,
+    "Teddy": 2.5,
+    "Duchamp": 2.5,
+    "Vern": 2.5,
+    "Tessio": 2.5,
+    "Ace": 2.5,
+    "Merrill": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "title": "Remembrance of Earth's Past",
+    "author": "Cixin Liu",
+    "publication_year": "2008",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ye": 2.5,
+    "Wenjie": 2.5,
+    "Wang": 2.5,
+    "Miao": 2.5,
+    "Shi": 2.5,
+    "Qiang": 2.5,
+    "Da": 2.5,
+    "Luo": 2.5,
+    "Ji": 2.5,
+    "Cheng": 2.5,
+    "Xin": 2.5,
+    "Zhang": 2.5,
+    "Beihai": 2.5,
+    "Wade": 2.5,
+    "Thomas": 2.5,
+    "Yun": 2.5,
+    "Tianming": 2.5,
+    "Sophon": 2.5,
+    "Trisolaris": 2.5,
+    "Trisolarans": 2.5,
+    "Wallfacer": 2.5,
+    "Wallbreaker": 2.5,
+    "ETO": 2.5,
+    "Swordholder": 2.5,
+    "Curvature": 2.5,
+    "Australia": 2.5
+  },
+  "replacements": {}
+}

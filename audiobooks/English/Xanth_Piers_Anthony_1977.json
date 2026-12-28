@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Xanth",
+    "author": "Piers Anthony",
+    "publication_year": "1977",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bink": 2.5,
+    "Chameleon": 2.5,
+    "Trent": 2.5,
+    "Iris": 2.5,
+    "Humfrey": 2.5,
+    "Goody": 2.5,
+    "Crombie": 2.5,
+    "Dor": 2.5,
+    "Irene": 2.5,
+    "Che": 2.5,
+    "Grundy": 2.5,
+    "Xanth": 2.5,
+    "Mundania": 2.5,
+    "Roogna": 2.5,
+    "Wynne": 2.5,
+    "Fray": 2.5,
+    "Nada": 2.5,
+    "Naga": 2.5,
+    "Ivy": 2.5,
+    "Grey": 2.5,
+    "Murphy": 2.5,
+    "Dolph": 2.5,
+    "Electra": 2.5,
+    "Nimby": 2.5
+  },
+  "replacements": {}
+}

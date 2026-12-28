@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "A Farewell to Arms",
+    "author": "Ernest Hemingway",
+    "publication_year": "1929",
+    "language": "en"
+  },
+  "hotwords": {
+    "Frederic": 2.5,
+    "Henry": 2.5,
+    "Catherine": 2.5,
+    "Barkley": 2.5,
+    "Rinaldi": 2.5,
+    "Ferguson": 2.5,
+    "Helen": 2.5,
+    "Greffi": 2.5,
+    "Simmons": 2.5,
+    "Bonello": 2.5,
+    "Piani": 2.5,
+    "Aymo": 2.5,
+    "Caporetto": 2.5,
+    "Gorizia": 2.5,
+    "Stresa": 2.5,
+    "Montreux": 2.5,
+    "Lausanne": 2.5
+  },
+  "replacements": {}
+}

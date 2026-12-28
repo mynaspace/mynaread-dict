@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Killing Commendatore",
+    "author": "Haruki Murakami",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Tomohiko": 2.5,
+    "Amada": 2.5,
+    "Wataru": 2.5,
+    "Menshiki": 2.5,
+    "Mariye": 2.5,
+    "Akigawa": 2.5,
+    "Yuzu": 2.5,
+    "Masahiko": 2.5,
+    "Commendatore": 2.5,
+    "Don": 2.5,
+    "Giovanni": 2.5,
+    "Mozart": 2.5,
+    "Odawara": 2.5,
+    "Nihonga": 2.5
+  },
+  "replacements": {}
+}

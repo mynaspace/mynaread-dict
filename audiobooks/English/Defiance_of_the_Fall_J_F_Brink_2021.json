@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "title": "Defiance of the Fall",
+    "author": "J. F. Brink",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Zac": 2.5,
+    "Atwood": 2.5,
+    "Zachary": 2.5,
+    "Ogras": 2.5,
+    "Billy": 2.5,
+    "Thea": 2.5,
+    "Alek": 2.5,
+    "Hannah": 2.5,
+    "Kenna": 2.5,
+    "Joanna": 2.5,
+    "Dao": 2.5,
+    "E-Grade": 2.5,
+    "D-Grade": 2.5,
+    "C-Grade": 2.5,
+    "Zhix": 2.5,
+    "Dominators": 2.5,
+    "Orom": 2.5,
+    "Ultom": 2.5,
+    "Draugr": 2.5,
+    "Arcaz": 2.5,
+    "Alyn": 2.5,
+    "Catheya": 2.5,
+    "Iz": 2.5,
+    "Tayn": 2.5,
+    "Valkyrie": 2.5,
+    "Verun": 2.5,
+    "Cosmic": 2.5,
+    "multiverse": 2.5
+  },
+  "replacements": {}
+}

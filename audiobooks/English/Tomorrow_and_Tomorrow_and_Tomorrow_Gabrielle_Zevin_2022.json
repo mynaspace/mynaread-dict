@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "author": "Gabrielle Zevin",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Sam": 2.5,
+    "Masur": 2.5,
+    "Sadie": 2.5,
+    "Marx": 2.5,
+    "Watanabe": 2.5,
+    "Dov": 2.5,
+    "Mizrahi": 2.5,
+    "Ichigo": 2.5,
+    "Maplewood": 2.5,
+    "Emily": 2.5,
+    "Blaster": 2.5,
+    "Bongos": 2.5,
+    "Zoe": 2.5,
+    "Alice": 2.5,
+    "Simon": 2.5,
+    "Ant": 2.5,
+    "Harvard": 2.5,
+    "MIT": 2.5,
+    "Los": 2.5,
+    "Angeles": 2.5,
+    "Koreatown": 2.5,
+    "Kong": 2.5,
+    "Oregon": 2.5
+  },
+  "replacements": {}
+}

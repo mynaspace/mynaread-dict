@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Teixcalaan",
+    "author": "Arkady Martine",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Mahit": 2.5,
+    "Dzmare": 2.5,
+    "Adze": 2.5,
+    "Azalea": 2.5,
+    "Antidote": 2.5,
+    "Yskandr": 2.5,
+    "Aghavn": 2.5,
+    "Teixcalaan": 2.5,
+    "Teixcalaanli": 2.5,
+    "Lsel": 2.5,
+    "Imago": 2.5,
+    "imago-machine": 2.5,
+    "Cicada": 2.5,
+    "Larkspur": 2.5,
+    "Reed": 2.5,
+    "Nahuatl": 2.5,
+    "Yaotlek": 2.5,
+    "cloud-hook": 2.5,
+    "Katsen": 2.5,
+    "Hibiscus": 2.5
+  },
+  "replacements": {}
+}

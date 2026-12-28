@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Disgrace",
+    "author": "J. M. Coetzee",
+    "publication_year": "1999",
+    "language": "en"
+  },
+  "hotwords": {
+    "David": 2.5,
+    "Lurie": 2.5,
+    "Lucy": 2.5,
+    "Melanie": 2.5,
+    "Isaacs": 2.5,
+    "Petrus": 2.5,
+    "Bev": 2.5,
+    "Shaw": 2.5,
+    "Bill": 2.5,
+    "Rosalind": 2.5,
+    "Soraya": 2.5,
+    "Ettinger": 2.5,
+    "Pollux": 2.5,
+    "Kenton": 2.5,
+    "Salem": 2.5,
+    "Grahamstown": 2.5,
+    "Byron": 2.5
+  },
+  "replacements": {}
+}

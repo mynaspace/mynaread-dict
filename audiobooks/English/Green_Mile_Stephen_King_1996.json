@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Green Mile",
+    "author": "Stephen King",
+    "publication_year": "1996",
+    "language": "en"
+  },
+  "hotwords": {
+    "Paul": 2.5,
+    "Edgecomb": 2.5,
+    "John": 2.5,
+    "Coffey": 2.5,
+    "Brutus": 2.5,
+    "Howell": 2.5,
+    "Percy": 2.5,
+    "Wetmore": 2.5,
+    "Eduard": 2.5,
+    "Delacroix": 2.5,
+    "Jingles": 2.5,
+    "William": 2.5,
+    "Wharton": 2.5,
+    "Hal": 2.5,
+    "Moores": 2.5,
+    "Melinda": 2.5
+  },
+  "replacements": {}
+}

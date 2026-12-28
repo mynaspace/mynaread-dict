@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "It",
+    "author": "Stephen King",
+    "publication_year": "1986",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bill": 2.5,
+    "Denbrough": 2.5,
+    "Beverly": 2.5,
+    "Marsh": 2.5,
+    "Ben": 2.5,
+    "Hanscom": 2.5,
+    "Richie": 2.5,
+    "Tozier": 2.5,
+    "Eddie": 2.5,
+    "Kaspbrak": 2.5,
+    "Mike": 2.5,
+    "Hanlon": 2.5,
+    "Stan": 2.5,
+    "Uris": 2.5,
+    "Pennywise": 2.5,
+    "Georgie": 2.5,
+    "Henry": 2.5,
+    "Bowers": 2.5,
+    "Patrick": 2.5,
+    "Hockstetter": 2.5,
+    "Audra": 2.5,
+    "Tom": 2.5,
+    "Rogan": 2.5,
+    "Derry": 2.5,
+    "Barrens": 2.5,
+    "Neibolt": 2.5,
+    "Maturin": 2.5,
+    "Losers": 2.5,
+    "Chud": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Hard-Boiled Wonderland and the End of the World",
+    "author": "Haruki Murakami",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Calcutec": 2.5,
+    "Semiotec": 2.5,
+    "INKling": 2.5,
+    "INKlings": 2.5,
+    "Chubby": 2.5,
+    "Shuffling": 2.5,
+    "Dreamreader": 2.5,
+    "Turgenev": 2.5,
+    "Bob": 2.5,
+    "Dylan": 2.5,
+    "Lauren": 2.5,
+    "Bacall": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Gerald's Game",
+    "author": "Stephen King",
+    "publication_year": "1992",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jessie": 2.5,
+    "Burlingame": 2.5,
+    "Gerald": 2.5,
+    "Mahout": 2.5,
+    "Ruth": 2.5,
+    "Neary": 2.5,
+    "Raymond": 2.5,
+    "Joubert": 2.5,
+    "Kashwakamak": 2.5,
+    "handcuffs": 2.5
+  },
+  "replacements": {}
+}

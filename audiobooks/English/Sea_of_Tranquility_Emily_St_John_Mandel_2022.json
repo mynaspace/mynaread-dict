@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Sea of Tranquility",
+    "author": "Emily St. John Mandel",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Edwin": 2.5,
+    "Andrew": 2.5,
+    "Mirella": 2.5,
+    "Olive": 2.5,
+    "Llewellyn": 2.5,
+    "Gaspery-Jacques": 2.5,
+    "Roberts": 2.5,
+    "Zoey": 2.5,
+    "Vincent": 2.5,
+    "Cai": 2.5,
+    "Caiette": 2.5,
+    "Vancouver": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "title": "Vampire Academy",
+    "author": "Richelle Mead",
+    "publication_year": "2007",
+    "language": "en"
+  },
+  "hotwords": {
+    "Rose": 2.5,
+    "Hathaway": 2.5,
+    "Lissa": 2.5,
+    "Dragomir": 2.5,
+    "Dimitri": 2.5,
+    "Belikov": 2.5,
+    "Christian": 2.5,
+    "Ozera": 2.5,
+    "Adrian": 2.5,
+    "Ivashkov": 2.5,
+    "Mia": 2.5,
+    "Rinaldi": 2.5,
+    "Mason": 2.5,
+    "Ashford": 2.5,
+    "Victor": 2.5,
+    "Dashkov": 2.5,
+    "Natalie": 2.5,
+    "Kirova": 2.5,
+    "Moroi": 2.5,
+    "Dhampir": 2.5,
+    "Strigoi": 2.5,
+    "Vladimir": 2.5,
+    "Alchemists": 2.5,
+    "Compulsion": 2.5,
+    "Tasha": 2.5,
+    "Abe": 2.5,
+    "Mazur": 2.5,
+    "Sydney": 2.5,
+    "Sage": 2.5,
+    "Jill": 2.5
+  },
+  "replacements": {}
+}

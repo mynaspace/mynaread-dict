@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "After the Quake",
+    "author": "Haruki Murakami",
+    "publication_year": "2000",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kobe": 2.5,
+    "Komura": 2.5,
+    "Satsuki": 2.5,
+    "Kushiro": 2.5,
+    "Shimao": 2.5,
+    "Junpei": 2.5,
+    "Sayoko": 2.5,
+    "Sala": 2.5,
+    "Takatsuki": 2.5,
+    "Miyake": 2.5,
+    "Katagiri": 2.5,
+    "Tokyo": 2.5,
+    "UFO": 2.5,
+    "God": 2.5
+  },
+  "replacements": {}
+}

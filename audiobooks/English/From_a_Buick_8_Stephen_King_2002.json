@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "From a Buick 8",
+    "author": "Stephen King",
+    "publication_year": "2002",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ned": 2.5,
+    "Wilcox": 2.5,
+    "Curtis": 2.5,
+    "Sandy": 2.5,
+    "Dearborn": 2.5,
+    "Arnie": 2.5,
+    "Arlene": 2.5,
+    "Eddie": 2.5,
+    "Huddie": 2.5,
+    "Brad": 2.5,
+    "Dresden": 2.5,
+    "Shirley": 2.5,
+    "Patsch": 2.5,
+    "Buick": 2.5,
+    "Roadmaster": 2.5,
+    "Troop": 2.5
+  },
+  "replacements": {}
+}

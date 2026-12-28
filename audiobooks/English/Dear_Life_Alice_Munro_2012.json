@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Dear Life",
+    "author": "Alice Munro",
+    "publication_year": "2012",
+    "language": "en"
+  },
+  "hotwords": {
+    "Wingham": 2.5,
+    "Huron": 2.5,
+    "Greta": 2.5,
+    "Katy": 2.5,
+    "Katrina": 2.5,
+    "Sadie": 2.5,
+    "Amundsen": 2.5,
+    "Mary": 2.5,
+    "Vivien": 2.5,
+    "Alfrida": 2.5,
+    "Dolly": 2.5,
+    "Franklin": 2.5,
+    "Gwen": 2.5
+  },
+  "replacements": {}
+}

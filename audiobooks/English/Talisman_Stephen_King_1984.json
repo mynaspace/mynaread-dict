@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "The Talisman",
+    "author": "Stephen King",
+    "publication_year": "1984",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jack": 2.5,
+    "Sawyer": 2.5,
+    "Wolf": 2.5,
+    "Speedy": 2.5,
+    "Parker": 2.5,
+    "Richard": 2.5,
+    "Sloat": 2.5,
+    "Morgan": 2.5,
+    "Osmond": 2.5,
+    "Lily": 2.5,
+    "Cavanaugh": 2.5,
+    "Lester": 2.5,
+    "Territories": 2.5,
+    "Twinners": 2.5,
+    "Talisman": 2.5,
+    "Alhambra": 2.5,
+    "Agincourt": 2.5,
+    "Munshun": 2.5,
+    "Charles": 2.5,
+    "Burnside": 2.5,
+    "Wendell": 2.5,
+    "Judy": 2.5,
+    "Marshall": 2.5,
+    "Henry": 2.5,
+    "Leyden": 2.5,
+    "Dale": 2.5,
+    "Gilbertson": 2.5,
+    "French": 2.5,
+    "Landing": 2.5
+  },
+  "replacements": {}
+}

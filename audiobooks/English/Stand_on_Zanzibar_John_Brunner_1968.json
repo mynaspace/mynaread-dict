@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Stand on Zanzibar",
+    "author": "John Brunner",
+    "publication_year": "1968",
+    "language": "en"
+  },
+  "hotwords": {
+    "Norman": 2.5,
+    "Niblock": 2.5,
+    "Donald": 2.5,
+    "Hogan": 2.5,
+    "Chad": 2.5,
+    "Mulligan": 2.5,
+    "Shalmaneser": 2.5,
+    "Yatakang": 2.5,
+    "Beninia": 2.5,
+    "Sugaiguntung": 2.5,
+    "Zad": 2.5,
+    "Obomi": 2.5,
+    "Poppy": 2.5,
+    "Shelton": 2.5,
+    "Elihu": 2.5,
+    "Masters": 2.5,
+    "shiggy": 2.5
+  },
+  "replacements": {}
+}

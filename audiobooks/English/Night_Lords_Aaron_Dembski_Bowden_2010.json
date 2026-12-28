@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "title": "Night Lords",
+    "author": "Aaron Dembski-Bowden",
+    "publication_year": "2010",
+    "language": "en"
+  },
+  "hotwords": {
+    "Talos": 2.5,
+    "Valcoran": 2.5,
+    "Xarl": 2.5,
+    "Cyrion": 2.5,
+    "Uzas": 2.5,
+    "Mercutian": 2.5,
+    "Variel": 2.5,
+    "Malcharion": 2.5,
+    "Vandred": 2.5,
+    "Exalted": 2.5,
+    "Ruven": 2.5,
+    "Septimus": 2.5,
+    "Octavia": 2.5,
+    "Maruc": 2.5,
+    "Deltrian": 2.5,
+    "Abaddon": 2.5,
+    "Huron": 2.5,
+    "Blackheart": 2.5,
+    "Konrad": 2.5,
+    "Curze": 2.5,
+    "Nostramo": 2.5,
+    "Tsagualsa": 2.5,
+    "Covenant": 2.5,
+    "Aurum": 2.5,
+    "Astartes": 2.5,
+    "Atramentar": 2.5,
+    "Raptors": 2.5,
+    "Astronomican": 2.5,
+    "Apothecary": 2.5,
+    "Techmarine": 2.5,
+    "Nostraman": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Great Alone",
+    "author": "Kristin Hannah",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Leni": 2.5,
+    "Allbright": 2.5,
+    "Cora": 2.5,
+    "Ernt": 2.5,
+    "Matthew": 2.5,
+    "Walker": 2.5,
+    "Tom": 2.5,
+    "Marge": 2.5,
+    "Thelma": 2.5,
+    "Natalie": 2.5,
+    "Kaneq": 2.5,
+    "Homer": 2.5,
+    "Alaska": 2.5,
+    "Kenai": 2.5,
+    "Vietnam": 2.5,
+    "POW": 2.5
+  },
+  "replacements": {}
+}

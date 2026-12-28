@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Skeleton Crew",
+    "author": "Stephen King",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "David": 2.5,
+    "Drayton": 2.5,
+    "Billy": 2.5,
+    "Carmody": 2.5,
+    "Ollie": 2.5,
+    "Weeks": 2.5,
+    "Arrowhead": 2.5,
+    "Jaunt": 2.5,
+    "Ricky": 2.5,
+    "Oates": 2.5,
+    "Survivor": 2.5,
+    "Richard": 2.5,
+    "Pine": 2.5,
+    "Nona": 2.5,
+    "Gramma": 2.5
+  },
+  "replacements": {}
+}

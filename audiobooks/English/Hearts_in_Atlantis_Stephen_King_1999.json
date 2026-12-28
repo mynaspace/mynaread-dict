@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Hearts in Atlantis",
+    "author": "Stephen King",
+    "publication_year": "1999",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ted": 2.5,
+    "Brautigan": 2.5,
+    "Bobby": 2.5,
+    "Garfield": 2.5,
+    "Carol": 2.5,
+    "Gerber": 2.5,
+    "John": 2.5,
+    "Sullivan": 2.5,
+    "Sully": 2.5,
+    "Pete": 2.5,
+    "Riley": 2.5,
+    "Diehl": 2.5,
+    "Harwich": 2.5
+  },
+  "replacements": {}
+}

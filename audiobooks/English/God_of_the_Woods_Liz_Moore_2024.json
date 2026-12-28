@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "The God of the Woods",
+    "author": "Liz Moore",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Barbara": 2.5,
+    "Laar": 2.5,
+    "Peter": 2.5,
+    "Alice": 2.5,
+    "Judyta": 2.5,
+    "Luptack": 2.5,
+    "T.J": 2.5,
+    "Hewitt": 2.5,
+    "Louise": 2.5,
+    "Donnadieu": 2.5,
+    "Tracy": 2.5,
+    "Jacob": 2.5,
+    "Sluiter": 2.5,
+    "Vic": 2.5,
+    "Carl": 2.5,
+    "Stoddard": 2.5,
+    "John": 2.5,
+    "Paul": 2.5,
+    "McLellan": 2.5,
+    "Emerson": 2.5,
+    "Shattuck": 2.5,
+    "Adirondacks": 2.5,
+    "Self-Reliance": 2.5
+  },
+  "replacements": {}
+}

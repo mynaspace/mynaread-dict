@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Doctor Zhivago",
+    "author": "Boris Pasternak",
+    "publication_year": "1957",
+    "language": "en"
+  },
+  "hotwords": {
+    "Yuri": 2.5,
+    "Zhivago": 2.5,
+    "Lara": 2.5,
+    "Antipova": 2.5,
+    "Tonya": 2.5,
+    "Gromeko": 2.5,
+    "Pasha": 2.5,
+    "Antipov": 2.5,
+    "Strelnikov": 2.5,
+    "Viktor": 2.5,
+    "Komarovsky": 2.5,
+    "Misha": 2.5,
+    "Gordon": 2.5,
+    "Nika": 2.5,
+    "Dudorov": 2.5,
+    "Evgraf": 2.5,
+    "Sima": 2.5,
+    "Tuntseva": 2.5,
+    "Samdevyatov": 2.5,
+    "Varykino": 2.5,
+    "Yuryatin": 2.5,
+    "Melyuzeyevo": 2.5
+  },
+  "replacements": {}
+}

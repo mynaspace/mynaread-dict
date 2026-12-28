@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "The Dead Zone",
+    "author": "Stephen King",
+    "publication_year": "1979",
+    "language": "en"
+  },
+  "hotwords": {
+    "Johnny": 2.5,
+    "Smith": 2.5,
+    "Sarah": 2.5,
+    "Bracknell": 2.5,
+    "Greg": 2.5,
+    "Stillson": 2.5,
+    "Sam": 2.5,
+    "Weizak": 2.5,
+    "Bannerman": 2.5,
+    "Frank": 2.5,
+    "Dodd": 2.5,
+    "Vera": 2.5,
+    "Herb": 2.5,
+    "Chuck": 2.5,
+    "Chatsworth": 2.5,
+    "Cleaves": 2.5,
+    "Mills": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

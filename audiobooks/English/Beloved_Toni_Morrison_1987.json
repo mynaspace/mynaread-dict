@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "publication_year": "1987",
+    "language": "en"
+  },
+  "hotwords": {
+    "Sethe": 2.5,
+    "Denver": 2.5,
+    "Beloved": 2.5,
+    "Paul": 2.5,
+    "Baby": 2.5,
+    "Suggs": 2.5,
+    "Stamp": 2.5,
+    "Paid": 2.5,
+    "Halle": 2.5,
+    "Sixo": 2.5,
+    "Schoolteacher": 2.5,
+    "Bodwin": 2.5,
+    "Garner": 2.5,
+    "Amy": 2.5,
+    "Cincinnati": 2.5,
+    "Bluestone": 2.5,
+    "rememory": 2.5
+  },
+  "replacements": {}
+}

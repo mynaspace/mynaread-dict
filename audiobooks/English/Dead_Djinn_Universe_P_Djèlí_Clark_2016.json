@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Dead Djinn Universe",
+    "author": "P. Djèlí Clark",
+    "publication_year": "2016",
+    "language": "en"
+  },
+  "hotwords": {
+    "Fatma": 2.5,
+    "el-Sha'arawi": 2.5,
+    "Hadia": 2.5,
+    "Abdel": 2.5,
+    "Hafez": 2.5,
+    "Siti": 2.5,
+    "Ahmad": 2.5,
+    "Amina": 2.5,
+    "al-Jahiz": 2.5,
+    "Alchemy": 2.5,
+    "Enchantments": 2.5,
+    "Djinn": 2.5,
+    "Marid": 2.5,
+    "Ifrit": 2.5,
+    "Ghul": 2.5,
+    "Khedivate": 2.5
+  },
+  "replacements": {}
+}

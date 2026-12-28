@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Station Eleven",
+    "author": "Emily St. John Mandel",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kirsten": 2.5,
+    "Raymonde": 2.5,
+    "Arthur": 2.5,
+    "Leander": 2.5,
+    "Miranda": 2.5,
+    "Carroll": 2.5,
+    "Clark": 2.5,
+    "Thompson": 2.5,
+    "Jeevan": 2.5,
+    "Chaudhary": 2.5,
+    "Tyler": 2.5,
+    "Elizabeth": 2.5,
+    "Colton": 2.5,
+    "August": 2.5,
+    "Dieter": 2.5,
+    "Alexandra": 2.5,
+    "Georgia": 2.5,
+    "Severn": 2.5,
+    "Deborah": 2.5,
+    "Luli": 2.5,
+    "Lear": 2.5,
+    "Toronto": 2.5
+  },
+  "replacements": {}
+}

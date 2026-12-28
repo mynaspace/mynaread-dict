@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Where Late the Sweet Birds Sang",
+    "author": "Kate Wilhelm",
+    "publication_year": "1976",
+    "language": "en"
+  },
+  "hotwords": {
+    "David": 2.5,
+    "Sumner": 2.5,
+    "Molly": 2.5,
+    "Mark": 2.5,
+    "Ben": 2.5,
+    "Walt": 2.5,
+    "Celia": 2.5,
+    "Barry": 2.5,
+    "Shenandoah": 2.5,
+    "Sumnerville": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "publication_year": "1942",
+    "language": "en"
+  },
+  "hotwords": {
+    "Meursault": 2.5,
+    "Marie": 2.5,
+    "Cardona": 2.5,
+    "Raymond": 2.5,
+    "Sintes": 2.5,
+    "Salamano": 2.5,
+    "Celeste": 2.5,
+    "Masson": 2.5,
+    "Perez": 2.5,
+    "Emmanuel": 2.5,
+    "Marengo": 2.5,
+    "Algiers": 2.5
+  },
+  "replacements": {}
+}

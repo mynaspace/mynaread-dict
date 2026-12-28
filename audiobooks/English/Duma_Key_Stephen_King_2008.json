@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Duma Key",
+    "author": "Stephen King",
+    "publication_year": "2008",
+    "language": "en"
+  },
+  "hotwords": {
+    "Edgar": 2.5,
+    "Freemantle": 2.5,
+    "Jerome": 2.5,
+    "Wireman": 2.5,
+    "Elizabeth": 2.5,
+    "Eastlake": 2.5,
+    "Ilse": 2.5,
+    "Pam": 2.5,
+    "Jack": 2.5,
+    "Cantori": 2.5,
+    "Kamen": 2.5,
+    "Perse": 2.5,
+    "Duma": 2.5,
+    "Sarasota": 2.5,
+    "Heron": 2.5,
+    "Roost": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "The Incandescent",
+    "author": "Emily Tesh",
+    "publication_year": "2025",
+    "language": "en"
+  },
+  "hotwords": {
+    "Saffy": 2.5,
+    "Walden": 2.5,
+    "Sapphire": 2.5,
+    "Laura": 2.5,
+    "Kenning": 2.5,
+    "Mark": 2.5,
+    "Daubery": 2.5,
+    "Chetwood": 2.5,
+    "Marshall": 2.5,
+    "Britain": 2.5
+  },
+  "replacements": {}
+}

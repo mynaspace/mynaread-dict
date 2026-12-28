@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "Sputnik Sweetheart",
+    "author": "Haruki Murakami",
+    "publication_year": "1999",
+    "language": "en"
+  },
+  "hotwords": {
+    "Sumire": 2.5,
+    "Miu": 2.5,
+    "Sputnik": 2.5,
+    "Laika": 2.5,
+    "Kerouac": 2.5,
+    "Ferris": 2.5,
+    "Greek": 2.5,
+    "Kunitachi": 2.5
+  },
+  "replacements": {}
+}

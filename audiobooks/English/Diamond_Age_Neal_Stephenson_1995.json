@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "The Diamond Age",
+    "author": "Neal Stephenson",
+    "publication_year": "1995",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nell": 2.5,
+    "Harv": 2.5,
+    "John": 2.5,
+    "Percival": 2.5,
+    "Hackworth": 2.5,
+    "Miranda": 2.5,
+    "Carl": 2.5,
+    "Hollywood": 2.5,
+    "Fiona": 2.5,
+    "Judge": 2.5,
+    "Fang": 2.5,
+    "Bud": 2.5,
+    "Primer": 2.5,
+    "Atlantis": 2.5,
+    "Pudong": 2.5,
+    "Nippon": 2.5,
+    "Drummers": 2.5,
+    "Fists": 2.5,
+    "Righteous": 2.5,
+    "Harmony": 2.5,
+    "nanotech": 2.5,
+    "ractors": 2.5,
+    "chevaline": 2.5
+  },
+  "replacements": {}
+}

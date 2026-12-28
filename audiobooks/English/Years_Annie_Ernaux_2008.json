@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "The Years",
+    "author": "Annie Ernaux",
+    "publication_year": "2008",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ernaux": 2.5,
+    "Yvetot": 2.5,
+    "Rouen": 2.5,
+    "Cergy": 2.5,
+    "Gaulle": 2.5,
+    "Pompidou": 2.5,
+    "Giscard": 2.5,
+    "Mitterrand": 2.5,
+    "Sarkozy": 2.5,
+    "Chirac": 2.5
+  },
+  "replacements": {}
+}

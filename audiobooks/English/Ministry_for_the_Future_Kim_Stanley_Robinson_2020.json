@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "The Ministry for the Future",
+    "author": "Kim Stanley Robinson",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Mary": 2.5,
+    "Murphy": 2.5,
+    "Frank": 2.5,
+    "May": 2.5,
+    "Badim": 2.5,
+    "Tatiana": 2.5,
+    "Janus": 2.5,
+    "Art": 2.5,
+    "Nolan": 2.5,
+    "Carboni": 2.5,
+    "Carbon": 2.5,
+    "Coin": 2.5,
+    "geoengineering": 2.5,
+    "wet-bulb": 2.5
+  },
+  "replacements": {}
+}

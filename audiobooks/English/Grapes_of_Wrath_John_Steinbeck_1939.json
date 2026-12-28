@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Grapes of Wrath",
+    "author": "John Steinbeck",
+    "publication_year": "1939",
+    "language": "en"
+  },
+  "hotwords": {
+    "Joad": 2.5,
+    "Tom": 2.5,
+    "Noah": 2.5,
+    "Rose": 2.5,
+    "Sharon": 2.5,
+    "Connie": 2.5,
+    "Rivers": 2.5,
+    "Jim": 2.5,
+    "Casy": 2.5,
+    "Ruthie": 2.5,
+    "Winfield": 2.5,
+    "Muley": 2.5,
+    "Wainwright": 2.5,
+    "Sallisaw": 2.5,
+    "Weedpatch": 2.5,
+    "Hooverville": 2.5,
+    "Okies": 2.5
+  },
+  "replacements": {}
+}

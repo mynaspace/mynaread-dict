@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "Monk & Robot",
+    "author": "Becky Chambers",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Dex": 2.5,
+    "Sibling": 2.5,
+    "Mosscap": 2.5,
+    "Panga": 2.5,
+    "Allalae": 2.5,
+    "Stump": 2.5,
+    "Trellis": 2.5,
+    "Auk": 2.5
+  },
+  "replacements": {}
+}

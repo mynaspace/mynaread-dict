@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Roadwork",
+    "author": "Stephen King",
+    "publication_year": "1981",
+    "language": "en"
+  },
+  "hotwords": {
+    "Barton": 2.5,
+    "Dawes": 2.5,
+    "Mary": 2.5,
+    "Charlie": 2.5,
+    "Salvatore": 2.5,
+    "Magliore": 2.5,
+    "Olivia": 2.5,
+    "Brenner": 2.5,
+    "Vinnie": 2.5,
+    "Fred": 2.5,
+    "Prentice": 2.5,
+    "laundry": 2.5
+  },
+  "replacements": {}
+}

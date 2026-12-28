@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "title": "Simple Passion",
+    "author": "Annie Ernaux",
+    "publication_year": "1991",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ernaux": 2.5,
+    "Cergy": 2.5
+  },
+  "replacements": {}
+}

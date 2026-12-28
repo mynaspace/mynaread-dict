@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "Where the Crawdads Sing",
+    "author": "Delia Owens",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kya": 2.5,
+    "Clark": 2.5,
+    "Catherine": 2.5,
+    "Danielle": 2.5,
+    "Marsh": 2.5,
+    "Tate": 2.5,
+    "Walker": 2.5,
+    "Chase": 2.5,
+    "Andrews": 2.5,
+    "Jumpin": 2.5,
+    "Mabel": 2.5,
+    "Jodie": 2.5,
+    "Scuppernong": 2.5,
+    "Barkley": 2.5,
+    "Carolina": 2.5,
+    "Patti": 2.5,
+    "Tom": 2.5,
+    "Milton": 2.5,
+    "Ed": 2.5,
+    "Jackson": 2.5,
+    "Joe": 2.5,
+    "Purdue": 2.5,
+    "Amanda": 2.5,
+    "Hamilton": 2.5,
+    "crawdads": 2.5
+  },
+  "replacements": {}
+}

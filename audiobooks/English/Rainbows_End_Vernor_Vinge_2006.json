@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Rainbows End",
+    "author": "Vernor Vinge",
+    "publication_year": "2006",
+    "language": "en"
+  },
+  "hotwords": {
+    "Robert": 2.5,
+    "Gu": 2.5,
+    "Miri": 2.5,
+    "Alice": 2.5,
+    "Bob": 2.5,
+    "Juan": 2.5,
+    "Orozco": 2.5,
+    "Alfred": 2.5,
+    "Vaz": 2.5,
+    "Rabbit": 2.5,
+    "Zulfikar": 2.5,
+    "Sharif": 2.5,
+    "Chumlig": 2.5,
+    "Fairmont": 2.5,
+    "San": 2.5,
+    "Diego": 2.5,
+    "Geisel": 2.5,
+    "wearables": 2.5,
+    "Epiphany": 2.5,
+    "Belief": 2.5,
+    "Circle": 2.5,
+    "Shredding": 2.5
+  },
+  "replacements": {}
+}

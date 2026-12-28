@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "MaddAddam",
+    "author": "Margaret Atwood",
+    "publication_year": "2003",
+    "language": "en"
+  },
+  "hotwords": {
+    "Snowman": 2.5,
+    "Jimmy": 2.5,
+    "Crake": 2.5,
+    "Glenn": 2.5,
+    "Oryx": 2.5,
+    "Toby": 2.5,
+    "Ren": 2.5,
+    "Zeb": 2.5,
+    "Adam": 2.5,
+    "MaddAddam": 2.5,
+    "Crakers": 2.5,
+    "pigoons": 2.5,
+    "rakunks": 2.5,
+    "wolvogs": 2.5,
+    "snats": 2.5,
+    "bobkittens": 2.5,
+    "BlyssPluss": 2.5,
+    "Paradice": 2.5,
+    "OrganInc": 2.5,
+    "HelthWyzer": 2.5,
+    "AnooYoo": 2.5,
+    "CorpSeCorps": 2.5,
+    "Pleeblands": 2.5,
+    "God": 2.5,
+    "Gardeners": 2.5,
+    "Pilar": 2.5,
+    "Shackie": 2.5,
+    "Crozier": 2.5,
+    "Amanda": 2.5
+  },
+  "replacements": {}
+}

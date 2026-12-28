@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "Amina al-Sirafi",
+    "author": "Shannon Chakraborty",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Amina": 2.5,
+    "al-Sirafi": 2.5,
+    "Tinbu": 2.5,
+    "Dalila": 2.5,
+    "Majed": 2.5,
+    "Raksh": 2.5,
+    "Marjana": 2.5,
+    "Salima": 2.5,
+    "Falco": 2.5,
+    "Asim": 2.5,
+    "Dunya": 2.5,
+    "Marawati": 2.5,
+    "Qis": 2.5,
+    "Aden": 2.5,
+    "Socotra": 2.5,
+    "Khorasan": 2.5,
+    "Bahrain": 2.5,
+    "Indian": 2.5,
+    "dhow": 2.5,
+    "peri": 2.5,
+    "marid": 2.5,
+    "ifrit": 2.5,
+    "ghul": 2.5,
+    "Saba": 2.5,
+    "Solomon": 2.5,
+    "astrolabe": 2.5,
+    "Siraf": 2.5,
+    "Masqat": 2.5,
+    "Malabar": 2.5
+  },
+  "replacements": {}
+}

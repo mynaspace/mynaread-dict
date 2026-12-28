@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Never Flinch",
+    "author": "Stephen King",
+    "publication_year": "2025",
+    "language": "en"
+  },
+  "hotwords": {
+    "Holly": 2.5,
+    "Gibney": 2.5,
+    "Kate": 2.5,
+    "McKay": 2.5,
+    "Buckeye": 2.5,
+    "Trig": 2.5,
+    "Izzy": 2.5,
+    "Jaynes": 2.5,
+    "Barbara": 2.5,
+    "Robinson": 2.5,
+    "Jerome": 2.5,
+    "Sista": 2.5,
+    "Bessie": 2.5
+  },
+  "replacements": {}
+}

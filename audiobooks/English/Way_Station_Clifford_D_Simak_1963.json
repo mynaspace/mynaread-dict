@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Way Station",
+    "author": "Clifford D. Simak",
+    "publication_year": "1963",
+    "language": "en"
+  },
+  "hotwords": {
+    "Enoch": 2.5,
+    "Wallace": 2.5,
+    "Ulysses": 2.5,
+    "Lucy": 2.5,
+    "Fisher": 2.5,
+    "Winslow": 2.5,
+    "Claude": 2.5,
+    "Lewis": 2.5,
+    "Millville": 2.5,
+    "Wisconsin": 2.5,
+    "Talisman": 2.5,
+    "Hesperus": 2.5,
+    "Vega": 2.5,
+    "Galactic": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "The Lincoln Highway",
+    "author": "Amor Towles",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Emmett": 2.5,
+    "Watson": 2.5,
+    "Billy": 2.5,
+    "Woolly": 2.5,
+    "Wallace": 2.5,
+    "Wolcott": 2.5,
+    "Sally": 2.5,
+    "Ransom": 2.5,
+    "Ulysses": 2.5,
+    "Abacus": 2.5,
+    "John": 2.5,
+    "Townhouse": 2.5,
+    "Adirondacks": 2.5,
+    "Morgen": 2.5,
+    "Nebraska": 2.5,
+    "Lincoln": 2.5,
+    "Studebaker": 2.5,
+    "Salina": 2.5,
+    "New": 2.5,
+    "York": 2.5,
+    "Times": 2.5,
+    "San": 2.5,
+    "Francisco": 2.5,
+    "Sarah": 2.5,
+    "Dennis": 2.5
+  },
+  "replacements": {}
+}

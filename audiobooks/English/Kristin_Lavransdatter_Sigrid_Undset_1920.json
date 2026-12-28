@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "title": "Kristin Lavransdatter",
+    "author": "Sigrid Undset",
+    "publication_year": "1920",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kristin": 2.5,
+    "Lavransdatter": 2.5,
+    "Lavrans": 2.5,
+    "Bjorgulfson": 2.5,
+    "Ragnfrid": 2.5,
+    "Erlend": 2.5,
+    "Nikulauson": 2.5,
+    "Simon": 2.5,
+    "Darre": 2.5,
+    "Arne": 2.5,
+    "Gyrdson": 2.5,
+    "Gunnulf": 2.5,
+    "Eline": 2.5,
+    "Ormsdatter": 2.5,
+    "Naakkve": 2.5,
+    "Bjorgulf": 2.5,
+    "Gaute": 2.5,
+    "Skule": 2.5,
+    "Ivar": 2.5,
+    "Munan": 2.5,
+    "Jorundgaard": 2.5,
+    "Husaby": 2.5,
+    "Nidaros": 2.5,
+    "Sil": 2.5,
+    "Gudbrandsdal": 2.5,
+    "Sira": 2.5,
+    "Eirik": 2.5,
+    "Edvin": 2.5
+  },
+  "replacements": {}
+}

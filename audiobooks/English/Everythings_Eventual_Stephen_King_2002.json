@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "Everything's Eventual",
+    "author": "Stephen King",
+    "publication_year": "2002",
+    "language": "en"
+  },
+  "hotwords": {
+    "Dinky": 2.5,
+    "Earnshaw": 2.5,
+    "Roland": 2.5,
+    "Deschain": 2.5,
+    "Eluria": 2.5,
+    "Mike": 2.5,
+    "Enslin": 2.5,
+    "Riding": 2.5,
+    "Alan": 2.5,
+    "Parker": 2.5,
+    "Olin": 2.5
+  },
+  "replacements": {}
+}

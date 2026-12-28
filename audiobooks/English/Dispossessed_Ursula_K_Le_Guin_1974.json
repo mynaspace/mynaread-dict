@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Dispossessed",
+    "author": "Ursula K. Le Guin",
+    "publication_year": "1974",
+    "language": "en"
+  },
+  "hotwords": {
+    "Shevek": 2.5,
+    "Takver": 2.5,
+    "Bedap": 2.5,
+    "Sadik": 2.5,
+    "Pilun": 2.5,
+    "Vea": 2.5,
+    "Oiie": 2.5,
+    "Paem": 2.5,
+    "Atro": 2.5,
+    "Sabul": 2.5,
+    "Anarres": 2.5,
+    "Urras": 2.5,
+    "A-Io": 2.5,
+    "Thu": 2.5,
+    "Benbili": 2.5,
+    "Odo": 2.5,
+    "Odonian": 2.5,
+    "Pravic": 2.5,
+    "Abennay": 2.5,
+    "ansible": 2.5
+  },
+  "replacements": {}
+}

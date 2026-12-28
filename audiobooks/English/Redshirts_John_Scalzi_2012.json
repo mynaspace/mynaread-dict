@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Redshirts",
+    "author": "John Scalzi",
+    "publication_year": "2012",
+    "language": "en"
+  },
+  "hotwords": {
+    "Andrew": 2.5,
+    "Dahl": 2.5,
+    "Maia": 2.5,
+    "Duvall": 2.5,
+    "Jimmy": 2.5,
+    "Hanson": 2.5,
+    "Finn": 2.5,
+    "Hester": 2.5,
+    "Q'eeng": 2.5,
+    "Abernathy": 2.5,
+    "Kerensky": 2.5,
+    "Jenkins": 2.5,
+    "Borgovia": 2.5,
+    "Burbank": 2.5,
+    "Matthew": 2.5,
+    "Paulson": 2.5,
+    "Nick": 2.5,
+    "Samantha": 2.5
+  },
+  "replacements": {}
+}

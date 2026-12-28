@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "After Dark",
+    "author": "Haruki Murakami",
+    "publication_year": "2004",
+    "language": "en"
+  },
+  "hotwords": {
+    "Mari": 2.5,
+    "Asai": 2.5,
+    "Eri": 2.5,
+    "Takahashi": 2.5,
+    "Kaoru": 2.5,
+    "Kurogi": 2.5,
+    "Komugi": 2.5,
+    "Korogi": 2.5,
+    "Shirakawa": 2.5,
+    "Alphaville": 2.5,
+    "Denny": 2.5,
+    "Skylark": 2.5,
+    "Trombone": 2.5,
+    "Curtis": 2.5,
+    "Fuller": 2.5,
+    "Verite": 2.5
+  },
+  "replacements": {}
+}

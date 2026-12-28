@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Holly",
+    "author": "Stephen King",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Holly": 2.5,
+    "Gibney": 2.5,
+    "Rodney": 2.5,
+    "Harris": 2.5,
+    "Emily": 2.5,
+    "Barbara": 2.5,
+    "Robinson": 2.5,
+    "Jerome": 2.5,
+    "Penny": 2.5,
+    "Dahl": 2.5,
+    "Bonnie": 2.5,
+    "Rae": 2.5,
+    "Jorge": 2.5,
+    "Castro": 2.5,
+    "Ellen": 2.5,
+    "Crandall": 2.5,
+    "prion": 2.5
+  },
+  "replacements": {}
+}

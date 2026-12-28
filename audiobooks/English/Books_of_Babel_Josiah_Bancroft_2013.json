@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Books of Babel",
+    "author": "Josiah Bancroft",
+    "publication_year": "2013",
+    "language": "en"
+  },
+  "hotwords": {
+    "Thomas": 2.5,
+    "Senlin": 2.5,
+    "Marya": 2.5,
+    "Edith": 2.5,
+    "Iren": 2.5,
+    "Adam": 2.5,
+    "Voleta": 2.5,
+    "Byron": 2.5,
+    "Ogier": 2.5,
+    "Sphinx": 2.5,
+    "Tarrou": 2.5,
+    "Goll": 2.5,
+    "Marat": 2.5,
+    "Finn": 2.5,
+    "Babel": 2.5,
+    "Hod": 2.5,
+    "Pelphia": 2.5,
+    "Silkworks": 2.5,
+    "Midas": 2.5,
+    "hods": 2.5
+  },
+  "replacements": {}
+}

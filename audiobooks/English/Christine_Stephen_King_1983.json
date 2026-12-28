@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Christine",
+    "author": "Stephen King",
+    "publication_year": "1983",
+    "language": "en"
+  },
+  "hotwords": {
+    "Arnie": 2.5,
+    "Cunningham": 2.5,
+    "Dennis": 2.5,
+    "Guilder": 2.5,
+    "Leigh": 2.5,
+    "Cabot": 2.5,
+    "Roland": 2.5,
+    "LeBay": 2.5,
+    "Will": 2.5,
+    "Darnell": 2.5,
+    "Rudolph": 2.5,
+    "Junkins": 2.5,
+    "Buddy": 2.5,
+    "Repperton": 2.5,
+    "Moochie": 2.5,
+    "Welch": 2.5,
+    "Plymouth": 2.5,
+    "Libertyville": 2.5
+  },
+  "replacements": {}
+}

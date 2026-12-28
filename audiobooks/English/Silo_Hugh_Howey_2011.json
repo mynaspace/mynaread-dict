@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "Silo",
+    "author": "Hugh Howey",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Juliette": 2.5,
+    "Nichols": 2.5,
+    "Holston": 2.5,
+    "Becker": 2.5,
+    "Allison": 2.5,
+    "Jahns": 2.5,
+    "Ruth": 2.5,
+    "Marnes": 2.5,
+    "Bernard": 2.5,
+    "Holland": 2.5,
+    "Lukas": 2.5,
+    "Kyle": 2.5,
+    "Walker": 2.5,
+    "Solo": 2.5,
+    "Jimmy": 2.5,
+    "Donald": 2.5,
+    "Keene": 2.5,
+    "Troy": 2.5,
+    "Thurman": 2.5,
+    "Anna": 2.5,
+    "Charlotte": 2.5,
+    "Darcy": 2.5,
+    "Knox": 2.5,
+    "Shirley": 2.5,
+    "nanobots": 2.5
+  },
+  "replacements": {}
+}

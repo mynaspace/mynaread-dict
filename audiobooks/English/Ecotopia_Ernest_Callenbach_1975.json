@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Ecotopia",
+    "author": "Ernest Callenbach",
+    "publication_year": "1975",
+    "language": "en"
+  },
+  "hotwords": {
+    "William": 2.5,
+    "Weston": 2.5,
+    "Marissa": 2.5,
+    "Brightcloud": 2.5,
+    "Vera": 2.5,
+    "Allwen": 2.5,
+    "Ecotopia": 2.5,
+    "Times-Post": 2.5,
+    "biodegradables": 2.5,
+    "minibus": 2.5
+  },
+  "replacements": {}
+}

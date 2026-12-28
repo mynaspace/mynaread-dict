@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "title": "The City and Its Uncertain Walls",
+    "author": "Haruki Murakami",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Koyasu": 2.5,
+    "Fukushima": 2.5,
+    "Aoyama": 2.5
+  },
+  "replacements": {}
+}

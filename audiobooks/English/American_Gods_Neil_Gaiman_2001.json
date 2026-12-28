@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "publication_year": "2001",
+    "language": "en"
+  },
+  "hotwords": {
+    "Wednesday": 2.5,
+    "Laura": 2.5,
+    "Czernobog": 2.5,
+    "Bilquis": 2.5,
+    "Anansi": 2.5,
+    "Nancy": 2.5,
+    "Mad": 2.5,
+    "Sweeney": 2.5,
+    "Ibis": 2.5,
+    "Jacquel": 2.5,
+    "Easter": 2.5,
+    "Hinzelmann": 2.5,
+    "Low-Key": 2.5,
+    "Lyesmith": 2.5,
+    "Technical": 2.5,
+    "Media": 2.5,
+    "Lakeside": 2.5,
+    "Cairo": 2.5,
+    "Wisconsin": 2.5,
+    "leprechaun": 2.5,
+    "jinn": 2.5
+  },
+  "replacements": {}
+}

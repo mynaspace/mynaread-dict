@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Azarinth Healer",
+    "author": "Rhaegar",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ilea": 2.5,
+    "Spears": 2.5,
+    "Kyrian": 2.5,
+    "Claire": 2.5,
+    "Trian": 2.5,
+    "Dorian": 2.5,
+    "Evelyn": 2.5,
+    "Maravan": 2.5,
+    "Dale": 2.5,
+    "Azarinth": 2.5,
+    "Elos": 2.5,
+    "Riven": 2.5,
+    "Ravenhall": 2.5,
+    "Taleen": 2.5,
+    "Centurion": 2.5,
+    "Praetorian": 2.5,
+    "Arcane": 2.5,
+    "drake": 2.5,
+    "dungeon": 2.5,
+    "Mana": 2.5
+  },
+  "replacements": {}
+}

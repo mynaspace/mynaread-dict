@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Love in the Time of Cholera",
+    "author": "Gabriel García Márquez",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Florentino": 2.5,
+    "Ariza": 2.5,
+    "Fermina": 2.5,
+    "Daza": 2.5,
+    "Juvenal": 2.5,
+    "Urbino": 2.5,
+    "Lorenzo": 2.5,
+    "Transito": 2.5,
+    "Leona": 2.5,
+    "Cassiani": 2.5,
+    "Hildebranda": 2.5,
+    "Sanchez": 2.5,
+    "Jeremiah": 2.5,
+    "Saint-Amour": 2.5,
+    "Olimpia": 2.5,
+    "Zuleta": 2.5,
+    "America": 2.5,
+    "Vicuna": 2.5,
+    "Magdalena": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Walkaway",
+    "author": "Cory Doctorow",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Hubert": 2.5,
+    "Etc": 2.5,
+    "Etcetera": 2.5,
+    "Seth": 2.5,
+    "Natalie": 2.5,
+    "Iceweasel": 2.5,
+    "Limpopo": 2.5,
+    "Dis": 2.5,
+    "Default": 2.5,
+    "Walkaway": 2.5,
+    "zottas": 2.5,
+    "belt-and-braces": 2.5,
+    "fabbers": 2.5,
+    "spime": 2.5,
+    "B&B": 2.5
+  },
+  "replacements": {}
+}

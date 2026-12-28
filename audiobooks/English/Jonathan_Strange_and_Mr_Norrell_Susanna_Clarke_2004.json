@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "Jonathan Strange & Mr Norrell",
+    "author": "Susanna Clarke",
+    "publication_year": "2004",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jonathan": 2.5,
+    "Strange": 2.5,
+    "Gilbert": 2.5,
+    "Norrell": 2.5,
+    "John": 2.5,
+    "Segundus": 2.5,
+    "Childermass": 2.5,
+    "Vinculus": 2.5,
+    "Arabella": 2.5,
+    "Stephen": 2.5,
+    "Thistledown": 2.5,
+    "Drawlight": 2.5,
+    "Lascelles": 2.5,
+    "Pole": 2.5,
+    "Emma": 2.5,
+    "Wintertowne": 2.5,
+    "Raven": 2.5,
+    "Uskglass": 2.5,
+    "Hurtfew": 2.5,
+    "Lost-Hope": 2.5,
+    "Faerie": 2.5,
+    "Wellington": 2.5,
+    "Peninsular": 2.5
+  },
+  "replacements": {}
+}

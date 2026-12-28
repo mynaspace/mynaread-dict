@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "title": "The Primal Hunter",
+    "author": "Zogarth",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jake": 2.5,
+    "Thayne": 2.5,
+    "Villy": 2.5,
+    "Malefic": 2.5,
+    "Sylphie": 2.5,
+    "Hawkie": 2.5,
+    "Casper": 2.5,
+    "Caleb": 2.5,
+    "Jacob": 2.5,
+    "Miranda": 2.5,
+    "Carmen": 2.5,
+    "Reika": 2.5,
+    "Neil": 2.5,
+    "William": 2.5,
+    "Haven": 2.5,
+    "Nevermore": 2.5,
+    "Hunt": 2.5,
+    "Valdemar": 2.5,
+    "Yip": 2.5,
+    "Yore": 2.5,
+    "Eversmile": 2.5,
+    "Blightfather": 2.5,
+    "Stormild": 2.5,
+    "Aeon": 2.5,
+    "Dusk": 2.5,
+    "Dina": 2.5,
+    "Meira": 2.5,
+    "Arnold": 2.5,
+    "Sim-Jake": 2.5,
+    "Arcane": 2.5,
+    "Primordial": 2.5,
+    "Miyamoto": 2.5
+  },
+  "replacements": {}
+}

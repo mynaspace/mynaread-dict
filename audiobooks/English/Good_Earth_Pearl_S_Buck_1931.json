@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "The Good Earth",
+    "author": "Pearl S. Buck",
+    "publication_year": "1931",
+    "language": "en"
+  },
+  "hotwords": {
+    "Wang": 2.5,
+    "Lung": 2.5,
+    "O-lan": 2.5,
+    "Lotus": 2.5,
+    "Cuckoo": 2.5,
+    "Ching": 2.5,
+    "Nung": 2.5,
+    "En": 2.5,
+    "Hwang": 2.5,
+    "Anhwei": 2.5
+  },
+  "replacements": {}
+}

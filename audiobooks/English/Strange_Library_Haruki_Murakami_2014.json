@@ -1,0 +1,13 @@
+{
+  "_meta": {
+    "title": "The Strange Library",
+    "author": "Haruki Murakami",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Starling": 2.5,
+    "Ottoman": 2.5
+  },
+  "replacements": {}
+}

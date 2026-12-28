@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Rama",
+    "author": "Arthur C. Clarke",
+    "publication_year": "1973",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bill": 2.5,
+    "Norton": 2.5,
+    "Rodrigo": 2.5,
+    "Mercer": 2.5,
+    "Boris": 2.5,
+    "Calvert": 2.5,
+    "Nicole": 2.5,
+    "des": 2.5,
+    "Jardins": 2.5,
+    "Wakefield": 2.5,
+    "Takagishi": 2.5,
+    "Rama": 2.5,
+    "Endeavour": 2.5,
+    "Cylindrical": 2.5,
+    "Biot": 2.5,
+    "Biots": 2.5,
+    "Octospider": 2.5,
+    "Eden": 2.5,
+    "Node": 2.5,
+    "Poul": 2.5
+  },
+  "replacements": {}
+}

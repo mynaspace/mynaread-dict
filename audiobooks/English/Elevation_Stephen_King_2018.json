@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "Elevation",
+    "author": "Stephen King",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Scott": 2.5,
+    "Carey": 2.5,
+    "Deirdre": 2.5,
+    "McComb": 2.5,
+    "Missy": 2.5,
+    "Donaldson": 2.5,
+    "Bob": 2.5,
+    "Ellis": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

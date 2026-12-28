@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "The Terraformers",
+    "author": "Annalee Newitz",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Destry": 2.5,
+    "Whistle": 2.5,
+    "Sulfur": 2.5,
+    "Misha": 2.5,
+    "Lacey": 2.5,
+    "Spider": 2.5,
+    "Sasha": 2.5,
+    "Varo": 2.5,
+    "Kezia": 2.5,
+    "Sask-E": 2.5,
+    "Verdance": 2.5,
+    "homo": 2.5,
+    "diversus": 2.5,
+    "mole-rat": 2.5,
+    "terraformer": 2.5
+  },
+  "replacements": {}
+}

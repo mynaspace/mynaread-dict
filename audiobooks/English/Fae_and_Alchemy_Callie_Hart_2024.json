@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Fae & Alchemy",
+    "author": "Callie Hart",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Saeris": 2.5,
+    "Fane": 2.5,
+    "Kingfisher": 2.5,
+    "Carrion": 2.5,
+    "Swift": 2.5,
+    "Everlayne": 2.5,
+    "Lorreth": 2.5,
+    "Renfis": 2.5,
+    "Hayden": 2.5,
+    "Madra": 2.5,
+    "Malcolm": 2.5,
+    "Belikon": 2.5,
+    "Danya": 2.5,
+    "Zilvaren": 2.5,
+    "Yvelia": 2.5,
+    "Cahlish": 2.5,
+    "Quicksilver": 2.5,
+    "Fae": 2.5,
+    "Brimstone": 2.5
+  },
+  "replacements": {}
+}

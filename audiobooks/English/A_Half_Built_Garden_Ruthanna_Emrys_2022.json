@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "A Half-Built Garden",
+    "author": "Ruthanna Emrys",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Judy": 2.5,
+    "Wallach-Stevens": 2.5,
+    "Stav": 2.5,
+    "Carol": 2.5,
+    "Mithila": 2.5,
+    "Dandelion": 2.5,
+    "Chesapeake": 2.5,
+    "Watershed": 2.5,
+    "Ringers": 2.5,
+    "corporations": 2.5
+  },
+  "replacements": {}
+}

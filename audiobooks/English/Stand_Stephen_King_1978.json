@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "title": "The Stand",
+    "author": "Stephen King",
+    "publication_year": "1978",
+    "language": "en"
+  },
+  "hotwords": {
+    "Stu": 2.5,
+    "Redman": 2.5,
+    "Fran": 2.5,
+    "Goldsmith": 2.5,
+    "Larry": 2.5,
+    "Underwood": 2.5,
+    "Nick": 2.5,
+    "Andros": 2.5,
+    "Tom": 2.5,
+    "Cullen": 2.5,
+    "Glen": 2.5,
+    "Bateman": 2.5,
+    "Abagail": 2.5,
+    "Freemantle": 2.5,
+    "Randall": 2.5,
+    "Flagg": 2.5,
+    "Trashcan": 2.5,
+    "Nadine": 2.5,
+    "Cross": 2.5,
+    "Harold": 2.5,
+    "Lauder": 2.5,
+    "Lloyd": 2.5,
+    "Henreid": 2.5,
+    "Boulder": 2.5,
+    "Arnette": 2.5,
+    "Ogunquit": 2.5,
+    "Trips": 2.5
+  },
+  "replacements": {}
+}

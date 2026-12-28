@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Stranger in a Strange Land",
+    "author": "Robert A. Heinlein",
+    "publication_year": "1961",
+    "language": "en"
+  },
+  "hotwords": {
+    "Valentine": 2.5,
+    "Michael": 2.5,
+    "Smith": 2.5,
+    "Jubal": 2.5,
+    "Harshaw": 2.5,
+    "Gillian": 2.5,
+    "Boardman": 2.5,
+    "Ben": 2.5,
+    "Caxton": 2.5,
+    "Patricia": 2.5,
+    "Paiwonski": 2.5,
+    "Anne": 2.5,
+    "Miriam": 2.5,
+    "Dorcas": 2.5,
+    "Digby": 2.5,
+    "Foster": 2.5,
+    "grok": 2.5,
+    "grokking": 2.5,
+    "Nest": 2.5,
+    "Envoy": 2.5,
+    "Martian": 2.5
+  },
+  "replacements": {}
+}

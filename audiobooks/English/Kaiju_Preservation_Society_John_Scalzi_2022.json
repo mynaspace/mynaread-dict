@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Kaiju Preservation Society",
+    "author": "John Scalzi",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jamie": 2.5,
+    "Gray": 2.5,
+    "Tom": 2.5,
+    "Stevens": 2.5,
+    "Nikhil": 2.5,
+    "Satomi": 2.5,
+    "Chandler": 2.5,
+    "Aparna": 2.5,
+    "Kahurangi": 2.5,
+    "Rob": 2.5,
+    "Sanders": 2.5,
+    "KPS": 2.5,
+    "Kaiju": 2.5,
+    "Bella": 2.5,
+    "Edward": 2.5,
+    "Deliverator": 2.5,
+    "New": 2.5,
+    "York": 2.5,
+    "Greenland": 2.5,
+    "biohazard": 2.5
+  },
+  "replacements": {}
+}

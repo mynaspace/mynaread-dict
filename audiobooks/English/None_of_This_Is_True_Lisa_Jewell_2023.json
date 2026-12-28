@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "None of This Is True",
+    "author": "Lisa Jewell",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Alix": 2.5,
+    "Josie": 2.5,
+    "Walter": 2.5,
+    "Nathan": 2.5,
+    "Erin": 2.5,
+    "Roxy": 2.5,
+    "Bess": 2.5,
+    "Rohan": 2.5,
+    "Brooke": 2.5,
+    "Crouch": 2.5,
+    "Hampstead": 2.5,
+    "Netflix": 2.5,
+    "Gideon": 2.5,
+    "Maddie": 2.5,
+    "Max": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "The Licanius Trilogy",
+    "author": "James Islington",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Davian": 2.5,
+    "Wirr": 2.5,
+    "Torin": 2.5,
+    "Asha": 2.5,
+    "Caeden": 2.5,
+    "Tal'kamar": 2.5,
+    "Nethgalla": 2.5,
+    "Alaris": 2.5,
+    "Gassandrid": 2.5,
+    "Ishelle": 2.5,
+    "Taeris": 2.5,
+    "Rosh": 2.5,
+    "Andarra": 2.5,
+    "Ilin": 2.5,
+    "Illan": 2.5,
+    "Tol": 2.5,
+    "Shen": 2.5,
+    "Caladel": 2.5,
+    "Deilannis": 2.5,
+    "Shalis": 2.5,
+    "Venerate": 2.5,
+    "Augur": 2.5,
+    "Essence": 2.5,
+    "Kan": 2.5,
+    "Licanius": 2.5,
+    "Boundary": 2.5,
+    "Lyth": 2.5,
+    "Tributary": 2.5,
+    "Zvaelar": 2.5
+  },
+  "replacements": {}
+}

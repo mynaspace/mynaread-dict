@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Z: A Novel of Zelda Fitzgerald",
+    "author": "Therese Anne Fowler",
+    "publication_year": "2013",
+    "language": "en"
+  },
+  "hotwords": {
+    "Zelda": 2.5,
+    "Sayre": 2.5,
+    "Fitzgerald": 2.5,
+    "Scott": 2.5,
+    "Scottie": 2.5,
+    "Ernest": 2.5,
+    "Hemingway": 2.5,
+    "Hadley": 2.5,
+    "Gerald": 2.5,
+    "Murphy": 2.5,
+    "Sara": 2.5,
+    "Max": 2.5,
+    "Perkins": 2.5,
+    "Ring": 2.5,
+    "Lardner": 2.5,
+    "Edmund": 2.5,
+    "Wilson": 2.5,
+    "Montgomery": 2.5,
+    "Alabama": 2.5,
+    "Princeton": 2.5,
+    "Riviera": 2.5,
+    "Antibes": 2.5,
+    "Asheville": 2.5,
+    "Highland": 2.5
+  },
+  "replacements": {}
+}

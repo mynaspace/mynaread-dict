@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Difference Engine",
+    "author": "William Gibson and Bruce Sterling",
+    "publication_year": "1990",
+    "language": "en"
+  },
+  "hotwords": {
+    "Edward": 2.5,
+    "Mallory": 2.5,
+    "Sybil": 2.5,
+    "Gerard": 2.5,
+    "Laurence": 2.5,
+    "Oliphant": 2.5,
+    "Ada": 2.5,
+    "Lovelace": 2.5,
+    "Byron": 2.5,
+    "Charles": 2.5,
+    "Babbage": 2.5,
+    "Fraser": 2.5,
+    "Mick": 2.5,
+    "Radley": 2.5,
+    "Rudyard": 2.5,
+    "Keats": 2.5,
+    "Disraeli": 2.5,
+    "Modus": 2.5,
+    "clacker": 2.5,
+    "kinotropes": 2.5
+  },
+  "replacements": {}
+}

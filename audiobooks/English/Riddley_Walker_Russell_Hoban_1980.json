@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Riddley Walker",
+    "author": "Russell Hoban",
+    "publication_year": "1980",
+    "language": "en"
+  },
+  "hotwords": {
+    "Riddley": 2.5,
+    "Walker": 2.5,
+    "Goodparley": 2.5,
+    "Orfing": 2.5,
+    "Lorna": 2.5,
+    "Ellean": 2.5,
+    "Granser": 2.5,
+    "Belnot": 2.5,
+    "Phist": 2.5,
+    "Eusa": 2.5,
+    "Cambry": 2.5,
+    "Widdershins": 2.5,
+    "Bernt": 2.5,
+    "Arse": 2.5,
+    "Pooty": 2.5,
+    "clevverness": 2.5,
+    "connexions": 2.5,
+    "Riddleyspeak": 2.5
+  },
+  "replacements": {}
+}

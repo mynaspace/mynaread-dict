@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "If It Bleeds",
+    "author": "Stephen King",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Holly": 2.5,
+    "Gibney": 2.5,
+    "Chet": 2.5,
+    "Ondowsky": 2.5,
+    "Harrigan": 2.5,
+    "Craig": 2.5,
+    "Chuck": 2.5,
+    "Krantz": 2.5,
+    "Drew": 2.5,
+    "Larson": 2.5,
+    "iPhone": 2.5
+  },
+  "replacements": {}
+}

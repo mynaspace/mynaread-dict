@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "title": "Blindness",
+    "author": "José Saramago",
+    "publication_year": "1995",
+    "language": "en"
+  },
+  "hotwords": {
+    "strabismus": 2.5
+  },
+  "replacements": {}
+}

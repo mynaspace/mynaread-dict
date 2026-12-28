@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Lisey's Story",
+    "author": "Stephen King",
+    "publication_year": "2006",
+    "language": "en"
+  },
+  "hotwords": {
+    "Lisey": 2.5,
+    "Landon": 2.5,
+    "Scott": 2.5,
+    "Amanda": 2.5,
+    "Darla": 2.5,
+    "Cantata": 2.5,
+    "Dooley": 2.5,
+    "Jim": 2.5,
+    "Zack": 2.5,
+    "McCool": 2.5,
+    "Boo'ya": 2.5,
+    "bool": 2.5,
+    "babyluv": 2.5,
+    "Nashville": 2.5
+  },
+  "replacements": {}
+}

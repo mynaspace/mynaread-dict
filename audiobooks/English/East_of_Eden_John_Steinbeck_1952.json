@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "East of Eden",
+    "author": "John Steinbeck",
+    "publication_year": "1952",
+    "language": "en"
+  },
+  "hotwords": {
+    "Trask": 2.5,
+    "Cal": 2.5,
+    "Aron": 2.5,
+    "Adam": 2.5,
+    "Cathy": 2.5,
+    "Ames": 2.5,
+    "Kate": 2.5,
+    "Abra": 2.5,
+    "Bacon": 2.5,
+    "Lee": 2.5,
+    "Samuel": 2.5,
+    "Hamilton": 2.5,
+    "Liza": 2.5,
+    "Dessie": 2.5,
+    "Olive": 2.5,
+    "Will": 2.5,
+    "Joe": 2.5,
+    "Valery": 2.5,
+    "Faye": 2.5,
+    "Salinas": 2.5,
+    "timshel": 2.5
+  },
+  "replacements": {}
+}

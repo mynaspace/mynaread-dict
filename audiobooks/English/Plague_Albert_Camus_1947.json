@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "The Plague",
+    "author": "Albert Camus",
+    "publication_year": "1947",
+    "language": "en"
+  },
+  "hotwords": {
+    "Rieux": 2.5,
+    "Bernard": 2.5,
+    "Tarrou": 2.5,
+    "Jean": 2.5,
+    "Rambert": 2.5,
+    "Grand": 2.5,
+    "Joseph": 2.5,
+    "Cottard": 2.5,
+    "Paneloux": 2.5,
+    "Castel": 2.5,
+    "Othon": 2.5,
+    "Oran": 2.5
+  },
+  "replacements": {}
+}

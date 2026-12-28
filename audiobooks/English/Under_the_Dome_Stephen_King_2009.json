@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Under the Dome",
+    "author": "Stephen King",
+    "publication_year": "2009",
+    "language": "en"
+  },
+  "hotwords": {
+    "Dale": 2.5,
+    "Barbara": 2.5,
+    "Barbie": 2.5,
+    "Julia": 2.5,
+    "Shumway": 2.5,
+    "Jim": 2.5,
+    "Rennie": 2.5,
+    "Junior": 2.5,
+    "Joe": 2.5,
+    "McClatchey": 2.5,
+    "Norrie": 2.5,
+    "Calvert": 2.5,
+    "Ben": 2.5,
+    "Drake": 2.5,
+    "Rusty": 2.5,
+    "Everett": 2.5,
+    "Piper": 2.5,
+    "Libby": 2.5,
+    "Chester": 2.5
+  },
+  "replacements": {}
+}

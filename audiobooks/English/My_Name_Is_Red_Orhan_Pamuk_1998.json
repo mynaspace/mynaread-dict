@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "My Name Is Red",
+    "author": "Orhan Pamuk",
+    "publication_year": "1998",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kara": 2.5,
+    "Shekure": 2.5,
+    "Enishte": 2.5,
+    "Effendi": 2.5,
+    "Hasan": 2.5,
+    "Shevket": 2.5,
+    "Orhan": 2.5,
+    "Elegant": 2.5,
+    "Olive": 2.5,
+    "Butterfly": 2.5,
+    "Stork": 2.5,
+    "Osman": 2.5,
+    "Esther": 2.5,
+    "Hayriye": 2.5,
+    "Murad": 2.5,
+    "Tabriz": 2.5,
+    "Shiraz": 2.5,
+    "Herat": 2.5,
+    "Behzad": 2.5,
+    "miniaturist": 2.5
+  },
+  "replacements": {}
+}

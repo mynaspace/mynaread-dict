@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "title": "The Cairo Trilogy",
+    "author": "Naguib Mahfouz",
+    "publication_year": "1956",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ahmad": 2.5,
+    "Abd": 2.5,
+    "al-Jawad": 2.5,
+    "Amina": 2.5,
+    "Yasin": 2.5,
+    "Fahmy": 2.5,
+    "Kamal": 2.5,
+    "Khadija": 2.5,
+    "Aisha": 2.5,
+    "Zainab": 2.5,
+    "Maryam": 2.5,
+    "Zubayda": 2.5,
+    "Jalila": 2.5,
+    "Ibrahim": 2.5,
+    "Shawkat": 2.5,
+    "Khalil": 2.5,
+    "Radwan": 2.5,
+    "Ridwan": 2.5,
+    "Sawsan": 2.5,
+    "Hammad": 2.5,
+    "Riyad": 2.5,
+    "Qaldas": 2.5,
+    "al-Muni'm": 2.5,
+    "Suhayla": 2.5,
+    "al-Qasr": 2.5,
+    "al-Shawq": 2.5,
+    "Sukkariya": 2.5,
+    "Husayn": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "The Girl Who Loved Tom Gordon",
+    "author": "Stephen King",
+    "publication_year": "1999",
+    "language": "en"
+  },
+  "hotwords": {
+    "Trisha": 2.5,
+    "McFarland": 2.5,
+    "Quilla": 2.5,
+    "Pete": 2.5,
+    "Larry": 2.5,
+    "Tom": 2.5,
+    "Gordon": 2.5,
+    "Sox": 2.5,
+    "Appalachian": 2.5,
+    "Walkman": 2.5
+  },
+  "replacements": {}
+}

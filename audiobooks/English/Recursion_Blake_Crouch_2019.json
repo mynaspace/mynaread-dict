@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Recursion",
+    "author": "Blake Crouch",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Barry": 2.5,
+    "Sutton": 2.5,
+    "Helena": 2.5,
+    "Smith": 2.5,
+    "Marcus": 2.5,
+    "Slade": 2.5,
+    "FMS": 2.5,
+    "Ann": 2.5,
+    "Voss": 2.5,
+    "Meghan": 2.5,
+    "Julia": 2.5,
+    "Gavin": 2.5,
+    "DARPA": 2.5,
+    "NYPD": 2.5,
+    "Manhattan": 2.5,
+    "Peter": 2.5,
+    "Tanner": 2.5
+  },
+  "replacements": {}
+}

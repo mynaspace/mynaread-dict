@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "publication_year": "2002",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kafka": 2.5,
+    "Tamura": 2.5,
+    "Nakata": 2.5,
+    "Hoshino": 2.5,
+    "Oshima": 2.5,
+    "Saeki": 2.5,
+    "Sakura": 2.5,
+    "Koichi": 2.5,
+    "Johnnie": 2.5,
+    "Walker": 2.5,
+    "Sanders": 2.5,
+    "Takamatsu": 2.5,
+    "Shikoku": 2.5,
+    "Komura": 2.5,
+    "Memorial": 2.5,
+    "Kochi": 2.5,
+    "Nakano": 2.5,
+    "Beethoven": 2.5,
+    "Archduke": 2.5,
+    "Schubert": 2.5,
+    "Soseki": 2.5
+  },
+  "replacements": {}
+}

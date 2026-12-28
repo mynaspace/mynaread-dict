@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Dark Half",
+    "author": "Stephen King",
+    "publication_year": "1989",
+    "language": "en"
+  },
+  "hotwords": {
+    "Thad": 2.5,
+    "Beaumont": 2.5,
+    "George": 2.5,
+    "Stark": 2.5,
+    "Liz": 2.5,
+    "Alan": 2.5,
+    "Pangborn": 2.5,
+    "Reggie": 2.5,
+    "Delesseps": 2.5,
+    "Homer": 2.5,
+    "Gamache": 2.5,
+    "Alexis": 2.5,
+    "Ludlow": 2.5,
+    "Castle": 2.5,
+    "sparrows": 2.5,
+    "psychopomp": 2.5
+  },
+  "replacements": {}
+}

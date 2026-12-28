@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Yellowface",
+    "author": "R. F. Kuang",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "June": 2.5,
+    "Hayward": 2.5,
+    "Juniper": 2.5,
+    "Athena": 2.5,
+    "Liu": 2.5,
+    "Candice": 2.5,
+    "Lee": 2.5,
+    "Daniella": 2.5,
+    "Brett": 2.5,
+    "Geoff": 2.5,
+    "Eden": 2.5,
+    "Chinese": 2.5,
+    "Corps": 2.5,
+    "Adele": 2.5,
+    "Patricia": 2.5,
+    "Rory": 2.5,
+    "Diana": 2.5,
+    "Goodreads": 2.5,
+    "Twitter": 2.5,
+    "Instagram": 2.5,
+    "Yale": 2.5,
+    "Washington": 2.5,
+    "D.C": 2.5,
+    "Arlington": 2.5
+  },
+  "replacements": {}
+}

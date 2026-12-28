@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "The Colorado Kid",
+    "author": "Stephen King",
+    "publication_year": "2005",
+    "language": "en"
+  },
+  "hotwords": {
+    "Stephanie": 2.5,
+    "McCann": 2.5,
+    "Vince": 2.5,
+    "Teague": 2.5,
+    "Dave": 2.5,
+    "Bowie": 2.5,
+    "Cogan": 2.5,
+    "Lookit": 2.5
+  },
+  "replacements": {}
+}

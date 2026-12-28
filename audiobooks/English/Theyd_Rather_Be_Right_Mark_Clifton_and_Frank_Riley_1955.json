@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "They'd Rather Be Right",
+    "author": "Mark Clifton and Frank Riley",
+    "publication_year": "1955",
+    "language": "en"
+  },
+  "hotwords": {
+    "Joe": 2.5,
+    "Carter": 2.5,
+    "Bossy": 2.5,
+    "Howard": 2.5,
+    "Duane": 2.5,
+    "Hoskins": 2.5,
+    "Mabel": 2.5,
+    "Billie": 2.5,
+    "Carney": 2.5
+  },
+  "replacements": {}
+}

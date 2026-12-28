@@ -1,0 +1,18 @@
+{
+  "_meta": {
+    "title": "The Vegetarian",
+    "author": "Han Kang",
+    "publication_year": "2007",
+    "language": "en"
+  },
+  "hotwords": {
+    "Yeong-hye": 2.5,
+    "In-hye": 2.5,
+    "Jiwon": 2.5,
+    "Cheong": 2.5,
+    "Chukseong": 2.5,
+    "Mongolian": 2.5,
+    "bulgogi": 2.5
+  },
+  "replacements": {}
+}

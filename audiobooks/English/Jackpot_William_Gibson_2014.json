@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "title": "Jackpot",
+    "author": "William Gibson",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Flynne": 2.5,
+    "Fisher": 2.5,
+    "Burton": 2.5,
+    "Conner": 2.5,
+    "Wilf": 2.5,
+    "Netherton": 2.5,
+    "Aelita": 2.5,
+    "Lowbeer": 2.5,
+    "Ainsley": 2.5,
+    "Lev": 2.5,
+    "Zubov": 2.5,
+    "Ossian": 2.5,
+    "Daedra": 2.5,
+    "Matilda": 2.5,
+    "Macon": 2.5,
+    "Tommy": 2.5,
+    "Clovis": 2.5,
+    "Verity": 2.5,
+    "Eunice": 2.5,
+    "haptic": 2.5,
+    "Stub": 2.5,
+    "Peripheral": 2.5,
+    "Jackpot": 2.5,
+    "Klept": 2.5,
+    "Michikoid": 2.5,
+    "Neoprimitive": 2.5,
+    "Patchers": 2.5
+  },
+  "replacements": {}
+}

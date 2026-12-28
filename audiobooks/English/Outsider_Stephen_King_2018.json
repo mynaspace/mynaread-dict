@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Outsider",
+    "author": "Stephen King",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ralph": 2.5,
+    "Anderson": 2.5,
+    "Terry": 2.5,
+    "Maitland": 2.5,
+    "Holly": 2.5,
+    "Gibney": 2.5,
+    "Glory": 2.5,
+    "Marcy": 2.5,
+    "Alec": 2.5,
+    "Pelley": 2.5,
+    "Howie": 2.5,
+    "Yunis": 2.5,
+    "Sablo": 2.5,
+    "Jack": 2.5,
+    "Hoskins": 2.5,
+    "Claude": 2.5,
+    "Bolton": 2.5,
+    "El": 2.5,
+    "Cuco": 2.5,
+    "Flint": 2.5
+  },
+  "replacements": {}
+}

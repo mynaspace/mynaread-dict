@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "publication_year": "1987",
+    "language": "en"
+  },
+  "hotwords": {
+    "Toru": 2.5,
+    "Watanabe": 2.5,
+    "Naoko": 2.5,
+    "Midori": 2.5,
+    "Kobayashi": 2.5,
+    "Kizuki": 2.5,
+    "Reiko": 2.5,
+    "Ishida": 2.5,
+    "Nagasawa": 2.5,
+    "Hatsumi": 2.5,
+    "Storm": 2.5,
+    "Trooper": 2.5,
+    "Ami": 2.5,
+    "Hostel": 2.5,
+    "Kyoto": 2.5,
+    "Tokyo": 2.5,
+    "Waseda": 2.5,
+    "Beatles": 2.5,
+    "Norwegian": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Klara and the Sun",
+    "author": "Kazuo Ishiguro",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Klara": 2.5,
+    "Josie": 2.5,
+    "Chrissie": 2.5,
+    "Rick": 2.5,
+    "Helen": 2.5,
+    "Paul": 2.5,
+    "Arthur": 2.5,
+    "Rosa": 2.5,
+    "Rex": 2.5,
+    "Melania": 2.5,
+    "Capaldi": 2.5,
+    "AF": 2.5,
+    "Artificial": 2.5,
+    "B2": 2.5,
+    "B3": 2.5,
+    "Cootings": 2.5,
+    "McBain": 2.5,
+    "Morgan": 2.5
+  },
+  "replacements": {}
+}

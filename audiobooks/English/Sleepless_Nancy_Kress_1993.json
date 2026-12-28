@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Sleepless",
+    "author": "Nancy Kress",
+    "publication_year": "1993",
+    "language": "en"
+  },
+  "hotwords": {
+    "Leisha": 2.5,
+    "Camden": 2.5,
+    "Alice": 2.5,
+    "Roger": 2.5,
+    "Elizabeth": 2.5,
+    "Yagai": 2.5,
+    "Kenzo": 2.5,
+    "Yagaiism": 2.5,
+    "Sleepless": 2.5,
+    "Sleepers": 2.5,
+    "SuperSleepless": 2.5,
+    "Tony": 2.5,
+    "Individuation": 2.5,
+    "Sanctuary": 2.5,
+    "Jennifer": 2.5,
+    "Sharifi": 2.5,
+    "Miranda": 2.5,
+    "Misha": 2.5
+  },
+  "replacements": {}
+}

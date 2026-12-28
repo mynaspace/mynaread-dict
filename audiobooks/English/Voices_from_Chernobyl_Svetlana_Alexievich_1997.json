@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Voices from Chernobyl",
+    "author": "Svetlana Alexievich",
+    "publication_year": "1997",
+    "language": "en"
+  },
+  "hotwords": {
+    "Chernobyl": 2.5,
+    "Pripyat": 2.5,
+    "Lyudmila": 2.5,
+    "Ignatenko": 2.5,
+    "Vasily": 2.5,
+    "Belarus": 2.5,
+    "Gomel": 2.5,
+    "Mogilev": 2.5,
+    "Polessye": 2.5,
+    "Sarcophagus": 2.5,
+    "liquidators": 2.5,
+    "dosimeter": 2.5,
+    "strontium": 2.5,
+    "cesium": 2.5
+  },
+  "replacements": {}
+}

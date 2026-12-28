@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Full Dark, No Stars",
+    "author": "Stephen King",
+    "publication_year": "2010",
+    "language": "en"
+  },
+  "hotwords": {
+    "Wilfred": 2.5,
+    "James": 2.5,
+    "Arlette": 2.5,
+    "Henry": 2.5,
+    "Tess": 2.5,
+    "Streeter": 2.5,
+    "Darcy": 2.5,
+    "Anderson": 2.5,
+    "Bob": 2.5,
+    "Hemingford": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Dreamsnake",
+    "author": "Vonda N. McIntyre",
+    "publication_year": "1978",
+    "language": "en"
+  },
+  "hotwords": {
+    "Arevin": 2.5,
+    "Melissa": 2.5,
+    "Jesse": 2.5,
+    "Grum": 2.5,
+    "Merideth": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Cujo",
+    "author": "Stephen King",
+    "publication_year": "1981",
+    "language": "en"
+  },
+  "hotwords": {
+    "Cujo": 2.5,
+    "Donna": 2.5,
+    "Trenton": 2.5,
+    "Vic": 2.5,
+    "Tad": 2.5,
+    "Brett": 2.5,
+    "Camber": 2.5,
+    "Joe": 2.5,
+    "Charity": 2.5,
+    "Steve": 2.5,
+    "Kemp": 2.5,
+    "Bannerman": 2.5,
+    "rabies": 2.5,
+    "Pinto": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "James",
+    "author": "Percival Everett",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jim": 2.5,
+    "James": 2.5,
+    "Huck": 2.5,
+    "Huckleberry": 2.5,
+    "Finn": 2.5,
+    "Sadie": 2.5,
+    "Lizzie": 2.5,
+    "Watson": 2.5,
+    "Douglas": 2.5,
+    "Thatcher": 2.5,
+    "Pap": 2.5,
+    "Daniel": 2.5,
+    "Decatur": 2.5,
+    "Emmett": 2.5,
+    "Norman": 2.5,
+    "Hopkins": 2.5,
+    "Brock": 2.5,
+    "Hannibal": 2.5,
+    "Jackson": 2.5,
+    "Cairo": 2.5,
+    "Mississippi": 2.5,
+    "Voltaire": 2.5,
+    "Locke": 2.5,
+    "Rousseau": 2.5
+  },
+  "replacements": {}
+}

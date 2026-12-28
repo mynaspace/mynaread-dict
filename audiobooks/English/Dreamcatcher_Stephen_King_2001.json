@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Dreamcatcher",
+    "author": "Stephen King",
+    "publication_year": "2001",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jonesy": 2.5,
+    "Gary": 2.5,
+    "Jones": 2.5,
+    "Beaver": 2.5,
+    "Clarendon": 2.5,
+    "Henry": 2.5,
+    "Devlin": 2.5,
+    "Pete": 2.5,
+    "Moore": 2.5,
+    "Duddits": 2.5,
+    "Douglas": 2.5,
+    "Cavell": 2.5,
+    "Abraham": 2.5,
+    "Kurtz": 2.5,
+    "Owen": 2.5,
+    "Underhill": 2.5,
+    "byrus": 2.5,
+    "Ripley": 2.5,
+    "Jefferson": 2.5,
+    "Tract": 2.5
+  },
+  "replacements": {}
+}

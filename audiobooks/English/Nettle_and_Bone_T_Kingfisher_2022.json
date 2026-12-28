@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "Nettle & Bone",
+    "author": "T. Kingfisher",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Marra": 2.5,
+    "Kania": 2.5,
+    "Damia": 2.5,
+    "Vorling": 2.5,
+    "Fenris": 2.5,
+    "Agnes": 2.5,
+    "Dust-wife": 2.5,
+    "Bonita": 2.5
+  },
+  "replacements": {}
+}

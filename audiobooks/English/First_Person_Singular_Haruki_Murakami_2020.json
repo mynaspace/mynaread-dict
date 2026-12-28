@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "First Person Singular",
+    "author": "Haruki Murakami",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Shinagawa": 2.5,
+    "Yakult": 2.5,
+    "Swallows": 2.5,
+    "Charlie": 2.5,
+    "Parker": 2.5,
+    "Bossa": 2.5,
+    "Nova": 2.5,
+    "Schumann": 2.5,
+    "Carnaval": 2.5,
+    "Beatles": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "The Four Winds",
+    "author": "Kristin Hannah",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Elsa": 2.5,
+    "Wolcott": 2.5,
+    "Martinelli": 2.5,
+    "Rafe": 2.5,
+    "Loreda": 2.5,
+    "Ant": 2.5,
+    "Anthony": 2.5,
+    "Tony": 2.5,
+    "Rose": 2.5,
+    "Jack": 2.5,
+    "Deanna": 2.5,
+    "Jean": 2.5,
+    "Dalhart": 2.5,
+    "Texas": 2.5,
+    "Panhandle": 2.5,
+    "San": 2.5,
+    "Joaquin": 2.5,
+    "Welty": 2.5,
+    "Okie": 2.5
+  },
+  "replacements": {}
+}

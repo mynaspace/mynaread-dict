@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "Mortal Engines",
+    "author": "Philip Reeve",
+    "publication_year": "2001",
+    "language": "en"
+  },
+  "hotwords": {
+    "Tom": 2.5,
+    "Natsworthy": 2.5,
+    "Hester": 2.5,
+    "Shaw": 2.5,
+    "Anna": 2.5,
+    "Fang": 2.5,
+    "Shrike": 2.5,
+    "Thaddeus": 2.5,
+    "Valentine": 2.5,
+    "Katherine": 2.5,
+    "Chudleigh": 2.5,
+    "Pomeroy": 2.5,
+    "Nimrod": 2.5,
+    "Pennyroyal": 2.5,
+    "Wren": 2.5,
+    "Theo": 2.5,
+    "Ngoni": 2.5,
+    "Freya": 2.5,
+    "Rasmussen": 2.5,
+    "Fishcake": 2.5,
+    "Stalker": 2.5,
+    "Medusa": 2.5,
+    "Darwinism": 2.5,
+    "Anchorage": 2.5,
+    "Arkangel": 2.5,
+    "Salthook": 2.5,
+    "Shan": 2.5,
+    "Guo": 2.5,
+    "Anti-Traction": 2.5
+  },
+  "replacements": {}
+}

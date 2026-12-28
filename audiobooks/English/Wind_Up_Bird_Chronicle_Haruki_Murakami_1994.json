@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "The Wind-Up Bird Chronicle",
+    "author": "Haruki Murakami",
+    "publication_year": "1994",
+    "language": "en"
+  },
+  "hotwords": {
+    "Toru": 2.5,
+    "Okada": 2.5,
+    "Kumiko": 2.5,
+    "Noboru": 2.5,
+    "Wataya": 2.5,
+    "Malta": 2.5,
+    "Kano": 2.5,
+    "Creta": 2.5,
+    "May": 2.5,
+    "Kasahara": 2.5,
+    "Mamiya": 2.5,
+    "Nutmeg": 2.5,
+    "Cinnamon": 2.5,
+    "Akasaka": 2.5,
+    "Boris": 2.5,
+    "Manshukuo": 2.5,
+    "Nomonhan": 2.5,
+    "Setagaya": 2.5,
+    "Miyawaki": 2.5,
+    "Honda": 2.5,
+    "Ushikawa": 2.5,
+    "Rossini": 2.5,
+    "Thieving": 2.5
+  },
+  "replacements": {}
+}

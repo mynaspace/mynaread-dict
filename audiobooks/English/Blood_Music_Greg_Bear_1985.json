@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Blood Music",
+    "author": "Greg Bear",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Vergil": 2.5,
+    "Ulam": 2.5,
+    "Edward": 2.5,
+    "Milligan": 2.5,
+    "Michael": 2.5,
+    "Bernard": 2.5,
+    "Suzy": 2.5,
+    "McKenzie": 2.5,
+    "Gail": 2.5,
+    "Genetron": 2.5,
+    "Noocytes": 2.5,
+    "noosphere": 2.5,
+    "lymphocytes": 2.5,
+    "biochips": 2.5,
+    "monomolecular": 2.5
+  },
+  "replacements": {}
+}

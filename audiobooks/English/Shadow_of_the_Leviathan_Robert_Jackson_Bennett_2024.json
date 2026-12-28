@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Shadow of the Leviathan",
+    "author": "Robert Jackson Bennett",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ana": 2.5,
+    "Dolabra": 2.5,
+    "Dinios": 2.5,
+    "Kol": 2.5,
+    "Din": 2.5,
+    "Tain": 2.5,
+    "Haza": 2.5,
+    "Miljin": 2.5,
+    "Stryke": 2.5,
+    "Blas": 2.5,
+    "Khanum": 2.5,
+    "Daret": 2.5,
+    "Iyal": 2.5,
+    "leviathan": 2.5,
+    "engraver": 2.5,
+    "dappleglass": 2.5,
+    "augury": 2.5,
+    "canton": 2.5,
+    "Oypat": 2.5,
+    "Talagray": 2.5,
+    "Yarrow": 2.5
+  },
+  "replacements": {}
+}

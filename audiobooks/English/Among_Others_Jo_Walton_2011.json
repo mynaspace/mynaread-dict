@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Among Others",
+    "author": "Jo Walton",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Mori": 2.5,
+    "Morwenna": 2.5,
+    "Phelps": 2.5,
+    "Morganna": 2.5,
+    "Daniel": 2.5,
+    "Wim": 2.5,
+    "Glenda": 2.5,
+    "Elen": 2.5,
+    "Arfon": 2.5,
+    "Arddun": 2.5,
+    "Wales": 2.5,
+    "Arlinghurst": 2.5
+  },
+  "replacements": {}
+}

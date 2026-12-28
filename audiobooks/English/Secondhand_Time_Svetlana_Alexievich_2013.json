@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Secondhand Time",
+    "author": "Svetlana Alexievich",
+    "publication_year": "2013",
+    "language": "en"
+  },
+  "hotwords": {
+    "Gorbachev": 2.5,
+    "Yeltsin": 2.5,
+    "Perestroika": 2.5,
+    "Glasnost": 2.5,
+    "Kremlin": 2.5,
+    "KGB": 2.5,
+    "Gulag": 2.5,
+    "Homo": 2.5,
+    "Sovieticus": 2.5,
+    "Chechnya": 2.5,
+    "Abkhazia": 2.5,
+    "Baku": 2.5,
+    "Tbilisi": 2.5,
+    "Grozny": 2.5,
+    "Brezhnev": 2.5,
+    "Andropov": 2.5
+  },
+  "replacements": {}
+}

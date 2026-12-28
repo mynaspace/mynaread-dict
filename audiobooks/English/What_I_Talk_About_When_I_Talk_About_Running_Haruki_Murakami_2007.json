@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "What I Talk About When I Talk About Running",
+    "author": "Haruki Murakami",
+    "publication_year": "2007",
+    "language": "en"
+  },
+  "hotwords": {
+    "Haruki": 2.5,
+    "Murakami": 2.5,
+    "Athens": 2.5,
+    "Saroma": 2.5,
+    "ultramarathon": 2.5,
+    "Honolulu": 2.5,
+    "York": 2.5,
+    "Boston": 2.5,
+    "Murakami-san": 2.5,
+    "Jingu": 2.5,
+    "Gaien": 2.5
+  },
+  "replacements": {}
+}

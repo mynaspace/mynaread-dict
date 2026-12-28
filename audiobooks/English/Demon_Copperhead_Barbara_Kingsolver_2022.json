@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Demon Copperhead",
+    "author": "Barbara Kingsolver",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Copperhead": 2.5,
+    "Damon": 2.5,
+    "Peggot": 2.5,
+    "June": 2.5,
+    "Emmy": 2.5,
+    "Maggy": 2.5,
+    "Stoner": 2.5,
+    "Angus": 2.5,
+    "Winfield": 2.5,
+    "Dori": 2.5,
+    "U-Haul": 2.5,
+    "Tommy": 2.5,
+    "Waddell": 2.5,
+    "Maggot": 2.5,
+    "Crickson": 2.5,
+    "McCobb": 2.5,
+    "Lee": 2.5,
+    "Appalachia": 2.5,
+    "Melungeon": 2.5,
+    "OxyContin": 2.5,
+    "Sterling": 2.5,
+    "Betsy": 2.5,
+    "Rose": 2.5,
+    "Dartle": 2.5
+  },
+  "replacements": {}
+}

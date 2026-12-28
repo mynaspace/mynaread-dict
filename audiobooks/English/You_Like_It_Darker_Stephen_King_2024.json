@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "You Like It Darker",
+    "author": "Stephen King",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Danny": 2.5,
+    "Coughlin": 2.5,
+    "Jalbert": 2.5,
+    "Vic": 2.5,
+    "Trenton": 2.5,
+    "Rattlesnakes": 2.5,
+    "Duma": 2.5,
+    "Willie": 2.5,
+    "Weirdo": 2.5,
+    "Laurie": 2.5,
+    "Finn": 2.5,
+    "Turbulence": 2.5
+  },
+  "replacements": {}
+}

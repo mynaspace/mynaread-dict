@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Misery",
+    "author": "Stephen King",
+    "publication_year": "1987",
+    "language": "en"
+  },
+  "hotwords": {
+    "Paul": 2.5,
+    "Sheldon": 2.5,
+    "Annie": 2.5,
+    "Wilkes": 2.5,
+    "Misery": 2.5,
+    "Chastain": 2.5,
+    "Buster": 2.5,
+    "Sidewinder": 2.5,
+    "hobbling": 2.5,
+    "typewriter": 2.5
+  },
+  "replacements": {}
+}

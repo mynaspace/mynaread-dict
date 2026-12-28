@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "Villains",
+    "author": "V. E. Schwab",
+    "publication_year": "2013",
+    "language": "en"
+  },
+  "hotwords": {
+    "Victor": 2.5,
+    "Vale": 2.5,
+    "Eli": 2.5,
+    "Ever": 2.5,
+    "Sydney": 2.5,
+    "Clarke": 2.5,
+    "Mitch": 2.5,
+    "Turner": 2.5,
+    "Dol": 2.5,
+    "Serena": 2.5,
+    "Marcella": 2.5,
+    "Riggins": 2.5,
+    "June": 2.5,
+    "Stell": 2.5,
+    "EO": 2.5,
+    "ExtraOrdinary": 2.5,
+    "Merit": 2.5,
+    "Lockland": 2.5,
+    "Angler": 2.5,
+    "EON": 2.5,
+    "Dominic": 2.5,
+    "Jonathan": 2.5,
+    "Stroud": 2.5
+  },
+  "replacements": {}
+}

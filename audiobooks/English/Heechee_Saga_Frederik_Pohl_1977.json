@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Heechee Saga",
+    "author": "Frederik Pohl",
+    "publication_year": "1977",
+    "language": "en"
+  },
+  "hotwords": {
+    "Robinette": 2.5,
+    "Broadhead": 2.5,
+    "Rob": 2.5,
+    "Sigfrid": 2.5,
+    "Shrink": 2.5,
+    "Gelle-Klara": 2.5,
+    "Moynlin": 2.5,
+    "Essie": 2.5,
+    "Albert": 2.5,
+    "Einstein": 2.5,
+    "Heechee": 2.5,
+    "Gateway": 2.5,
+    "Kugelblitz": 2.5,
+    "Foe": 2.5,
+    "Assassins": 2.5,
+    "Venus": 2.5,
+    "Chopper": 2.5,
+    "Peggy": 2.5,
+    "Planet": 2.5,
+    "Tani": 2.5
+  },
+  "replacements": {}
+}

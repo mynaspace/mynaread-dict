@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Snow Queen",
+    "author": "Joan D. Vinge",
+    "publication_year": "1980",
+    "language": "en"
+  },
+  "hotwords": {
+    "Arienrhod": 2.5,
+    "Sparks": 2.5,
+    "BZ": 2.5,
+    "Gundhalinu": 2.5,
+    "Jerusha": 2.5,
+    "Pala": 2.5,
+    "Starbuck": 2.5,
+    "Torin": 2.5,
+    "Tiamat": 2.5,
+    "Carbuncle": 2.5,
+    "Kharemough": 2.5,
+    "Hegemony": 2.5,
+    "Sibyl": 2.5,
+    "mers": 2.5
+  },
+  "replacements": {}
+}

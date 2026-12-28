@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Billy Summers",
+    "author": "Stephen King",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Billy": 2.5,
+    "Summers": 2.5,
+    "Alice": 2.5,
+    "Maxwell": 2.5,
+    "Bucky": 2.5,
+    "Hanson": 2.5,
+    "Nick": 2.5,
+    "Majarian": 2.5,
+    "Ken": 2.5,
+    "Hoff": 2.5,
+    "Joel": 2.5,
+    "Allen": 2.5,
+    "Overlook": 2.5,
+    "Bluff": 2.5
+  },
+  "replacements": {}
+}

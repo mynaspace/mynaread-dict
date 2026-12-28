@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "My Early Life",
+    "author": "Winston Churchill",
+    "publication_year": "1930",
+    "language": "en"
+  },
+  "hotwords": {
+    "Winston": 2.5,
+    "Churchill": 2.5,
+    "Randolph": 2.5,
+    "Jennie": 2.5,
+    "Jerome": 2.5,
+    "Blenheim": 2.5,
+    "Harrow": 2.5,
+    "Sandhurst": 2.5,
+    "Omdurman": 2.5,
+    "Malakand": 2.5,
+    "Boer": 2.5,
+    "Haldane": 2.5,
+    "Kitchener": 2.5,
+    "Curzon": 2.5,
+    "Chamberlain": 2.5,
+    "Asquith": 2.5
+  },
+  "replacements": {}
+}

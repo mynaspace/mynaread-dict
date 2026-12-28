@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "publication_year": "1922",
+    "language": "en"
+  },
+  "hotwords": {
+    "Siddhartha": 2.5,
+    "Govinda": 2.5,
+    "Kamala": 2.5,
+    "Kamaswami": 2.5,
+    "Vasudeva": 2.5,
+    "Gotama": 2.5,
+    "Samanas": 2.5,
+    "Sansara": 2.5,
+    "Om": 2.5,
+    "Brahmin": 2.5,
+    "Jetavana": 2.5
+  },
+  "replacements": {}
+}

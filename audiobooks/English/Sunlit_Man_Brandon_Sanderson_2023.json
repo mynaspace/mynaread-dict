@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Sunlit Man",
+    "author": "Brandon Sanderson",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nomad": 2.5,
+    "Sigzil": 2.5,
+    "Aux": 2.5,
+    "Auxiliary": 2.5,
+    "Rebekah": 2.5,
+    "Elegy": 2.5,
+    "Zeal": 2.5,
+    "Cinder": 2.5,
+    "Canticle": 2.5,
+    "Sunheart": 2.5,
+    "Scadrian": 2.5,
+    "Threnodite": 2.5,
+    "Investiture": 2.5,
+    "Skip": 2.5,
+    "Dawnshard": 2.5,
+    "hoverbike": 2.5
+  },
+  "replacements": {}
+}

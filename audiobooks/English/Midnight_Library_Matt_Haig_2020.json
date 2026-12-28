@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "The Midnight Library",
+    "author": "Matt Haig",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nora": 2.5,
+    "Elm": 2.5,
+    "Joe": 2.5,
+    "Izzy": 2.5,
+    "Ravi": 2.5,
+    "Hugo": 2.5,
+    "Lefevre": 2.5,
+    "Voltaire": 2.5,
+    "Bedford": 2.5,
+    "Svalbard": 2.5,
+    "Dylan": 2.5,
+    "Molly": 2.5,
+    "Joanna": 2.5,
+    "Thoreau": 2.5,
+    "multiverse": 2.5
+  },
+  "replacements": {}
+}

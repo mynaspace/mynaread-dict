@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Autonomous",
+    "author": "Annalee Newitz",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jack": 2.5,
+    "Chen": 2.5,
+    "Judith": 2.5,
+    "Paladin": 2.5,
+    "Eliasz": 2.5,
+    "Zacuity": 2.5,
+    "Threezed": 2.5,
+    "Krish": 2.5,
+    "Med": 2.5,
+    "Fang": 2.5,
+    "Zed": 2.5,
+    "Mikhail": 2.5,
+    "Bug": 2.5,
+    "Casablanca": 2.5,
+    "Saskatoon": 2.5
+  },
+  "replacements": {}
+}

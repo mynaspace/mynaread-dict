@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Tommyknockers",
+    "author": "Stephen King",
+    "publication_year": "1987",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bobbi": 2.5,
+    "Anderson": 2.5,
+    "Jim": 2.5,
+    "Gardener": 2.5,
+    "Gard": 2.5,
+    "Ev": 2.5,
+    "Hillman": 2.5,
+    "Ruth": 2.5,
+    "McCausland": 2.5,
+    "Becka": 2.5,
+    "Paulson": 2.5,
+    "Haven": 2.5,
+    "Tommyknockers": 2.5,
+    "Altair": 2.5,
+    "Hilly": 2.5,
+    "Brown": 2.5
+  },
+  "replacements": {}
+}

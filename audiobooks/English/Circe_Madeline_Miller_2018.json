@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "title": "Circe",
+    "author": "Madeline Miller",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Circe": 2.5,
+    "Helios": 2.5,
+    "Perse": 2.5,
+    "Aeetes": 2.5,
+    "Pasiphae": 2.5,
+    "Glaucus": 2.5,
+    "Scylla": 2.5,
+    "Aiaia": 2.5,
+    "Hermes": 2.5,
+    "Odysseus": 2.5,
+    "Telegonus": 2.5,
+    "Telemachus": 2.5,
+    "Penelope": 2.5,
+    "Athena": 2.5,
+    "Daedalus": 2.5,
+    "Minos": 2.5,
+    "Minotaur": 2.5,
+    "Ariadne": 2.5,
+    "Medea": 2.5,
+    "Jason": 2.5,
+    "Trygon": 2.5,
+    "Prometheus": 2.5,
+    "pharmaka": 2.5,
+    "Oceanus": 2.5,
+    "Tethys": 2.5,
+    "moly": 2.5
+  },
+  "replacements": {}
+}

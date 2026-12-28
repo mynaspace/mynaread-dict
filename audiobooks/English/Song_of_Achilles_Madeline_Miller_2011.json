@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Patroclus": 2.5,
+    "Achilles": 2.5,
+    "Thetis": 2.5,
+    "Peleus": 2.5,
+    "Chiron": 2.5,
+    "Deidamia": 2.5,
+    "Pyrrhus": 2.5,
+    "Neoptolemus": 2.5,
+    "Briseis": 2.5,
+    "Agamemnon": 2.5,
+    "Menelaus": 2.5,
+    "Odysseus": 2.5,
+    "Ajax": 2.5,
+    "Diomedes": 2.5,
+    "Hector": 2.5,
+    "Priam": 2.5,
+    "Paris": 2.5,
+    "Helen": 2.5,
+    "Phthia": 2.5,
+    "Scyros": 2.5,
+    "Pelion": 2.5,
+    "Troy": 2.5,
+    "Iphigenia": 2.5,
+    "Aulis": 2.5,
+    "Myrmidons": 2.5,
+    "Scamander": 2.5
+  },
+  "replacements": {}
+}

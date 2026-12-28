@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Borne",
+    "author": "Jeff VanderMeer",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Rachel": 2.5,
+    "Wick": 2.5,
+    "Borne": 2.5,
+    "Mord": 2.5,
+    "Magician": 2.5,
+    "Charlie": 2.5,
+    "Astronauts": 2.5,
+    "Chen": 2.5,
+    "Grayson": 2.5,
+    "Sarah": 2.5,
+    "Moss": 2.5,
+    "Balcony": 2.5,
+    "Cliffs": 2.5,
+    "Leviathan": 2.5
+  },
+  "replacements": {}
+}

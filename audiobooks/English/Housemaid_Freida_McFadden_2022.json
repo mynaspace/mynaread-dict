@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "The Housemaid",
+    "author": "Freida McFadden",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Millie": 2.5,
+    "Calloway": 2.5,
+    "Wilhelmina": 2.5,
+    "Nina": 2.5,
+    "Winchester": 2.5,
+    "Andrew": 2.5,
+    "Cecelia": 2.5,
+    "Enzo": 2.5,
+    "Accardi": 2.5,
+    "Evelyn": 2.5,
+    "Wendy": 2.5,
+    "Garrick": 2.5,
+    "Douglas": 2.5,
+    "Brock": 2.5,
+    "Suzette": 2.5,
+    "Jonathan": 2.5,
+    "Bronx": 2.5,
+    "Rikers": 2.5,
+    "Connors": 2.5,
+    "Marybeth": 2.5,
+    "Janice": 2.5,
+    "Russell": 2.5,
+    "Martha": 2.5
+  },
+  "replacements": {}
+}

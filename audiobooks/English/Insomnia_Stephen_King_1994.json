@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Insomnia",
+    "author": "Stephen King",
+    "publication_year": "1994",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ralph": 2.5,
+    "Roberts": 2.5,
+    "Lois": 2.5,
+    "Chasse": 2.5,
+    "Ed": 2.5,
+    "Deepneau": 2.5,
+    "Helen": 2.5,
+    "Natalie": 2.5,
+    "Clotho": 2.5,
+    "Lachesis": 2.5,
+    "Atropos": 2.5,
+    "Dorrance": 2.5,
+    "Marso": 2.5,
+    "McGovern": 2.5,
+    "Derry": 2.5
+  },
+  "replacements": {}
+}

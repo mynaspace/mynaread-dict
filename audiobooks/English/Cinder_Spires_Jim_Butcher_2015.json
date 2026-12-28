@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "The Cinder Spires",
+    "author": "Jim Butcher",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Grimm": 2.5,
+    "Gwen": 2.5,
+    "Lancaster": 2.5,
+    "Bridget": 2.5,
+    "Tagwynn": 2.5,
+    "Rowl": 2.5,
+    "Benedict": 2.5,
+    "Sorel": 2.5,
+    "Folly": 2.5,
+    "Ferus": 2.5,
+    "Bayard": 2.5,
+    "Vitas": 2.5,
+    "Cavendish": 2.5,
+    "Espira": 2.5,
+    "Albion": 2.5,
+    "Aurora": 2.5,
+    "Olympia": 2.5,
+    "Predator": 2.5,
+    "Mistshark": 2.5,
+    "Aetheric": 2.5,
+    "aether": 2.5,
+    "etherist": 2.5,
+    "warriorborn": 2.5,
+    "silkweaver": 2.5
+  },
+  "replacements": {}
+}

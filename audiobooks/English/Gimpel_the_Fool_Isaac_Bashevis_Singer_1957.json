@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Gimpel the Fool",
+    "author": "Isaac Bashevis Singer",
+    "publication_year": "1957",
+    "language": "en"
+  },
+  "hotwords": {
+    "Gimpel": 2.5,
+    "Elka": 2.5,
+    "Frampol": 2.5,
+    "Yiddish": 2.5,
+    "dybbuk": 2.5,
+    "kaddish": 2.5,
+    "challah": 2.5,
+    "shtetl": 2.5,
+    "Chelm": 2.5,
+    "Zeidel": 2.5,
+    "Beres": 2.5,
+    "Krasny": 2.5
+  },
+  "replacements": {}
+}

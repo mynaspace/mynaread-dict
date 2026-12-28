@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Powerless",
+    "author": "Lauren Roberts",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Paedyn": 2.5,
+    "Gray": 2.5,
+    "Kai": 2.5,
+    "Azer": 2.5,
+    "Kitt": 2.5,
+    "Adelena": 2.5,
+    "Adeline": 2.5,
+    "Blair": 2.5,
+    "Jax": 2.5,
+    "Mak": 2.5,
+    "Lenny": 2.5,
+    "Ace": 2.5,
+    "Ellie": 2.5,
+    "Ilya": 2.5,
+    "Elites": 2.5,
+    "Silencers": 2.5,
+    "Mundanes": 2.5,
+    "Edric": 2.5,
+    "Calum": 2.5
+  },
+  "replacements": {}
+}

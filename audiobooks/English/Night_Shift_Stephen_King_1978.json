@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "Night Shift",
+    "author": "Stephen King",
+    "publication_year": "1978",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jerusalem": 2.5,
+    "Boogeyman": 2.5,
+    "Matter": 2.5,
+    "Manglers": 2.5,
+    "Ledge": 2.5,
+    "Quitters": 2.5,
+    "Malachi": 2.5,
+    "Isaac": 2.5,
+    "Gatlin": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Cycle of the Werewolf",
+    "author": "Stephen King",
+    "publication_year": "1983",
+    "language": "en"
+  },
+  "hotwords": {
+    "Marty": 2.5,
+    "Coslaw": 2.5,
+    "Lester": 2.5,
+    "Lowe": 2.5,
+    "Stella": 2.5,
+    "Randolph": 2.5,
+    "Brady": 2.5,
+    "Kincaid": 2.5,
+    "Al": 2.5,
+    "Arnie": 2.5,
+    "Westrum": 2.5,
+    "Tarker": 2.5,
+    "Mills": 2.5,
+    "lycanthrope": 2.5
+  },
+  "replacements": {}
+}

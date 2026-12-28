@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "This Immortal",
+    "author": "Roger Zelazny",
+    "publication_year": "1965",
+    "language": "en"
+  },
+  "hotwords": {
+    "Conrad": 2.5,
+    "Nomikos": 2.5,
+    "Cort": 2.5,
+    "Myshtigo": 2.5,
+    "Cassandra": 2.5,
+    "Hasan": 2.5,
+    "Diane": 2.5,
+    "Phil": 2.5,
+    "Graves": 2.5,
+    "Dosadi": 2.5,
+    "Vegans": 2.5,
+    "Karaghiosis": 2.5,
+    "Kallikanzaros": 2.5,
+    "Radamanthus": 2.5,
+    "Thessaly": 2.5,
+    "Athos": 2.5
+  },
+  "replacements": {}
+}

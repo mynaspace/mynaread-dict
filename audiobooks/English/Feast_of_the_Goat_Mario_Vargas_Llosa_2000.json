@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "The Feast of the Goat",
+    "author": "Mario Vargas Llosa",
+    "publication_year": "2000",
+    "language": "en"
+  },
+  "hotwords": {
+    "Urania": 2.5,
+    "Cabral": 2.5,
+    "Agustin": 2.5,
+    "Rafael": 2.5,
+    "Trujillo": 2.5,
+    "Ramfis": 2.5,
+    "Johnny": 2.5,
+    "Abbes": 2.5,
+    "Garcia": 2.5,
+    "Joaquin": 2.5,
+    "Balaguer": 2.5,
+    "Antonio": 2.5,
+    "Maza": 2.5,
+    "Imbert": 2.5,
+    "Amiama": 2.5,
+    "Estrella": 2.5,
+    "Sadhalá": 2.5,
+    "Ciudad": 2.5
+  },
+  "replacements": {}
+}

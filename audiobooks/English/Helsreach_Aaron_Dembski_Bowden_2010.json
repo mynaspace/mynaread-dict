@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Helsreach",
+    "author": "Aaron Dembski-Bowden",
+    "publication_year": "2010",
+    "language": "en"
+  },
+  "hotwords": {
+    "Grimaldus": 2.5,
+    "Merek": 2.5,
+    "Reclusiarch": 2.5,
+    "Andre": 2.5,
+    "Andrej": 2.5,
+    "Valova": 2.5,
+    "Priamus": 2.5,
+    "Bastilan": 2.5,
+    "Nerovar": 2.5,
+    "Cador": 2.5,
+    "Jurisian": 2.5,
+    "Zarha": 2.5,
+    "Mancora": 2.5,
+    "Yarrick": 2.5,
+    "Helsreach": 2.5,
+    "Armageddon": 2.5,
+    "Templars": 2.5,
+    "Astartes": 2.5,
+    "Oberon": 2.5,
+    "Ordinatus": 2.5,
+    "Ghazghkull": 2.5,
+    "Thraka": 2.5,
+    "Orks": 2.5,
+    "Gargant": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "New York 2140",
+    "author": "Kim Stanley Robinson",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Charlotte": 2.5,
+    "Armstrong": 2.5,
+    "Franklin": 2.5,
+    "Garr": 2.5,
+    "Vlade": 2.5,
+    "Mutt": 2.5,
+    "Jeff": 2.5,
+    "Amelia": 2.5,
+    "Gen": 2.5,
+    "Octaviusdottir": 2.5,
+    "Stefan": 2.5,
+    "Roberto": 2.5,
+    "Met": 2.5,
+    "Madison": 2.5,
+    "Intertidal": 2.5,
+    "Cloisters": 2.5
+  },
+  "replacements": {}
+}

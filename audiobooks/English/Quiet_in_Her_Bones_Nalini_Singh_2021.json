@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Quiet in Her Bones",
+    "author": "Nalini Singh",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Aarav": 2.5,
+    "Rai": 2.5,
+    "Nina": 2.5,
+    "Sami": 2.5,
+    "Vikram": 2.5,
+    "Devi": 2.5,
+    "Rajesh": 2.5,
+    "Ananya": 2.5,
+    "Cul-de-sac": 2.5,
+    "Waitakere": 2.5,
+    "Auckland": 2.5,
+    "Ponsonby": 2.5,
+    "Maori": 2.5,
+    "korma": 2.5,
+    "Rohan": 2.5,
+    "Dev": 2.5,
+    "Meera": 2.5,
+    "Kiran": 2.5
+  },
+  "replacements": {}
+}

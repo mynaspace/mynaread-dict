@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "Daisy Jones & The Six",
+    "author": "Taylor Jenkins Reid",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Daisy": 2.5,
+    "Jones": 2.5,
+    "Billy": 2.5,
+    "Dunne": 2.5,
+    "Camila": 2.5,
+    "Karen": 2.5,
+    "Sirko": 2.5,
+    "Graham": 2.5,
+    "Eddie": 2.5,
+    "Roundtree": 2.5,
+    "Warren": 2.5,
+    "Rhodes": 2.5,
+    "Pete": 2.5,
+    "Loving": 2.5,
+    "Chuck": 2.5,
+    "Rod": 2.5,
+    "Reyes": 2.5,
+    "Teddy": 2.5,
+    "Price": 2.5,
+    "Simone": 2.5,
+    "Jackson": 2.5,
+    "Nicky": 2.5,
+    "Aurora": 2.5,
+    "Troubadour": 2.5,
+    "Honeycomb": 2.5
+  },
+  "replacements": {}
+}

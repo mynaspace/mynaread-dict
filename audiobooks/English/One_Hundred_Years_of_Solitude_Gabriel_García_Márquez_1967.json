@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "publication_year": "1967",
+    "language": "en"
+  },
+  "hotwords": {
+    "Buendia": 2.5,
+    "Arcadio": 2.5,
+    "Aureliano": 2.5,
+    "Ursula": 2.5,
+    "Iguaran": 2.5,
+    "Amaranta": 2.5,
+    "Rebeca": 2.5,
+    "Remedios": 2.5,
+    "Pilar": 2.5,
+    "Ternera": 2.5,
+    "Melquiades": 2.5,
+    "Pietro": 2.5,
+    "Crespi": 2.5,
+    "Fernanda": 2.5,
+    "Carpio": 2.5,
+    "Meme": 2.5,
+    "Mauricio": 2.5,
+    "Babilonia": 2.5,
+    "Macondo": 2.5,
+    "Petra": 2.5,
+    "Cotes": 2.5,
+    "Gaston": 2.5,
+    "Cataure": 2.5
+  },
+  "replacements": {}
+}

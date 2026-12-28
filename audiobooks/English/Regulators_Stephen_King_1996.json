@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Regulators",
+    "author": "Stephen King",
+    "publication_year": "1996",
+    "language": "en"
+  },
+  "hotwords": {
+    "Audrey": 2.5,
+    "Wyler": 2.5,
+    "Seth": 2.5,
+    "Garin": 2.5,
+    "Collie": 2.5,
+    "Entragian": 2.5,
+    "Johnny": 2.5,
+    "Marinville": 2.5,
+    "Cynthia": 2.5,
+    "Smith": 2.5,
+    "Steve": 2.5,
+    "Ames": 2.5,
+    "Poplar": 2.5,
+    "Wentworth": 2.5,
+    "Tak": 2.5,
+    "MotoKops": 2.5
+  },
+  "replacements": {}
+}

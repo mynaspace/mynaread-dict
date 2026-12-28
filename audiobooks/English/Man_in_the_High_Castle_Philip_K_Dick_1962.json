@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Man in the High Castle",
+    "author": "Philip K. Dick",
+    "publication_year": "1962",
+    "language": "en"
+  },
+  "hotwords": {
+    "Juliana": 2.5,
+    "Frink": 2.5,
+    "Frank": 2.5,
+    "Nobusuke": 2.5,
+    "Tagomi": 2.5,
+    "Robert": 2.5,
+    "Childan": 2.5,
+    "Baynes": 2.5,
+    "Rudolf": 2.5,
+    "Wegener": 2.5,
+    "Hawthorne": 2.5,
+    "Abendsen": 2.5,
+    "Joe": 2.5,
+    "Cinnadella": 2.5,
+    "Grasshopper": 2.5,
+    "Ching": 2.5,
+    "Kempeitai": 2.5
+  },
+  "replacements": {}
+}

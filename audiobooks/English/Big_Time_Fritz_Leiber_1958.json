@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "The Big Time",
+    "author": "Fritz Leiber",
+    "publication_year": "1958",
+    "language": "en"
+  },
+  "hotwords": {
+    "Greta": 2.5,
+    "Forzane": 2.5,
+    "Sid": 2.5,
+    "Jagger": 2.5,
+    "Bruce": 2.5,
+    "Marchant": 2.5,
+    "Erich": 2.5,
+    "Hohenwald": 2.5,
+    "Maud": 2.5,
+    "Davies": 2.5,
+    "Lili": 2.5,
+    "Illy": 2.5,
+    "Recuperation": 2.5,
+    "Maintainer": 2.5
+  },
+  "replacements": {}
+}

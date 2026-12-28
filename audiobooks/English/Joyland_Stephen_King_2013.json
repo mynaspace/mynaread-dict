@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Joyland",
+    "author": "Stephen King",
+    "publication_year": "2013",
+    "language": "en"
+  },
+  "hotwords": {
+    "Devin": 2.5,
+    "Jones": 2.5,
+    "Erin": 2.5,
+    "Cook": 2.5,
+    "Tom": 2.5,
+    "Kennedy": 2.5,
+    "Annie": 2.5,
+    "Ross": 2.5,
+    "Mike": 2.5,
+    "Lane": 2.5,
+    "Easterbrook": 2.5,
+    "Rozzie": 2.5,
+    "Linda": 2.5,
+    "Joyland": 2.5
+  },
+  "replacements": {}
+}

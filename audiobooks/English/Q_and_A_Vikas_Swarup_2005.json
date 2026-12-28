@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Q & A",
+    "author": "Vikas Swarup",
+    "publication_year": "2005",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ram": 2.5,
+    "Mohammad": 2.5,
+    "Thomas": 2.5,
+    "Salim": 2.5,
+    "Ilyas": 2.5,
+    "Nita": 2.5,
+    "Gudiya": 2.5,
+    "Smita": 2.5,
+    "Prem": 2.5,
+    "Kumar": 2.5,
+    "Billy": 2.5,
+    "Nandy": 2.5,
+    "Shantaram": 2.5,
+    "Swapna": 2.5,
+    "Devi": 2.5,
+    "Dharavi": 2.5,
+    "Mumbai": 2.5,
+    "Agra": 2.5,
+    "Taj": 2.5,
+    "Mahal": 2.5,
+    "Chawla": 2.5,
+    "Juhu": 2.5,
+    "Bandra": 2.5,
+    "Punita": 2.5
+  },
+  "replacements": {}
+}

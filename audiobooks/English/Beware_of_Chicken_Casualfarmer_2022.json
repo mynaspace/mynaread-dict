@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Beware of Chicken",
+    "author": "Casualfarmer",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jin": 2.5,
+    "Rou": 2.5,
+    "Bi": 2.5,
+    "Meiling": 2.5,
+    "Tigu": 2.5,
+    "Chun": 2.5,
+    "Xiulan": 2.5,
+    "Wa": 2.5,
+    "Shi": 2.5,
+    "Ri": 2.5,
+    "Zu": 2.5,
+    "Peppa": 2.5,
+    "Hong": 2.5,
+    "Washy": 2.5,
+    "Fa": 2.5,
+    "Ram": 2.5,
+    "Verdant": 2.5,
+    "Azure": 2.5,
+    "Qi": 2.5,
+    "Dantian": 2.5,
+    "Bian": 2.5,
+    "Yun": 2.5,
+    "Ren": 2.5,
+    "Lu": 2.5
+  },
+  "replacements": {}
+}

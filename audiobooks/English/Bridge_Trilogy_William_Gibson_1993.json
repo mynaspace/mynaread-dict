@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "title": "Bridge Trilogy",
+    "author": "William Gibson",
+    "publication_year": "1993",
+    "language": "en"
+  },
+  "hotwords": {
+    "Chevette": 2.5,
+    "Berry": 2.5,
+    "Rydell": 2.5,
+    "Sublett": 2.5,
+    "Yamazaki": 2.5,
+    "Shinya": 2.5,
+    "Warbaby": 2.5,
+    "Skinner": 2.5,
+    "Loveless": 2.5,
+    "Svoboda": 2.5,
+    "Laney": 2.5,
+    "Colin": 2.5,
+    "Rei": 2.5,
+    "Toei": 2.5,
+    "Idoru": 2.5,
+    "Rez": 2.5,
+    "Lo/Rez": 2.5,
+    "Chia": 2.5,
+    "Petterson": 2.5,
+    "McKenzie": 2.5,
+    "Slitscan": 2.5,
+    "Maryalice": 2.5,
+    "Zona": 2.5,
+    "Rosa": 2.5,
+    "Konrad": 2.5,
+    "Fontaine": 2.5,
+    "Silencio": 2.5,
+    "Boomzilla": 2.5,
+    "Kowloon": 2.5,
+    "Hak": 2.5,
+    "Nam": 2.5,
+    "Dataplex": 2.5
+  },
+  "replacements": {}
+}

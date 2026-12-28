@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Babbitt",
+    "author": "Sinclair Lewis",
+    "publication_year": "1922",
+    "language": "en"
+  },
+  "hotwords": {
+    "George": 2.5,
+    "Babbitt": 2.5,
+    "Myra": 2.5,
+    "Paul": 2.5,
+    "Riesling": 2.5,
+    "Zilla": 2.5,
+    "Verona": 2.5,
+    "Ted": 2.5,
+    "Tinka": 2.5,
+    "Tanis": 2.5,
+    "Judique": 2.5,
+    "Chum": 2.5,
+    "Frink": 2.5,
+    "Vergil": 2.5,
+    "Gunch": 2.5,
+    "Seneca": 2.5,
+    "Doane": 2.5,
+    "Zenith": 2.5
+  },
+  "replacements": {}
+}

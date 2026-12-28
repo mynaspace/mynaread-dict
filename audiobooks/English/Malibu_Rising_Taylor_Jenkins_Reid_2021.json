@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Malibu Rising",
+    "author": "Taylor Jenkins Reid",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nina": 2.5,
+    "Riva": 2.5,
+    "Jay": 2.5,
+    "Hud": 2.5,
+    "Kit": 2.5,
+    "Mick": 2.5,
+    "June": 2.5,
+    "Costas": 2.5,
+    "Brandon": 2.5,
+    "Randall": 2.5,
+    "Ashley": 2.5,
+    "Lara": 2.5,
+    "Carrie": 2.5,
+    "Soto": 2.5,
+    "Ricky": 2.5,
+    "Tarantino": 2.5,
+    "Malibu": 2.5,
+    "Dume": 2.5,
+    "Zuma": 2.5
+  },
+  "replacements": {}
+}

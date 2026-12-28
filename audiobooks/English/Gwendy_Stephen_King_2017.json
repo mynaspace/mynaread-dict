@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Gwendy",
+    "author": "Stephen King",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Gwendy": 2.5,
+    "Peterson": 2.5,
+    "Richard": 2.5,
+    "Farris": 2.5,
+    "Norris": 2.5,
+    "Ridgewick": 2.5,
+    "Ryan": 2.5,
+    "Brown": 2.5,
+    "Frankie": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,43 @@
+{
+  "_meta": {
+    "title": "Sprawl",
+    "author": "William Gibson",
+    "publication_year": "1984",
+    "language": "en"
+  },
+  "hotwords": {
+    "Case": 2.5,
+    "Molly": 2.5,
+    "Millions": 2.5,
+    "Armitage": 2.5,
+    "Wintermute": 2.5,
+    "Neuromancer": 2.5,
+    "Dixie": 2.5,
+    "Flatline": 2.5,
+    "Peter": 2.5,
+    "Riviera": 2.5,
+    "Maelcum": 2.5,
+    "3Jane": 2.5,
+    "Tessier-Ashpool": 2.5,
+    "Count": 2.5,
+    "Zero": 2.5,
+    "Bobby": 2.5,
+    "Newmark": 2.5,
+    "Angie": 2.5,
+    "Mitchell": 2.5,
+    "Mona": 2.5,
+    "Lisa": 2.5,
+    "Chiba": 2.5,
+    "Freeside": 2.5,
+    "Straylight": 2.5,
+    "Sense/Net": 2.5,
+    "Hosaka": 2.5,
+    "Ono-Sendai": 2.5,
+    "icebreaker": 2.5,
+    "cyberdeck": 2.5,
+    "simstim": 2.5,
+    "Loa": 2.5,
+    "Zion": 2.5
+  },
+  "replacements": {}
+}

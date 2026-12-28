@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "title": "Bill Hodges Trilogy",
+    "author": "Stephen King",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bill": 2.5,
+    "Hodges": 2.5,
+    "Brady": 2.5,
+    "Hartsfield": 2.5,
+    "Holly": 2.5,
+    "Gibney": 2.5,
+    "Jerome": 2.5,
+    "Robinson": 2.5,
+    "Barbara": 2.5,
+    "Janes": 2.5,
+    "Olivia": 2.5,
+    "Trelawney": 2.5,
+    "Deborah": 2.5,
+    "Pete": 2.5,
+    "Huntley": 2.5,
+    "Isabelle": 2.5,
+    "Jaynes": 2.5,
+    "Morris": 2.5,
+    "Bellamy": 2.5,
+    "John": 2.5,
+    "Rothstein": 2.5,
+    "Peter": 2.5,
+    "Saubers": 2.5,
+    "Tina": 2.5,
+    "Felix": 2.5,
+    "Babineau": 2.5,
+    "Cora": 2.5,
+    "Zappit": 2.5,
+    "Mercedes": 2.5,
+    "Finders": 2.5,
+    "Keepers": 2.5
+  },
+  "replacements": {}
+}

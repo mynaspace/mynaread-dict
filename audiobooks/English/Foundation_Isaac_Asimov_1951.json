@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "publication_year": "1951",
+    "language": "en"
+  },
+  "hotwords": {
+    "Hari": 2.5,
+    "Seldon": 2.5,
+    "Gaal": 2.5,
+    "Dornick": 2.5,
+    "Salvor": 2.5,
+    "Hardin": 2.5,
+    "Hober": 2.5,
+    "Mallow": 2.5,
+    "Bel": 2.5,
+    "Riose": 2.5,
+    "Arkady": 2.5,
+    "Darell": 2.5,
+    "Mule": 2.5,
+    "Golan": 2.5,
+    "Trevize": 2.5,
+    "Janov": 2.5,
+    "Pelorat": 2.5,
+    "Bliss": 2.5,
+    "Daneel": 2.5,
+    "Olivaw": 2.5,
+    "Terminus": 2.5,
+    "Trantor": 2.5,
+    "Kalgan": 2.5,
+    "Gaia": 2.5,
+    "Anacreon": 2.5,
+    "Smyrno": 2.5,
+    "Psychohistory": 2.5,
+    "Encyclopedists": 2.5,
+    "Crisis": 2.5
+  },
+  "replacements": {}
+}

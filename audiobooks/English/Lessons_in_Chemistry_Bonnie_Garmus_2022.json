@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Lessons in Chemistry",
+    "author": "Bonnie Garmus",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Elizabeth": 2.5,
+    "Zott": 2.5,
+    "Calvin": 2.5,
+    "Evans": 2.5,
+    "Madeline": 2.5,
+    "Six-Thirty": 2.5,
+    "Harriet": 2.5,
+    "Sloane": 2.5,
+    "Walter": 2.5,
+    "Pine": 2.5,
+    "Amanda": 2.5,
+    "Hastings": 2.5,
+    "Donatti": 2.5,
+    "abiogenesis": 2.5,
+    "Frask": 2.5,
+    "Wakely": 2.5,
+    "Mason": 2.5,
+    "Boryweitz": 2.5,
+    "Avery": 2.5,
+    "Parker": 2.5,
+    "Lebensmal": 2.5,
+    "erg": 2.5
+  },
+  "replacements": {}
+}

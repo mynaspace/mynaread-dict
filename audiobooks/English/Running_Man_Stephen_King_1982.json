@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "The Running Man",
+    "author": "Stephen King",
+    "publication_year": "1982",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ben": 2.5,
+    "Richards": 2.5,
+    "Sheila": 2.5,
+    "Cathy": 2.5,
+    "Killian": 2.5,
+    "McCone": 2.5,
+    "Bradley": 2.5,
+    "Throckmorton": 2.5,
+    "Amelia": 2.5,
+    "Williams": 2.5,
+    "Co-Op": 2.5,
+    "Free-Vee": 2.5,
+    "Harding": 2.5,
+    "Bakersfield": 2.5,
+    "Derry": 2.5
+  },
+  "replacements": {}
+}

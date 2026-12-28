@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "title": "Blue Ant",
+    "author": "William Gibson",
+    "publication_year": "2003",
+    "language": "en"
+  },
+  "hotwords": {
+    "Cayce": 2.5,
+    "Pollard": 2.5,
+    "Hubertus": 2.5,
+    "Bigend": 2.5,
+    "Parkaboy": 2.5,
+    "Damien": 2.5,
+    "Boone": 2.5,
+    "Chu": 2.5,
+    "Dorotea": 2.5,
+    "Benedetti": 2.5,
+    "Hobbs": 2.5,
+    "Baranov": 2.5,
+    "Taki": 2.5,
+    "Margarita": 2.5,
+    "Voytek": 2.5,
+    "Biro": 2.5,
+    "Hollis": 2.5,
+    "Tito": 2.5,
+    "Milgrim": 2.5,
+    "Bobby": 2.5,
+    "Chombo": 2.5,
+    "Garreth": 2.5,
+    "Heidi": 2.5,
+    "Fetish": 2.5,
+    "Footage": 2.5,
+    "Volumetric": 2.5,
+    "locative": 2.5,
+    "Node": 2.5,
+    "Ufa": 2.5,
+    "Gabriel": 2.5,
+    "Hounds": 2.5
+  },
+  "replacements": {}
+}

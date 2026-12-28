@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Revival",
+    "author": "Stephen King",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jamie": 2.5,
+    "Morton": 2.5,
+    "Charles": 2.5,
+    "Jacobs": 2.5,
+    "Astrid": 2.5,
+    "Soderberg": 2.5,
+    "Hugh": 2.5,
+    "Yates": 2.5,
+    "Brianna": 2.5,
+    "Con": 2.5,
+    "Harlow": 2.5,
+    "Vermis": 2.5,
+    "Mysteriis": 2.5
+  },
+  "replacements": {}
+}

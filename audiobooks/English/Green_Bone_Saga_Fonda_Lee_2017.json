@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "title": "The Green Bone Saga",
+    "author": "Fonda Lee",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kaul": 2.5,
+    "Hilo": 2.5,
+    "Shae": 2.5,
+    "Lan": 2.5,
+    "Anden": 2.5,
+    "Sen": 2.5,
+    "Wen": 2.5,
+    "Maik": 2.5,
+    "Kehn": 2.5,
+    "Tar": 2.5,
+    "Ayt": 2.5,
+    "Mada": 2.5,
+    "Gont": 2.5,
+    "Asch": 2.5,
+    "Bero": 2.5,
+    "Kekon": 2.5,
+    "Janloon": 2.5,
+    "bioenergetic": 2.5,
+    "SN1": 2.5,
+    "Pillar": 2.5,
+    "Abukei": 2.5,
+    "Espenia": 2.5,
+    "Shotarian": 2.5,
+    "Yashien": 2.5,
+    "Oortoko": 2.5,
+    "Ru": 2.5,
+    "Niko": 2.5,
+    "Jaya": 2.5,
+    "Hami": 2.5,
+    "Doron": 2.5
+  },
+  "replacements": {}
+}

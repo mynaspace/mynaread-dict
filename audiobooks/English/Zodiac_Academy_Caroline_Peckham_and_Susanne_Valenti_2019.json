@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "title": "Zodiac Academy",
+    "author": "Caroline Peckham and Susanne Valenti",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Tory": 2.5,
+    "Vega": 2.5,
+    "Darcy": 2.5,
+    "Orion": 2.5,
+    "Lance": 2.5,
+    "Darius": 2.5,
+    "Acrux": 2.5,
+    "Caleb": 2.5,
+    "Altair": 2.5,
+    "Seth": 2.5,
+    "Capella": 2.5,
+    "Max": 2.5,
+    "Rigel": 2.5,
+    "Geraldine": 2.5,
+    "Grus": 2.5,
+    "Lionel": 2.5,
+    "Clara": 2.5,
+    "Xavier": 2.5,
+    "Gabriel": 2.5,
+    "Nox": 2.5,
+    "Solaria": 2.5,
+    "Zodiac": 2.5,
+    "Aer": 2.5,
+    "Ignis": 2.5,
+    "Aqua": 2.5,
+    "Terra": 2.5,
+    "Starlight": 2.5,
+    "Nebula": 2.5,
+    "Elysian": 2.5,
+    "Diego": 2.5,
+    "Sofia": 2.5
+  },
+  "replacements": {}
+}

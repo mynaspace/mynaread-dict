@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Lady Astronaut",
+    "author": "Mary Robinette Kowal",
+    "publication_year": "2018",
+    "language": "en"
+  },
+  "hotwords": {
+    "Elma": 2.5,
+    "York": 2.5,
+    "Nathaniel": 2.5,
+    "Stetson": 2.5,
+    "Parker": 2.5,
+    "Nicole": 2.5,
+    "Wargin": 2.5,
+    "Helen": 2.5,
+    "Lindqvist": 2.5,
+    "Myrtle": 2.5,
+    "Betty": 2.5,
+    "Iacono": 2.5,
+    "IAC": 2.5,
+    "Meteor": 2.5,
+    "Chesapeake": 2.5,
+    "Kansas": 2.5,
+    "NACA": 2.5,
+    "Apollo": 2.5,
+    "Artemis": 2.5,
+    "computress": 2.5
+  },
+  "replacements": {}
+}

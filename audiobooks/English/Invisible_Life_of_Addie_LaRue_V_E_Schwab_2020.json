@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "The Invisible Life of Addie LaRue",
+    "author": "V. E. Schwab",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Addie": 2.5,
+    "LaRue": 2.5,
+    "Adeline": 2.5,
+    "Luc": 2.5,
+    "Henry": 2.5,
+    "Strauss": 2.5,
+    "Bea": 2.5,
+    "Robbie": 2.5,
+    "Estele": 2.5,
+    "Villon-sur-Sarthe": 2.5,
+    "Mans": 2.5,
+    "Paris": 2.5,
+    "New": 2.5,
+    "York": 2.5,
+    "Tobias": 2.5,
+    "Remy": 2.5,
+    "Sam": 2.5,
+    "Matteo": 2.5,
+    "palimpsest": 2.5
+  },
+  "replacements": {}
+}

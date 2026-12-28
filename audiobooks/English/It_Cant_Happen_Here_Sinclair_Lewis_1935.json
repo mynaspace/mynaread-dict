@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "It Can't Happen Here",
+    "author": "Sinclair Lewis",
+    "publication_year": "1935",
+    "language": "en"
+  },
+  "hotwords": {
+    "Doremus": 2.5,
+    "Jessup": 2.5,
+    "Berzelius": 2.5,
+    "Buzz": 2.5,
+    "Windrip": 2.5,
+    "Lee": 2.5,
+    "Sarason": 2.5,
+    "Shad": 2.5,
+    "Ledue": 2.5,
+    "Lorinda": 2.5,
+    "Pike": 2.5,
+    "Emma": 2.5,
+    "Sissy": 2.5,
+    "Julian": 2.5,
+    "Falck": 2.5,
+    "Walt": 2.5,
+    "Trowbridge": 2.5,
+    "Fort": 2.5,
+    "Beulah": 2.5,
+    "Corpos": 2.5,
+    "Minutemen": 2.5
+  },
+  "replacements": {}
+}

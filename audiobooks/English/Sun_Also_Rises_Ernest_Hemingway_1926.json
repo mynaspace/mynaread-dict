@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "The Sun Also Rises",
+    "author": "Ernest Hemingway",
+    "publication_year": "1926",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jake": 2.5,
+    "Barnes": 2.5,
+    "Brett": 2.5,
+    "Ashley": 2.5,
+    "Robert": 2.5,
+    "Cohn": 2.5,
+    "Mike": 2.5,
+    "Campbell": 2.5,
+    "Bill": 2.5,
+    "Gorton": 2.5,
+    "Pedro": 2.5,
+    "Romero": 2.5,
+    "Frances": 2.5,
+    "Clyne": 2.5,
+    "Montoya": 2.5,
+    "Pamplona": 2.5,
+    "San": 2.5,
+    "Fermin": 2.5,
+    "Burguete": 2.5,
+    "Irati": 2.5,
+    "Biarritz": 2.5,
+    "aficion": 2.5
+  },
+  "replacements": {}
+}

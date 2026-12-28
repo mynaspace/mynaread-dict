@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "The Singing Hills Cycle",
+    "author": "Nghi Vo",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Chih": 2.5,
+    "hoopoe": 2.5,
+    "In-yo": 2.5,
+    "Mammoth": 2.5,
+    "Si-yu": 2.5,
+    "Ngan": 2.5,
+    "Ba": 2.5,
+    "Anh": 2.5,
+    "Riverlands": 2.5,
+    "neixin": 2.5
+  },
+  "replacements": {}
+}

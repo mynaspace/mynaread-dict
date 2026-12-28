@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Desperation",
+    "author": "Stephen King",
+    "publication_year": "1996",
+    "language": "en"
+  },
+  "hotwords": {
+    "Collie": 2.5,
+    "Entragian": 2.5,
+    "Johnny": 2.5,
+    "Marinville": 2.5,
+    "David": 2.5,
+    "Carver": 2.5,
+    "Ralph": 2.5,
+    "Ellen": 2.5,
+    "Mary": 2.5,
+    "Jackson": 2.5,
+    "Peter": 2.5,
+    "Steve": 2.5,
+    "Ames": 2.5,
+    "Cynthia": 2.5,
+    "Smith": 2.5,
+    "Tak": 2.5,
+    "Desperation": 2.5,
+    "can-tah": 2.5
+  },
+  "replacements": {}
+}

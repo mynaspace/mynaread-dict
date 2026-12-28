@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "Later",
+    "author": "Stephen King",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jamie": 2.5,
+    "Conklin": 2.5,
+    "Tia": 2.5,
+    "Liz": 2.5,
+    "Dutton": 2.5,
+    "Kenneth": 2.5,
+    "Therriault": 2.5,
+    "Regis": 2.5,
+    "Thomas": 2.5,
+    "Burkett": 2.5,
+    "Chud": 2.5
+  },
+  "replacements": {}
+}

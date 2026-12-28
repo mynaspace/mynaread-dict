@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "The Moon Is a Harsh Mistress",
+    "author": "Robert A. Heinlein",
+    "publication_year": "1966",
+    "language": "en"
+  },
+  "hotwords": {
+    "Manuel": 2.5,
+    "Garcia": 2.5,
+    "O'Kelly": 2.5,
+    "Mannie": 2.5,
+    "Wyoming": 2.5,
+    "Knott": 2.5,
+    "Wyoh": 2.5,
+    "Bernardo": 2.5,
+    "Paz": 2.5,
+    "Mike": 2.5,
+    "Mycroft": 2.5,
+    "Holmes": 2.5,
+    "Stuart": 2.5,
+    "LaJoie": 2.5,
+    "Luna": 2.5,
+    "Tycho": 2.5,
+    "Under": 2.5,
+    "Novy": 2.5,
+    "Leningrad": 2.5,
+    "Loonies": 2.5,
+    "TANSTAAFL": 2.5,
+    "catapult": 2.5
+  },
+  "replacements": {}
+}

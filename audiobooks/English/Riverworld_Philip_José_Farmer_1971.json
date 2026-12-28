@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Riverworld",
+    "author": "Philip José Farmer",
+    "publication_year": "1971",
+    "language": "en"
+  },
+  "hotwords": {
+    "Richard": 2.5,
+    "Francis": 2.5,
+    "Burton": 2.5,
+    "Alice": 2.5,
+    "Hargreaves": 2.5,
+    "Sam": 2.5,
+    "Clemens": 2.5,
+    "Cyrano": 2.5,
+    "Bergerac": 2.5,
+    "Hermann": 2.5,
+    "Goring": 2.5,
+    "Peter": 2.5,
+    "Frigate": 2.5,
+    "Monat": 2.5,
+    "Gragra": 2.5,
+    "Ethicals": 2.5,
+    "wathan": 2.5,
+    "grail": 2.5,
+    "Riverworld": 2.5,
+    "Kazz": 2.5,
+    "Loga": 2.5
+  },
+  "replacements": {}
+}

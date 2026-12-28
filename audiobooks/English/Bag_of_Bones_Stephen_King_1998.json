@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Bag of Bones",
+    "author": "Stephen King",
+    "publication_year": "1998",
+    "language": "en"
+  },
+  "hotwords": {
+    "Mike": 2.5,
+    "Noonan": 2.5,
+    "Jo": 2.5,
+    "Mattie": 2.5,
+    "Devore": 2.5,
+    "Kyra": 2.5,
+    "Max": 2.5,
+    "Rogette": 2.5,
+    "Whitmore": 2.5,
+    "Sara": 2.5,
+    "Tidwell": 2.5,
+    "Kezia": 2.5,
+    "Brenda": 2.5,
+    "Meserve": 2.5,
+    "Score": 2.5
+  },
+  "replacements": {}
+}

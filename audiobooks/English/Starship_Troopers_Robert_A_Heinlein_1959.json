@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Starship Troopers",
+    "author": "Robert A. Heinlein",
+    "publication_year": "1959",
+    "language": "en"
+  },
+  "hotwords": {
+    "Johnny": 2.5,
+    "Rico": 2.5,
+    "Juan": 2.5,
+    "Dizzy": 2.5,
+    "Flores": 2.5,
+    "Carl": 2.5,
+    "Carmen": 2.5,
+    "Ibanez": 2.5,
+    "Rasczak": 2.5,
+    "Zim": 2.5,
+    "Ace": 2.5,
+    "Levy": 2.5,
+    "Jelal": 2.5,
+    "Klendathu": 2.5,
+    "Arachnids": 2.5,
+    "Skinnies": 2.5,
+    "Rodger": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,38 @@
+{
+  "_meta": {
+    "title": "The Nightingale",
+    "author": "Kristin Hannah",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Vianne": 2.5,
+    "Mauriac": 2.5,
+    "Isabelle": 2.5,
+    "Rossignol": 2.5,
+    "Antoine": 2.5,
+    "Sophie": 2.5,
+    "Julien": 2.5,
+    "Gaëtan": 2.5,
+    "Dubois": 2.5,
+    "Beck": 2.5,
+    "Wolfgang": 2.5,
+    "Richter": 2.5,
+    "Rachel": 2.5,
+    "Champlain": 2.5,
+    "Ari": 2.5,
+    "Sarah": 2.5,
+    "Daniel": 2.5,
+    "Carriveau": 2.5,
+    "Jardin": 2.5,
+    "Pyrenees": 2.5,
+    "Gestapo": 2.5,
+    "Luftwaffe": 2.5,
+    "Wehrmacht": 2.5,
+    "Buchenwald": 2.5,
+    "Ravensbrück": 2.5,
+    "Paris": 2.5,
+    "Loire": 2.5
+  },
+  "replacements": {}
+}

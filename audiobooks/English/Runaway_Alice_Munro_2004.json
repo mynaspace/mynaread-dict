@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Runaway",
+    "author": "Alice Munro",
+    "publication_year": "2004",
+    "language": "en"
+  },
+  "hotwords": {
+    "Carla": 2.5,
+    "Clark": 2.5,
+    "Sylvia": 2.5,
+    "Jamieson": 2.5,
+    "Flora": 2.5,
+    "Juliet": 2.5,
+    "Penelope": 2.5,
+    "Eric": 2.5,
+    "Ailo": 2.5,
+    "Robin": 2.5,
+    "Lauren": 2.5,
+    "Grace": 2.5,
+    "Maury": 2.5,
+    "Tessa": 2.5,
+    "Dixon": 2.5
+  },
+  "replacements": {}
+}

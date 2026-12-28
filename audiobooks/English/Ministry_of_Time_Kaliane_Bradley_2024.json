@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "The Ministry of Time",
+    "author": "Kaliane Bradley",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Graham": 2.5,
+    "Adela": 2.5,
+    "Arthur": 2.5,
+    "Simellia": 2.5,
+    "Quentin": 2.5,
+    "Maggie": 2.5,
+    "Ollie": 2.5,
+    "ex-pat": 2.5,
+    "expats": 2.5,
+    "HMS": 2.5,
+    "Erebus": 2.5,
+    "Terror": 2.5,
+    "Franklin": 2.5,
+    "John": 2.5,
+    "Cambodia": 2.5,
+    "Whitehall": 2.5,
+    "London": 2.5,
+    "time-travel": 2.5
+  },
+  "replacements": {}
+}

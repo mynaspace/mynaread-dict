@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "A Clockwork Orange",
+    "author": "Anthony Burgess",
+    "publication_year": "1962",
+    "language": "en"
+  },
+  "hotwords": {
+    "DeLarge": 2.5,
+    "Georgie": 2.5,
+    "Droog": 2.5,
+    "droogs": 2.5,
+    "Nadsat": 2.5,
+    "Korova": 2.5,
+    "moloko": 2.5,
+    "ultraviolence": 2.5,
+    "horrorshow": 2.5,
+    "devotchka": 2.5,
+    "tolchock": 2.5,
+    "chelloveck": 2.5,
+    "malchick": 2.5,
+    "goloss": 2.5,
+    "ptitsa": 2.5,
+    "millicent": 2.5,
+    "rozz": 2.5,
+    "viddy": 2.5,
+    "skorry": 2.5,
+    "sinny": 2.5,
+    "krovvy": 2.5,
+    "Brodsky": 2.5,
+    "Deltoid": 2.5,
+    "Ludovico": 2.5
+  },
+  "replacements": {}
+}

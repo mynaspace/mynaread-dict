@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Four Past Midnight",
+    "author": "Stephen King",
+    "publication_year": "1990",
+    "language": "en"
+  },
+  "hotwords": {
+    "Langoliers": 2.5,
+    "Craig": 2.5,
+    "Toomy": 2.5,
+    "Dinah": 2.5,
+    "Bellman": 2.5,
+    "Nick": 2.5,
+    "Hopewell": 2.5,
+    "Mort": 2.5,
+    "Rainey": 2.5,
+    "John": 2.5,
+    "Shooter": 2.5,
+    "Ardelia": 2.5,
+    "Lortz": 2.5,
+    "Sam": 2.5,
+    "Peebles": 2.5,
+    "Kevin": 2.5,
+    "Delevan": 2.5,
+    "Pop": 2.5,
+    "Merrill": 2.5
+  },
+  "replacements": {}
+}

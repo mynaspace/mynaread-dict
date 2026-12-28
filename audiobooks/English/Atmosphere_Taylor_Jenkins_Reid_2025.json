@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Atmosphere",
+    "author": "Taylor Jenkins Reid",
+    "publication_year": "2025",
+    "language": "en"
+  },
+  "hotwords": {
+    "Joan": 2.5,
+    "Goodwin": 2.5,
+    "Vanessa": 2.5,
+    "Ford": 2.5,
+    "Hank": 2.5,
+    "Redmond": 2.5,
+    "John": 2.5,
+    "Griffin": 2.5,
+    "Lydia": 2.5,
+    "Danes": 2.5,
+    "Donna": 2.5,
+    "Fitzgerald": 2.5,
+    "Frances": 2.5,
+    "Barbara": 2.5,
+    "NASA": 2.5,
+    "Johnson": 2.5,
+    "Houston": 2.5,
+    "STS-LR9": 2.5,
+    "Challenger": 2.5,
+    "CAPCOM": 2.5,
+    "TF-38": 2.5,
+    "T-38": 2.5
+  },
+  "replacements": {}
+}

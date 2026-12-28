@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Just After Sunset",
+    "author": "Stephen King",
+    "publication_year": "2008",
+    "language": "en"
+  },
+  "hotwords": {
+    "Willa": 2.5,
+    "David": 2.5,
+    "Gingerbread": 2.5,
+    "Emily": 2.5,
+    "Harvey": 2.5,
+    "Ackerman": 2.5,
+    "Ayana": 2.5,
+    "Mute": 2.5,
+    "Monette": 2.5,
+    "Stationary": 2.5
+  },
+  "replacements": {}
+}

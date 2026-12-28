@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "title": "Gormenghast",
+    "author": "Mervyn Peake",
+    "publication_year": "1946",
+    "language": "en"
+  },
+  "hotwords": {
+    "Titus": 2.5,
+    "Groan": 2.5,
+    "Steerpike": 2.5,
+    "Sepulchrave": 2.5,
+    "Gertrude": 2.5,
+    "Fuchsia": 2.5,
+    "Cora": 2.5,
+    "Clarice": 2.5,
+    "Flay": 2.5,
+    "Swelter": 2.5,
+    "Prunesquallor": 2.5,
+    "Irma": 2.5,
+    "Barquentine": 2.5,
+    "Sourdust": 2.5,
+    "Bellgrove": 2.5,
+    "Deadyawn": 2.5,
+    "Perch-Prism": 2.5,
+    "Keda": 2.5,
+    "Braigon": 2.5,
+    "Rantel": 2.5,
+    "Nannie": 2.5,
+    "Slagg": 2.5,
+    "Juno": 2.5,
+    "Gormenghast": 2.5,
+    "Carvers": 2.5,
+    "Gorgon": 2.5
+  },
+  "replacements": {}
+}

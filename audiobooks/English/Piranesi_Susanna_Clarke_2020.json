@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Piranesi",
+    "author": "Susanna Clarke",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Piranesi": 2.5,
+    "Matthew": 2.5,
+    "Rose": 2.5,
+    "Sorensen": 2.5,
+    "Ketterley": 2.5,
+    "Valentine": 2.5,
+    "Laurence": 2.5,
+    "Arne-Sayles": 2.5,
+    "Raphael": 2.5,
+    "Sarah": 2.5,
+    "Albatross": 2.5,
+    "Biscuit-Box": 2.5,
+    "Folded-Up": 2.5,
+    "Faun": 2.5,
+    "Minotaur": 2.5,
+    "Sylvia": 2.5,
+    "D'Agostino": 2.5,
+    "James": 2.5,
+    "Ritter": 2.5
+  },
+  "replacements": {}
+}

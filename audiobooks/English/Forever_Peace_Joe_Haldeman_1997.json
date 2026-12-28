@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Forever Peace",
+    "author": "Joe Haldeman",
+    "publication_year": "1997",
+    "language": "en"
+  },
+  "hotwords": {
+    "Julian": 2.5,
+    "Class": 2.5,
+    "Amelia": 2.5,
+    "Blaze": 2.5,
+    "Harding": 2.5,
+    "Marty": 2.5,
+    "Larrin": 2.5,
+    "Carolyn": 2.5,
+    "Ngumi": 2.5,
+    "soldierboys": 2.5,
+    "Jupiter": 2.5,
+    "Endymion": 2.5,
+    "nanoforge": 2.5
+  },
+  "replacements": {}
+}

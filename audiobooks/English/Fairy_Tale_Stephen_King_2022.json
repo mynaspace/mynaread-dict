@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Fairy Tale",
+    "author": "Stephen King",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Charlie": 2.5,
+    "Reade": 2.5,
+    "Howard": 2.5,
+    "Bowditch": 2.5,
+    "Radar": 2.5,
+    "Empis": 2.5,
+    "Dora": 2.5,
+    "Claudia": 2.5,
+    "Leah": 2.5,
+    "Elden": 2.5,
+    "Woody": 2.5,
+    "Flight": 2.5,
+    "Killer": 2.5,
+    "Gogmagog": 2.5,
+    "Sentry": 2.5,
+    "Lilimar": 2.5,
+    "Gallien": 2.5,
+    "Sundial": 2.5
+  },
+  "replacements": {}
+}

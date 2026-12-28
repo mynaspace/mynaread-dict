@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Dark Matter",
+    "author": "Blake Crouch",
+    "publication_year": "2016",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jason": 2.5,
+    "Dessen": 2.5,
+    "Daniela": 2.5,
+    "Vargas": 2.5,
+    "Charlie": 2.5,
+    "Ryan": 2.5,
+    "Holder": 2.5,
+    "Amanda": 2.5,
+    "Lucas": 2.5,
+    "Leighton": 2.5,
+    "Vance": 2.5,
+    "Lawrence": 2.5,
+    "Chicago": 2.5,
+    "Lakemont": 2.5,
+    "Logan": 2.5,
+    "Schrödinger": 2.5,
+    "ampoule": 2.5,
+    "multiverse": 2.5,
+    "Blake": 2.5,
+    "J2": 2.5
+  },
+  "replacements": {}
+}

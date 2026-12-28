@@ -1,0 +1,25 @@
+{
+  "_meta": {
+    "title": "Thinner",
+    "author": "Stephen King",
+    "publication_year": "1984",
+    "language": "en"
+  },
+  "hotwords": {
+    "Billy": 2.5,
+    "Halleck": 2.5,
+    "Heidi": 2.5,
+    "Linda": 2.5,
+    "Tadzu": 2.5,
+    "Lempke": 2.5,
+    "Gina": 2.5,
+    "Richie": 2.5,
+    "Ginelli": 2.5,
+    "Cary": 2.5,
+    "Rossington": 2.5,
+    "Duncan": 2.5,
+    "Hopley": 2.5,
+    "Fairview": 2.5
+  },
+  "replacements": {}
+}

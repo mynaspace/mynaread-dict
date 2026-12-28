@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "Queen of the Tearling",
+    "author": "Erika Johansen",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kelsea": 2.5,
+    "Glynn": 2.5,
+    "Raleigh": 2.5,
+    "Lazarus": 2.5,
+    "Mace": 2.5,
+    "Pen": 2.5,
+    "Fetch": 2.5,
+    "Elyssa": 2.5,
+    "Carlin": 2.5,
+    "Bart": 2.5,
+    "Arlen": 2.5,
+    "Tearling": 2.5,
+    "Mortmesne": 2.5,
+    "Cadillac": 2.5,
+    "Keeps": 2.5,
+    "London": 2.5,
+    "Caden": 2.5,
+    "Ewen": 2.5,
+    "Aisa": 2.5,
+    "Jonathan": 2.5,
+    "Thorne": 2.5,
+    "Garrett": 2.5,
+    "Venn": 2.5,
+    "Rowan": 2.5,
+    "Aislinn": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "The Fountains of Paradise",
+    "author": "Arthur C. Clarke",
+    "publication_year": "1979",
+    "language": "en"
+  },
+  "hotwords": {
+    "Vannevar": 2.5,
+    "Morgan": 2.5,
+    "Taprobane": 2.5,
+    "Sri": 2.5,
+    "Lanka": 2.5,
+    "Kalidasa": 2.5,
+    "Rajasinghe": 2.5,
+    "Mahanama": 2.5,
+    "Starglider": 2.5,
+    "Orbital": 2.5,
+    "hyperfilament": 2.5,
+    "Yakkagala": 2.5
+  },
+  "replacements": {}
+}

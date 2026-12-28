@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "A Canticle for Leibowitz",
+    "author": "Walter M. Miller Jr.",
+    "publication_year": "1959",
+    "language": "en"
+  },
+  "hotwords": {
+    "Isaac": 2.5,
+    "Edward": 2.5,
+    "Leibowitz": 2.5,
+    "Francis": 2.5,
+    "Gerard": 2.5,
+    "Dom": 2.5,
+    "Arkos": 2.5,
+    "Zerchi": 2.5,
+    "Apollo": 2.5,
+    "Joshua": 2.5,
+    "Thon": 2.5,
+    "Taddeo": 2.5,
+    "Hannegan": 2.5,
+    "Texarkana": 2.5,
+    "Simplification": 2.5,
+    "Fiat": 2.5,
+    "Homo": 2.5,
+    "Lux": 2.5
+  },
+  "replacements": {}
+}

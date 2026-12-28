@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "The Elephant Vanishes",
+    "author": "Haruki Murakami",
+    "publication_year": "1993",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bakery": 2.5,
+    "Kangaroo": 2.5,
+    "Communique": 2.5,
+    "Dwarf": 2.5,
+    "Barn": 2.5,
+    "TV": 2.5,
+    "Lederhosen": 2.5,
+    "Aomori": 2.5,
+    "Shinjuku": 2.5
+  },
+  "replacements": {}
+}

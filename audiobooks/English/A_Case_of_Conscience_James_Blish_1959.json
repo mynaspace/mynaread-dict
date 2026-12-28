@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "A Case of Conscience",
+    "author": "James Blish",
+    "publication_year": "1959",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ramon": 2.5,
+    "Ruiz-Sanchez": 2.5,
+    "Chtexa": 2.5,
+    "Egtverchi": 2.5,
+    "Cleaver": 2.5,
+    "Michelis": 2.5,
+    "Agronski": 2.5,
+    "Lithia": 2.5,
+    "Lithians": 2.5,
+    "Message": 2.5,
+    "Jesuit": 2.5,
+    "Manichaeism": 2.5
+  },
+  "replacements": {}
+}

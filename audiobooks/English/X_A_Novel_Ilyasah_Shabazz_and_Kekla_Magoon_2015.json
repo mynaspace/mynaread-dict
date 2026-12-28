@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "X: A Novel",
+    "author": "Ilyasah Shabazz and Kekla Magoon",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Malcolm": 2.5,
+    "Little": 2.5,
+    "Earl": 2.5,
+    "Louise": 2.5,
+    "Wilfred": 2.5,
+    "Hilda": 2.5,
+    "Philbert": 2.5,
+    "Reginald": 2.5,
+    "Ella": 2.5,
+    "Collins": 2.5,
+    "Shorty": 2.5,
+    "Jarvis": 2.5,
+    "Bimbi": 2.5,
+    "Sophia": 2.5,
+    "Lansing": 2.5,
+    "Roxbury": 2.5,
+    "Harlem": 2.5,
+    "Omaha": 2.5,
+    "Charlestown": 2.5,
+    "Norfolk": 2.5,
+    "Garvey": 2.5,
+    "UNIA": 2.5,
+    "conk": 2.5,
+    "zoot": 2.5,
+    "Lindy": 2.5
+  },
+  "replacements": {}
+}

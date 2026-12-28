@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Firestarter",
+    "author": "Stephen King",
+    "publication_year": "1980",
+    "language": "en"
+  },
+  "hotwords": {
+    "Charlie": 2.5,
+    "McGee": 2.5,
+    "Andy": 2.5,
+    "Vicky": 2.5,
+    "Tomlinson": 2.5,
+    "Rainbird": 2.5,
+    "Hollister": 2.5,
+    "Wanless": 2.5,
+    "Manders": 2.5,
+    "Irv": 2.5,
+    "pyrokinesis": 2.5,
+    "Longmont": 2.5
+  },
+  "replacements": {}
+}

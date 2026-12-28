@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "South of the Border, West of the Sun",
+    "author": "Haruki Murakami",
+    "publication_year": "1992",
+    "language": "en"
+  },
+  "hotwords": {
+    "Hajime": 2.5,
+    "Shimamoto": 2.5,
+    "Izumi": 2.5,
+    "Yukiko": 2.5,
+    "Robin": 2.5,
+    "Nest": 2.5,
+    "Aoyama": 2.5,
+    "Hakone": 2.5,
+    "Nat": 2.5,
+    "Cole": 2.5,
+    "Pretenders": 2.5
+  },
+  "replacements": {}
+}

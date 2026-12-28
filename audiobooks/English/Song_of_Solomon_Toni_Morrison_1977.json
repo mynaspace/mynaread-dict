@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Song of Solomon",
+    "author": "Toni Morrison",
+    "publication_year": "1977",
+    "language": "en"
+  },
+  "hotwords": {
+    "Milkman": 2.5,
+    "Macon": 2.5,
+    "Pilate": 2.5,
+    "Hagar": 2.5,
+    "Reba": 2.5,
+    "Ruth": 2.5,
+    "Foster": 2.5,
+    "Magdalena": 2.5,
+    "Guitar": 2.5,
+    "Bains": 2.5,
+    "Shalimar": 2.5,
+    "Solomon": 2.5,
+    "Circe": 2.5,
+    "Sing": 2.5,
+    "Byrd": 2.5,
+    "Danville": 2.5
+  },
+  "replacements": {}
+}

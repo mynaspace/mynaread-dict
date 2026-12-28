@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Death of the Author",
+    "author": "Nnedi Okorafor",
+    "publication_year": "2025",
+    "language": "en"
+  },
+  "hotwords": {
+    "Zelu": 2.5,
+    "Zelunjo": 2.5,
+    "Onyenezi-Onyedele": 2.5,
+    "Rusted": 2.5,
+    "Ankeli": 2.5,
+    "Binti": 2.5,
+    "Onyeka": 2.5,
+    "Ijeoma": 2.5,
+    "Ngozi": 2.5,
+    "Chidi": 2.5,
+    "Uche": 2.5,
+    "Africanfuturism": 2.5,
+    "metafiction": 2.5,
+    "exoskeleton": 2.5,
+    "AI": 2.5,
+    "Lagos": 2.5,
+    "Chicago": 2.5,
+    "Nigeria": 2.5,
+    "Hume": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Of Mice and Men",
+    "author": "John Steinbeck",
+    "publication_year": "1937",
+    "language": "en"
+  },
+  "hotwords": {
+    "Lennie": 2.5,
+    "George": 2.5,
+    "Milton": 2.5,
+    "Curley": 2.5,
+    "Slim": 2.5,
+    "Carlson": 2.5,
+    "Candy": 2.5,
+    "Crooks": 2.5,
+    "Whit": 2.5,
+    "Clara": 2.5,
+    "Soledad": 2.5,
+    "Salinas": 2.5,
+    "Weed": 2.5
+  },
+  "replacements": {}
+}

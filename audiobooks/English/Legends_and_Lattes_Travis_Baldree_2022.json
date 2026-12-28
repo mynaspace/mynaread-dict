@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "title": "Legends & Lattes",
+    "author": "Travis Baldree",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Viv": 2.5,
+    "Tandem": 2.5,
+    "Tandri": 2.5,
+    "Thimble": 2.5,
+    "Cal": 2.5,
+    "Calamity": 2.5,
+    "Pendry": 2.5,
+    "Amity": 2.5,
+    "Laney": 2.5,
+    "Madrigal": 2.5,
+    "Gallina": 2.5,
+    "Fennus": 2.5,
+    "Thune": 2.5,
+    "Murk": 2.5,
+    "Scalvert": 2.5,
+    "gnomish": 2.5,
+    "succubus": 2.5,
+    "rattkin": 2.5,
+    "hob": 2.5,
+    "orc": 2.5,
+    "Fern": 2.5,
+    "Maylee": 2.5,
+    "Brax": 2.5,
+    "Taivus": 2.5,
+    "Satchel": 2.5,
+    "Wren": 2.5,
+    "Blackblood": 2.5,
+    "Azimuth": 2.5
+  },
+  "replacements": {}
+}

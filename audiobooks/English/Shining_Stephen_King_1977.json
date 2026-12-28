@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "publication_year": "1977",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jack": 2.5,
+    "Torrance": 2.5,
+    "Wendy": 2.5,
+    "Danny": 2.5,
+    "Hallorann": 2.5,
+    "Dick": 2.5,
+    "Ullman": 2.5,
+    "Grady": 2.5,
+    "Delbert": 2.5,
+    "Overlook": 2.5,
+    "Sidewinder": 2.5,
+    "Topiary": 2.5,
+    "Abra": 2.5,
+    "True": 2.5,
+    "Knot": 2.5,
+    "Rose": 2.5,
+    "Billy": 2.5,
+    "Freeman": 2.5,
+    "Tony": 2.5
+  },
+  "replacements": {}
+}

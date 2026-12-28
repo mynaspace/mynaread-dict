@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Some Desperate Glory",
+    "author": "Emily Tesh",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kyr": 2.5,
+    "Val": 2.5,
+    "Avi": 2.5,
+    "Magnus": 2.5,
+    "Majo": 2.5,
+    "Yiso": 2.5,
+    "Gaea": 2.5,
+    "majoda": 2.5,
+    "Craddock": 2.5,
+    "Aurelia": 2.5
+  },
+  "replacements": {}
+}

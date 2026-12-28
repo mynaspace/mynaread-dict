@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Rose Madder",
+    "author": "Stephen King",
+    "publication_year": "1995",
+    "language": "en"
+  },
+  "hotwords": {
+    "Rosie": 2.5,
+    "Daniels": 2.5,
+    "Norman": 2.5,
+    "Bill": 2.5,
+    "Steiner": 2.5,
+    "Cynthia": 2.5,
+    "Smith": 2.5,
+    "Anna": 2.5,
+    "Stevenson": 2.5,
+    "Gert": 2.5,
+    "Kinshaw": 2.5,
+    "Wendy": 2.5,
+    "Yarrow": 2.5,
+    "Dorcas": 2.5,
+    "Erinyes": 2.5,
+    "Madder": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "The Everlasting",
+    "author": "Alix E. Harrow",
+    "publication_year": "2025",
+    "language": "en"
+  },
+  "hotwords": {
+    "Una": 2.5,
+    "Owen": 2.5,
+    "Mallory": 2.5,
+    "Dominion": 2.5,
+    "Everlasting": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Needful Things",
+    "author": "Stephen King",
+    "publication_year": "1991",
+    "language": "en"
+  },
+  "hotwords": {
+    "Leland": 2.5,
+    "Gaunt": 2.5,
+    "Alan": 2.5,
+    "Pangborn": 2.5,
+    "Polly": 2.5,
+    "Chalmers": 2.5,
+    "Nettie": 2.5,
+    "Cobb": 2.5,
+    "Danforth": 2.5,
+    "Keaton": 2.5,
+    "Buster": 2.5,
+    "Myra": 2.5,
+    "Evans": 2.5,
+    "Brian": 2.5,
+    "Rusk": 2.5,
+    "Wilma": 2.5,
+    "Jerzyck": 2.5,
+    "Ace": 2.5,
+    "Merrill": 2.5,
+    "Norris": 2.5,
+    "Ridgewick": 2.5,
+    "Castle": 2.5
+  },
+  "replacements": {}
+}

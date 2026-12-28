@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "publication_year": "1969",
+    "language": "en"
+  },
+  "hotwords": {
+    "Genly": 2.5,
+    "Ai": 2.5,
+    "Estraven": 2.5,
+    "Therem": 2.5,
+    "Harth": 2.5,
+    "rem": 2.5,
+    "ir": 2.5,
+    "Argaven": 2.5,
+    "Tibe": 2.5,
+    "Gethen": 2.5,
+    "Karhide": 2.5,
+    "Orgoreyn": 2.5,
+    "Ekumen": 2.5,
+    "Hainish": 2.5,
+    "kemmer": 2.5,
+    "shifgrethor": 2.5,
+    "ansibles": 2.5,
+    "Gobrin": 2.5,
+    "Erhenrang": 2.5
+  },
+  "replacements": {}
+}

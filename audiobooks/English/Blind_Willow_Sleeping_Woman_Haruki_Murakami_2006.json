@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Blind Willow, Sleeping Woman",
+    "author": "Haruki Murakami",
+    "publication_year": "2006",
+    "language": "en"
+  },
+  "hotwords": {
+    "Shinagawa": 2.5,
+    "Hanalei": 2.5,
+    "Sachi": 2.5,
+    "Takahashi": 2.5,
+    "Kaede": 2.5,
+    "Tony": 2.5,
+    "Takitani": 2.5,
+    "Hokkaido": 2.5,
+    "Ichikawa": 2.5,
+    "Kino": 2.5
+  },
+  "replacements": {}
+}

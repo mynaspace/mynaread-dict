@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Demolished Man",
+    "author": "Alfred Bester",
+    "publication_year": "1953",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ben": 2.5,
+    "Reich": 2.5,
+    "Lincoln": 2.5,
+    "Powell": 2.5,
+    "D'Courtney": 2.5,
+    "Craye": 2.5,
+    "Barbara": 2.5,
+    "Duffy": 2.5,
+    "Wygand": 2.5,
+    "Tate": 2.5,
+    "Esper": 2.5,
+    "Espers": 2.5,
+    "Monarch": 2.5,
+    "Kingston": 2.5,
+    "Chooka": 2.5,
+    "Frohman": 2.5
+  },
+  "replacements": {}
+}

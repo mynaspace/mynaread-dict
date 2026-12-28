@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "The Women",
+    "author": "Kristin Hannah",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Frankie": 2.5,
+    "McGrath": 2.5,
+    "Frances": 2.5,
+    "Ethel": 2.5,
+    "Barb": 2.5,
+    "Finley": 2.5,
+    "Jamie": 2.5,
+    "Callahan": 2.5,
+    "Rye": 2.5,
+    "Walsh": 2.5,
+    "Henry": 2.5,
+    "Bette": 2.5,
+    "Connor": 2.5,
+    "Coronado": 2.5,
+    "Vietnam": 2.5,
+    "Pleiku": 2.5,
+    "Chu": 2.5,
+    "Lai": 2.5,
+    "Saigon": 2.5,
+    "Evac": 2.5,
+    "Tet": 2.5,
+    "Dustoff": 2.5,
+    "medevac": 2.5,
+    "VA": 2.5,
+    "PTSD": 2.5
+  },
+  "replacements": {}
+}

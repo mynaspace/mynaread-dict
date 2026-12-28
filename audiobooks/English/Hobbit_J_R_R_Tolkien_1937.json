@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "publication_year": "1937",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bilbo": 2.5,
+    "Baggins": 2.5,
+    "Gandalf": 2.5,
+    "Thorin": 2.5,
+    "Oakenshield": 2.5,
+    "Balin": 2.5,
+    "Dwalin": 2.5,
+    "Fili": 2.5,
+    "Kili": 2.5,
+    "Bofur": 2.5,
+    "Bombur": 2.5,
+    "Bifur": 2.5,
+    "Dori": 2.5,
+    "Nori": 2.5,
+    "Ori": 2.5,
+    "Oin": 2.5,
+    "Gloin": 2.5,
+    "Smaug": 2.5,
+    "Gollum": 2.5,
+    "Beorn": 2.5,
+    "Bard": 2.5,
+    "Thranduil": 2.5,
+    "Elrond": 2.5,
+    "Azog": 2.5,
+    "Bolg": 2.5,
+    "Erebor": 2.5,
+    "Mirkwood": 2.5,
+    "Rivendell": 2.5,
+    "Laketown": 2.5,
+    "Arkenstone": 2.5
+  },
+  "replacements": {}
+}

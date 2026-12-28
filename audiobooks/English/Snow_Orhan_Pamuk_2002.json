@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "Snow",
+    "author": "Orhan Pamuk",
+    "publication_year": "2002",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ka": 2.5,
+    "Kerim": 2.5,
+    "Alakusoglu": 2.5,
+    "Ipek": 2.5,
+    "Kadife": 2.5,
+    "Lacivert": 2.5,
+    "Muhtar": 2.5,
+    "Sunay": 2.5,
+    "Zaim": 2.5,
+    "Funda": 2.5,
+    "Eser": 2.5,
+    "Necdet": 2.5,
+    "Fazil": 2.5,
+    "Necip": 2.5,
+    "Teslime": 2.5,
+    "Kars": 2.5,
+    "Anatolia": 2.5,
+    "Erzurum": 2.5,
+    "türban": 2.5
+  },
+  "replacements": {}
+}

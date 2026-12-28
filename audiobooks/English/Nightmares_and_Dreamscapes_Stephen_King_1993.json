@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Nightmares & Dreamscapes",
+    "author": "Stephen King",
+    "publication_year": "1993",
+    "language": "en"
+  },
+  "hotwords": {
+    "Dolan": 2.5,
+    "Robinson": 2.5,
+    "Chattery": 2.5,
+    "Teeth": 2.5,
+    "Crouch": 2.5,
+    "Popsey": 2.5,
+    "Umney": 2.5,
+    "Clyde": 2.5,
+    "Popsy": 2.5,
+    "Sheridan": 2.5
+  },
+  "replacements": {}
+}

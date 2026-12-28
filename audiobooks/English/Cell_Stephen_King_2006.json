@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Cell",
+    "author": "Stephen King",
+    "publication_year": "2006",
+    "language": "en"
+  },
+  "hotwords": {
+    "Clay": 2.5,
+    "Riddell": 2.5,
+    "Tom": 2.5,
+    "McCourt": 2.5,
+    "Alice": 2.5,
+    "Maxwell": 2.5,
+    "Jordan": 2.5,
+    "Sharon": 2.5,
+    "Johnny": 2.5,
+    "Raggedy": 2.5,
+    "Pulse": 2.5,
+    "phoners": 2.5,
+    "Kashwak": 2.5
+  },
+  "replacements": {}
+}

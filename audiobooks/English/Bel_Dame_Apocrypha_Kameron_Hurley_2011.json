@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Bel Dame Apocrypha",
+    "author": "Kameron Hurley",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nyx": 2.5,
+    "Nyxnissa": 2.5,
+    "Rhys": 2.5,
+    "Anneke": 2.5,
+    "Khos": 2.5,
+    "Taite": 2.5,
+    "Rasheed": 2.5,
+    "Nasheen": 2.5,
+    "Chenja": 2.5,
+    "Rasheeda": 2.5,
+    "Midge": 2.5,
+    "bel": 2.5,
+    "dame": 2.5,
+    "bug": 2.5,
+    "tech": 2.5,
+    "bug-tech": 2.5,
+    "magicians": 2.5,
+    "shapers": 2.5,
+    "umayma": 2.5,
+    "Kele": 2.5,
+    "Rapture": 2.5,
+    "Infidel": 2.5
+  },
+  "replacements": {}
+}

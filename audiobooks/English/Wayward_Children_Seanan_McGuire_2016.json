@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Wayward Children",
+    "author": "Seanan McGuire",
+    "publication_year": "2016",
+    "language": "en"
+  },
+  "hotwords": {
+    "Eleanor": 2.5,
+    "Nancy": 2.5,
+    "Whitman": 2.5,
+    "Jack": 2.5,
+    "Wolcott": 2.5,
+    "Jillian": 2.5,
+    "Sumi": 2.5,
+    "Kade": 2.5,
+    "Christopher": 2.5,
+    "Cora": 2.5,
+    "Rini": 2.5,
+    "Lundy": 2.5,
+    "Katherine": 2.5,
+    "Antoinette": 2.5,
+    "Regan": 2.5,
+    "Zib": 2.5,
+    "Goblin": 2.5,
+    "Mariposa": 2.5,
+    "Whimwham": 2.5,
+    "Hooflands": 2.5,
+    "Bleak": 2.5,
+    "Seraphina": 2.5,
+    "Nadya": 2.5,
+    "Alexis": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Graveyard Book",
+    "author": "Neil Gaiman",
+    "publication_year": "2008",
+    "language": "en"
+  },
+  "hotwords": {
+    "Nobody": 2.5,
+    "Owens": 2.5,
+    "Bod": 2.5,
+    "Silas": 2.5,
+    "Lupescu": 2.5,
+    "Scarlett": 2.5,
+    "Perkins": 2.5,
+    "Frost": 2.5,
+    "Liza": 2.5,
+    "Hempstock": 2.5,
+    "Caius": 2.5,
+    "Pompey": 2.5,
+    "Danse": 2.5,
+    "Macabre": 2.5,
+    "Ghoul": 2.5,
+    "Indigo": 2.5,
+    "Sleer": 2.5
+  },
+  "replacements": {}
+}

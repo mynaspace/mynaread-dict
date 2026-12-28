@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "Dolores Claiborne",
+    "author": "Stephen King",
+    "publication_year": "1992",
+    "language": "en"
+  },
+  "hotwords": {
+    "Dolores": 2.5,
+    "Claiborne": 2.5,
+    "Vera": 2.5,
+    "Donovan": 2.5,
+    "Joe": 2.5,
+    "Selena": 2.5,
+    "Andy": 2.5,
+    "Bissette": 2.5,
+    "Frank": 2.5,
+    "Stamshaw": 2.5,
+    "Tall": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "Tales of the Ketty Jay",
+    "author": "Chris Wooding",
+    "publication_year": "2009",
+    "language": "en"
+  },
+  "hotwords": {
+    "Darian": 2.5,
+    "Frey": 2.5,
+    "Crake": 2.5,
+    "Jez": 2.5,
+    "Malvery": 2.5,
+    "Pinn": 2.5,
+    "Silas": 2.5,
+    "Bess": 2.5,
+    "Silo": 2.5,
+    "Slag": 2.5,
+    "Trinica": 2.5,
+    "Dracken": 2.5,
+    "Grudge": 2.5,
+    "Ashby": 2.5,
+    "Vane": 2.5,
+    "Ketty": 2.5,
+    "Jay": 2.5,
+    "Vardia": 2.5,
+    "Samaris": 2.5,
+    "Murth": 2.5,
+    "daemonist": 2.5,
+    "aerium": 2.5
+  },
+  "replacements": {}
+}

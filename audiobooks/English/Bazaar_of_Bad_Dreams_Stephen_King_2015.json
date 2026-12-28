@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "The Bazaar of Bad Dreams",
+    "author": "Stephen King",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Pete": 2.5,
+    "Simmons": 2.5,
+    "Ur": 2.5,
+    "Wesley": 2.5,
+    "Smith": 2.5,
+    "Herman": 2.5,
+    "Wouk": 2.5,
+    "Blockade": 2.5,
+    "Billy": 2.5,
+    "Dune": 2.5,
+    "Obits": 2.5
+  },
+  "replacements": {}
+}

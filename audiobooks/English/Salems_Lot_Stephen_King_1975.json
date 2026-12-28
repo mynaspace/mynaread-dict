@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "'Salem's Lot",
+    "author": "Stephen King",
+    "publication_year": "1975",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ben": 2.5,
+    "Mears": 2.5,
+    "Susan": 2.5,
+    "Norton": 2.5,
+    "Mark": 2.5,
+    "Petrie": 2.5,
+    "Matt": 2.5,
+    "Burke": 2.5,
+    "Callahan": 2.5,
+    "Straker": 2.5,
+    "Barlow": 2.5,
+    "Kurt": 2.5,
+    "Marsten": 2.5,
+    "Jerusalem": 2.5,
+    "Glick": 2.5,
+    "Danny": 2.5,
+    "vampirism": 2.5
+  },
+  "replacements": {}
+}

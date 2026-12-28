@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Long Walk",
+    "author": "Stephen King",
+    "publication_year": "1979",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ray": 2.5,
+    "Garraty": 2.5,
+    "Peter": 2.5,
+    "McVries": 2.5,
+    "Stebbins": 2.5,
+    "Art": 2.5,
+    "Baker": 2.5,
+    "Hank": 2.5,
+    "Olson": 2.5,
+    "Gary": 2.5,
+    "Barkovitch": 2.5,
+    "Curley": 2.5,
+    "Collie": 2.5,
+    "Parker": 2.5,
+    "Scramm": 2.5,
+    "Squads": 2.5,
+    "Pownal": 2.5
+  },
+  "replacements": {}
+}

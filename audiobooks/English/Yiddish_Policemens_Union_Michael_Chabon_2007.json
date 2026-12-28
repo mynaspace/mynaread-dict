@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "The Yiddish Policemen's Union",
+    "author": "Michael Chabon",
+    "publication_year": "2007",
+    "language": "en"
+  },
+  "hotwords": {
+    "Meyer": 2.5,
+    "Landsman": 2.5,
+    "Berko": 2.5,
+    "Shemets": 2.5,
+    "Bina": 2.5,
+    "Gelbfish": 2.5,
+    "Mendel": 2.5,
+    "Shpilman": 2.5,
+    "Emanuel": 2.5,
+    "Lasker": 2.5,
+    "Hertz": 2.5,
+    "Alter": 2.5,
+    "Litvak": 2.5,
+    "Sitka": 2.5,
+    "Alaska": 2.5,
+    "Verbover": 2.5,
+    "Zamenhof": 2.5,
+    "latke": 2.5,
+    "shofar": 2.5,
+    "shamas": 2.5,
+    "yiddisher": 2.5
+  },
+  "replacements": {}
+}

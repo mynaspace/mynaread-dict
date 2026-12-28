@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Listen for the Lie",
+    "author": "Amy Tintera",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Lucy": 2.5,
+    "Chase": 2.5,
+    "Savvy": 2.5,
+    "Harper": 2.5,
+    "Savannah": 2.5,
+    "Ben": 2.5,
+    "Owens": 2.5,
+    "Matt": 2.5,
+    "Kathleen": 2.5,
+    "Beverly": 2.5,
+    "Moore": 2.5,
+    "Emmett": 2.5,
+    "Chapman": 2.5,
+    "Nina": 2.5,
+    "Garcia": 2.5,
+    "Plumpton": 2.5,
+    "Texas": 2.5,
+    "Austin": 2.5,
+    "Los": 2.5,
+    "Angeles": 2.5
+  },
+  "replacements": {}
+}

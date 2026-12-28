@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "The Wanderer",
+    "author": "Fritz Leiber",
+    "publication_year": "1964",
+    "language": "en"
+  },
+  "hotwords": {
+    "Paul": 2.5,
+    "Hagbolt": 2.5,
+    "Margo": 2.5,
+    "Gelin": 2.5,
+    "Tigerishka": 2.5,
+    "Miaow": 2.5,
+    "Doc": 2.5,
+    "Brecht": 2.5,
+    "Don": 2.5,
+    "Merriam": 2.5,
+    "Rama": 2.5,
+    "Khand": 2.5,
+    "Wanderer": 2.5
+  },
+  "replacements": {}
+}

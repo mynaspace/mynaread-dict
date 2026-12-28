@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Institute",
+    "author": "Stephen King",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Luke": 2.5,
+    "Ellis": 2.5,
+    "Tim": 2.5,
+    "Jamieson": 2.5,
+    "Sigsby": 2.5,
+    "Kalisha": 2.5,
+    "Nick": 2.5,
+    "Wilholm": 2.5,
+    "George": 2.5,
+    "Iles": 2.5,
+    "Iris": 2.5,
+    "Avery": 2.5,
+    "Dixon": 2.5,
+    "Stackhouse": 2.5,
+    "Hendricks": 2.5,
+    "Trevor": 2.5,
+    "Dupray": 2.5
+  },
+  "replacements": {}
+}

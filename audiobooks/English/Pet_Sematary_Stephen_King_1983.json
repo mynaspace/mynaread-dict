@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Pet Sematary",
+    "author": "Stephen King",
+    "publication_year": "1983",
+    "language": "en"
+  },
+  "hotwords": {
+    "Louis": 2.5,
+    "Creed": 2.5,
+    "Rachel": 2.5,
+    "Ellie": 2.5,
+    "Gage": 2.5,
+    "Jud": 2.5,
+    "Crandall": 2.5,
+    "Norma": 2.5,
+    "Victor": 2.5,
+    "Pascow": 2.5,
+    "Church": 2.5,
+    "Zelda": 2.5,
+    "Wendigo": 2.5,
+    "Micmac": 2.5,
+    "Ludlow": 2.5,
+    "Bangor": 2.5
+  },
+  "replacements": {}
+}

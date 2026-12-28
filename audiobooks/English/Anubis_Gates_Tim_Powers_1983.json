@@ -1,0 +1,30 @@
+{
+  "_meta": {
+    "title": "The Anubis Gates",
+    "author": "Tim Powers",
+    "publication_year": "1983",
+    "language": "en"
+  },
+  "hotwords": {
+    "Brendan": 2.5,
+    "Doyle": 2.5,
+    "William": 2.5,
+    "Ashbless": 2.5,
+    "Cochran": 2.5,
+    "Darrow": 2.5,
+    "Horrabin": 2.5,
+    "Amenophis": 2.5,
+    "Fikee": 2.5,
+    "Romany": 2.5,
+    "Dog-Faced": 2.5,
+    "Joe": 2.5,
+    "Jacky": 2.5,
+    "Coleridge": 2.5,
+    "Byron": 2.5,
+    "Anubis": 2.5,
+    "Thoth": 2.5,
+    "Ka": 2.5,
+    "ba": 2.5
+  },
+  "replacements": {}
+}

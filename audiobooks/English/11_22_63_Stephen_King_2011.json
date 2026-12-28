@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "11/22/63",
+    "author": "Stephen King",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Jake": 2.5,
+    "Epping": 2.5,
+    "George": 2.5,
+    "Amberson": 2.5,
+    "Sadie": 2.5,
+    "Dunhill": 2.5,
+    "Al": 2.5,
+    "Templeton": 2.5,
+    "Lee": 2.5,
+    "Harvey": 2.5,
+    "Oswald": 2.5,
+    "Marina": 2.5,
+    "Derry": 2.5,
+    "Jodie": 2.5,
+    "Lisbon": 2.5
+  },
+  "replacements": {}
+}

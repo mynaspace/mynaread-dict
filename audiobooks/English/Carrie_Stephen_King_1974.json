@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "Carrie",
+    "author": "Stephen King",
+    "publication_year": "1974",
+    "language": "en"
+  },
+  "hotwords": {
+    "Carrie": 2.5,
+    "Margaret": 2.5,
+    "Sue": 2.5,
+    "Snell": 2.5,
+    "Tommy": 2.5,
+    "Ross": 2.5,
+    "Chris": 2.5,
+    "Hargensen": 2.5,
+    "Billy": 2.5,
+    "Nolan": 2.5,
+    "Desjardin": 2.5,
+    "Chamberlain": 2.5,
+    "Ewen": 2.5,
+    "telekinesis": 2.5,
+    "telekinetic": 2.5,
+    "Bates": 2.5
+  },
+  "replacements": {}
+}

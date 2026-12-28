@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "The Eyes of the Dragon",
+    "author": "Stephen King",
+    "publication_year": "1984",
+    "language": "en"
+  },
+  "hotwords": {
+    "Peter": 2.5,
+    "Thomas": 2.5,
+    "Roland": 2.5,
+    "Delain": 2.5,
+    "Flagg": 2.5,
+    "Peyna": 2.5,
+    "Dennis": 2.5,
+    "Naomi": 2.5,
+    "Ben": 2.5,
+    "Staunton": 2.5,
+    "Anders": 2.5,
+    "Garlan": 2.5,
+    "Needle": 2.5
+  },
+  "replacements": {}
+}

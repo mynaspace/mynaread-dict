@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "A Gentleman in Moscow",
+    "author": "Amor Towles",
+    "publication_year": "2016",
+    "language": "en"
+  },
+  "hotwords": {
+    "Alexander": 2.5,
+    "Rostov": 2.5,
+    "Nina": 2.5,
+    "Kulikova": 2.5,
+    "Sofia": 2.5,
+    "Anna": 2.5,
+    "Urbanova": 2.5,
+    "Mikhail": 2.5,
+    "Fyodorovich": 2.5,
+    "Mishka": 2.5,
+    "Emile": 2.5,
+    "Zhukovsky": 2.5,
+    "Andrey": 2.5,
+    "Duras": 2.5,
+    "Osip": 2.5,
+    "Glebnikov": 2.5,
+    "Bishop": 2.5,
+    "Leplevsky": 2.5,
+    "Halecki": 2.5,
+    "Metropol": 2.5,
+    "Boyarsky": 2.5,
+    "Piazza": 2.5,
+    "Shalyapin": 2.5,
+    "Bolshevik": 2.5,
+    "Nizhny": 2.5,
+    "Novgorod": 2.5,
+    "Idlehour": 2.5,
+    "Katerina": 2.5,
+    "Montaigne": 2.5
+  },
+  "replacements": {}
+}

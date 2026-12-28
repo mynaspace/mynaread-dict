@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "Odd Thomas",
+    "author": "Dean Koontz",
+    "publication_year": "2003",
+    "language": "en"
+  },
+  "hotwords": {
+    "Odd": 2.5,
+    "Thomas": 2.5,
+    "Stormy": 2.5,
+    "Llewellyn": 2.5,
+    "Wyatt": 2.5,
+    "Porter": 2.5,
+    "Elvis": 2.5,
+    "Viola": 2.5,
+    "Bern": 2.5,
+    "Eckhart": 2.5,
+    "Robertson": 2.5,
+    "Fungus": 2.5,
+    "Bodach": 2.5,
+    "Pico": 2.5,
+    "Mundo": 2.5,
+    "Roseland": 2.5,
+    "Annamaria": 2.5,
+    "Ozzie": 2.5,
+    "Boone": 2.5,
+    "Terrible": 2.5,
+    "Chester": 2.5,
+    "Hitchcock": 2.5,
+    "Sartre": 2.5,
+    "Shroud": 2.5,
+    "Alphonse": 2.5
+  },
+  "replacements": {}
+}

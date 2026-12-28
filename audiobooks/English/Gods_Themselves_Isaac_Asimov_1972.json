@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "title": "The Gods Themselves",
+    "author": "Isaac Asimov",
+    "publication_year": "1972",
+    "language": "en"
+  },
+  "hotwords": {
+    "Frederick": 2.5,
+    "Hallam": 2.5,
+    "Peter": 2.5,
+    "Lamont": 2.5,
+    "Benjamin": 2.5,
+    "Denison": 2.5,
+    "Selene": 2.5,
+    "Lindstrom": 2.5,
+    "Dua": 2.5,
+    "Odeen": 2.5,
+    "Tritt": 2.5,
+    "Estwald": 2.5,
+    "Electron": 2.5,
+    "Pump": 2.5,
+    "Positron": 2.5,
+    "para-universe": 2.5
+  },
+  "replacements": {}
+}

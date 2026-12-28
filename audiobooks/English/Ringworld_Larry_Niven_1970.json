@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Ringworld",
+    "author": "Larry Niven",
+    "publication_year": "1970",
+    "language": "en"
+  },
+  "hotwords": {
+    "Louis": 2.5,
+    "Wu": 2.5,
+    "Speaker-to-Animals": 2.5,
+    "Chmeee": 2.5,
+    "Nessus": 2.5,
+    "Teela": 2.5,
+    "Hindmost": 2.5,
+    "Pierson": 2.5,
+    "Puppeteers": 2.5,
+    "Kzin": 2.5,
+    "Kzinti": 2.5,
+    "Ringworld": 2.5,
+    "Scrith": 2.5,
+    "Tanj": 2.5,
+    "droud": 2.5,
+    "wirehead": 2.5,
+    "Valavirgillin": 2.5,
+    "Harkabeeparolyn": 2.5,
+    "Pak": 2.5,
+    "Protector": 2.5
+  },
+  "replacements": {}
+}

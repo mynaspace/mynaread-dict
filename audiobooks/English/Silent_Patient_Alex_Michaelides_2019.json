@@ -1,0 +1,36 @@
+{
+  "_meta": {
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "publication_year": "2019",
+    "language": "en"
+  },
+  "hotwords": {
+    "Alicia": 2.5,
+    "Berenson": 2.5,
+    "Theo": 2.5,
+    "Faber": 2.5,
+    "Gabriel": 2.5,
+    "Diomedes": 2.5,
+    "Lazarus": 2.5,
+    "Christian": 2.5,
+    "Indira": 2.5,
+    "Sharma": 2.5,
+    "Yuri": 2.5,
+    "Elif": 2.5,
+    "Jean-Felix": 2.5,
+    "Martin": 2.5,
+    "Paul": 2.5,
+    "Rose": 2.5,
+    "Barbie": 2.5,
+    "Hellman": 2.5,
+    "Kathy": 2.5,
+    "Alcestis": 2.5,
+    "Euripides": 2.5,
+    "Max": 2.5,
+    "Lydia": 2.5,
+    "Vernon": 2.5,
+    "Hampstead": 2.5
+  },
+  "replacements": {}
+}

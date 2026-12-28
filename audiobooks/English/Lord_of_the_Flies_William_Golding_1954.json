@@ -1,0 +1,23 @@
+{
+  "_meta": {
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "publication_year": "1954",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ralph": 2.5,
+    "Piggy": 2.5,
+    "Jack": 2.5,
+    "Merridew": 2.5,
+    "Simon": 2.5,
+    "Roger": 2.5,
+    "Samneric": 2.5,
+    "Maurice": 2.5,
+    "Percival": 2.5,
+    "Wemys": 2.5,
+    "Madison": 2.5,
+    "Beelzebub": 2.5
+  },
+  "replacements": {}
+}

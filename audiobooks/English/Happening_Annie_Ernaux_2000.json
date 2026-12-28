@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "title": "Happening",
+    "author": "Annie Ernaux",
+    "publication_year": "2000",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ernaux": 2.5,
+    "Rouen": 2.5,
+    "Bordeaux": 2.5,
+    "Lillebonne": 2.5,
+    "Yvetot": 2.5
+  },
+  "replacements": {}
+}

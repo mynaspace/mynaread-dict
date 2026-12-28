@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "The Seven Husbands of Evelyn Hugo",
+    "author": "Taylor Jenkins Reid",
+    "publication_year": "2017",
+    "language": "en"
+  },
+  "hotwords": {
+    "Evelyn": 2.5,
+    "Hugo": 2.5,
+    "Monique": 2.5,
+    "Grant": 2.5,
+    "Celia": 2.5,
+    "James": 2.5,
+    "Harry": 2.5,
+    "Cameron": 2.5,
+    "Connor": 2.5,
+    "Ernie": 2.5,
+    "Diaz": 2.5,
+    "Don": 2.5,
+    "Adler": 2.5,
+    "Mick": 2.5,
+    "Riva": 2.5,
+    "Rex": 2.5,
+    "Max": 2.5,
+    "Girard": 2.5,
+    "Robert": 2.5,
+    "Jamison": 2.5,
+    "John": 2.5,
+    "Braverman": 2.5,
+    "Vivant": 2.5,
+    "Bette": 2.5,
+    "Davis": 2.5,
+    "Frankie": 2.5,
+    "Hollywood": 2.5,
+    "Oscars": 2.5,
+    "Cuba": 2.5
+  },
+  "replacements": {}
+}

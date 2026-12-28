@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Moonfall",
+    "author": "Sarah A. Parker",
+    "publication_year": "2024",
+    "language": "en"
+  },
+  "hotwords": {
+    "Raeve": 2.5,
+    "Kaan": 2.5,
+    "Vaegor": 2.5,
+    "Elluin": 2.5,
+    "Veya": 2.5,
+    "Essi": 2.5,
+    "Slay": 2.5,
+    "Ryk": 2.5,
+    "Kyran": 2.5,
+    "Reeve": 2.5,
+    "Maelor": 2.5,
+    "Slat": 2.5,
+    "Tyn": 2.5,
+    "Bram": 2.5,
+    "Cree": 2.5,
+    "Fey": 2.5,
+    "moonfall": 2.5
+  },
+  "replacements": {}
+}

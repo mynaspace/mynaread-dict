@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Double Star",
+    "author": "Robert A. Heinlein",
+    "publication_year": "1956",
+    "language": "en"
+  },
+  "hotwords": {
+    "Lorenzo": 2.5,
+    "Smythe": 2.5,
+    "John": 2.5,
+    "Joseph": 2.5,
+    "Bonforte": 2.5,
+    "Penny": 2.5,
+    "Russell": 2.5,
+    "Dak": 2.5,
+    "Broadbent": 2.5,
+    "Rog": 2.5,
+    "Clifton": 2.5,
+    "Martians": 2.5,
+    "Expansionist": 2.5,
+    "Kkkah": 2.5,
+    "Phobos": 2.5
+  },
+  "replacements": {}
+}

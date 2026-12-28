@@ -1,0 +1,26 @@
+{
+  "_meta": {
+    "title": "Underground",
+    "author": "Haruki Murakami",
+    "publication_year": "1997",
+    "language": "en"
+  },
+  "hotwords": {
+    "Aum": 2.5,
+    "Shinrikyo": 2.5,
+    "Shoko": 2.5,
+    "Asahara": 2.5,
+    "sarin": 2.5,
+    "Tokyo": 2.5,
+    "Kasumigaseki": 2.5,
+    "Hibiya": 2.5,
+    "Marunouchi": 2.5,
+    "Chiyoda": 2.5,
+    "Shizuko": 2.5,
+    "Akashi": 2.5,
+    "Kenichi": 2.5,
+    "Yamashita": 2.5,
+    "Takahashi": 2.5
+  },
+  "replacements": {}
+}

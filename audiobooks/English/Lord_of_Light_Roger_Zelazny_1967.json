@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Lord of Light",
+    "author": "Roger Zelazny",
+    "publication_year": "1967",
+    "language": "en"
+  },
+  "hotwords": {
+    "Sam": 2.5,
+    "Siddhartha": 2.5,
+    "Mahasamatman": 2.5,
+    "Kalkin": 2.5,
+    "Yama": 2.5,
+    "Kali": 2.5,
+    "Brahma": 2.5,
+    "Vishnu": 2.5,
+    "Shiva": 2.5,
+    "Tak": 2.5,
+    "Kubera": 2.5,
+    "Ratri": 2.5,
+    "Agni": 2.5,
+    "Nirriti": 2.5,
+    "Rild": 2.5,
+    "Rakshasa": 2.5,
+    "Mara": 2.5,
+    "Urath": 2.5
+  },
+  "replacements": {}
+}

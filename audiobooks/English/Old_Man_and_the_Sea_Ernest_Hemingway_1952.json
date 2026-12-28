@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "publication_year": "1952",
+    "language": "en"
+  },
+  "hotwords": {
+    "Santiago": 2.5,
+    "Manolin": 2.5,
+    "DiMaggio": 2.5,
+    "salao": 2.5,
+    "Cienfuegos": 2.5,
+    "Cojimar": 2.5,
+    "mako": 2.5,
+    "galanos": 2.5
+  },
+  "replacements": {}
+}

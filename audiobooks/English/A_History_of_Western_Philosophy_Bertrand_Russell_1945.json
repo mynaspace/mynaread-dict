@@ -1,0 +1,42 @@
+{
+  "_meta": {
+    "title": "A History of Western Philosophy",
+    "author": "Bertrand Russell",
+    "publication_year": "1945",
+    "language": "en"
+  },
+  "hotwords": {
+    "Thales": 2.5,
+    "Pythagoras": 2.5,
+    "Heraclitus": 2.5,
+    "Parmenides": 2.5,
+    "Empedocles": 2.5,
+    "Anaxagoras": 2.5,
+    "Democritus": 2.5,
+    "Protagoras": 2.5,
+    "Socrates": 2.5,
+    "Plato": 2.5,
+    "Aristotle": 2.5,
+    "Plotinus": 2.5,
+    "Augustine": 2.5,
+    "Aquinas": 2.5,
+    "Ockham": 2.5,
+    "Machiavelli": 2.5,
+    "Erasmus": 2.5,
+    "Descartes": 2.5,
+    "Spinoza": 2.5,
+    "Leibniz": 2.5,
+    "Locke": 2.5,
+    "Berkeley": 2.5,
+    "Hume": 2.5,
+    "Rousseau": 2.5,
+    "Kant": 2.5,
+    "Hegel": 2.5,
+    "Schopenhauer": 2.5,
+    "Nietzsche": 2.5,
+    "Bentham": 2.5,
+    "Mill": 2.5,
+    "Marx": 2.5
+  },
+  "replacements": {}
+}

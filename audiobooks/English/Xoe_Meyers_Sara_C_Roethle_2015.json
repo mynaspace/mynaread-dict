@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "Xoe Meyers",
+    "author": "Sara C. Roethle",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Xoe": 2.5,
+    "Meyers": 2.5,
+    "Maddox": 2.5,
+    "Lucian": 2.5,
+    "Zack": 2.5,
+    "Tessa": 2.5,
+    "Sam": 2.5,
+    "Nero": 2.5,
+    "Rory": 2.5,
+    "Kieran": 2.5,
+    "Cade": 2.5,
+    "Vex": 2.5,
+    "Dante": 2.5,
+    "Lilith": 2.5,
+    "Valen": 2.5,
+    "lycan": 2.5,
+    "hellhound": 2.5
+  },
+  "replacements": {}
+}

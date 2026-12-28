@@ -1,0 +1,20 @@
+{
+  "_meta": {
+    "title": "Novelist as a Vocation",
+    "author": "Haruki Murakami",
+    "publication_year": "2015",
+    "language": "en"
+  },
+  "hotwords": {
+    "Haruki": 2.5,
+    "Murakami": 2.5,
+    "Gunzo": 2.5,
+    "Akutagawa": 2.5,
+    "Chuo-koron": 2.5,
+    "Peter": 2.5,
+    "Sendagaya": 2.5,
+    "Karel": 2.5,
+    "Capek": 2.5
+  },
+  "replacements": {}
+}

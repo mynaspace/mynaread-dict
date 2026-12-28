@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "The Heaven & Earth Grocery Store",
+    "author": "James McBride",
+    "publication_year": "2023",
+    "language": "en"
+  },
+  "hotwords": {
+    "Moshe": 2.5,
+    "Ludlow": 2.5,
+    "Chona": 2.5,
+    "Dodo": 2.5,
+    "Nate": 2.5,
+    "Timblin": 2.5,
+    "Addie": 2.5,
+    "Doc": 2.5,
+    "Roberts": 2.5,
+    "Sonny": 2.5,
+    "Malachi": 2.5,
+    "Migus": 2.5,
+    "Bernice": 2.5,
+    "Pottstown": 2.5,
+    "Pennhurst": 2.5,
+    "Hemlock": 2.5,
+    "Row": 2.5,
+    "All-American": 2.5,
+    "Yiddish": 2.5,
+    "Talmud": 2.5
+  },
+  "replacements": {}
+}

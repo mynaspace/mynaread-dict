@@ -1,0 +1,24 @@
+{
+  "_meta": {
+    "title": "Men Without Women",
+    "author": "Haruki Murakami",
+    "publication_year": "2014",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kafuku": 2.5,
+    "Misaki": 2.5,
+    "Takatsuki": 2.5,
+    "Habara": 2.5,
+    "Tokai": 2.5,
+    "Kino": 2.5,
+    "Kamita": 2.5,
+    "Samsa": 2.5,
+    "Gregor": 2.5,
+    "Scheherazade": 2.5,
+    "Saab": 2.5,
+    "Hokkaido": 2.5,
+    "Kamakura": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "Mark of the Fool",
+    "author": "J. M. Clarke",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Alex": 2.5,
+    "Roth": 2.5,
+    "Selina": 2.5,
+    "Theresa": 2.5,
+    "Lu": 2.5,
+    "Claygon": 2.5,
+    "Baelin": 2.5,
+    "Khalik": 2.5,
+    "Isolde": 2.5,
+    "Brutus": 2.5,
+    "Grimloch": 2.5,
+    "Natchua": 2.5,
+    "Carey": 2.5,
+    "Thameland": 2.5,
+    "Generasi": 2.5,
+    "Uldar": 2.5,
+    "Ravener": 2.5,
+    "Mark": 2.5,
+    "Mana": 2.5,
+    "Cabal": 2.5,
+    "Aeld": 2.5,
+    "Greymoor": 2.5,
+    "dungeon": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,21 @@
+{
+  "_meta": {
+    "title": "Upgrade",
+    "author": "Blake Crouch",
+    "publication_year": "2022",
+    "language": "en"
+  },
+  "hotwords": {
+    "Logan": 2.5,
+    "Ramsay": 2.5,
+    "Kara": 2.5,
+    "Beth": 2.5,
+    "Ava": 2.5,
+    "Miriam": 2.5,
+    "Nadine": 2.5,
+    "GPA": 2.5,
+    "Gene": 2.5,
+    "CRISPR": 2.5
+  },
+  "replacements": {}
+}

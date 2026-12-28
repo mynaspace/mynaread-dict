@@ -1,0 +1,28 @@
+{
+  "_meta": {
+    "title": "The Time Traveler's Wife",
+    "author": "Audrey Niffenegger",
+    "publication_year": "2003",
+    "language": "en"
+  },
+  "hotwords": {
+    "Henry": 2.5,
+    "DeTamble": 2.5,
+    "Clare": 2.5,
+    "Abshire": 2.5,
+    "Alba": 2.5,
+    "Gomez": 2.5,
+    "Charisse": 2.5,
+    "Ingrid": 2.5,
+    "Kendrick": 2.5,
+    "Annette": 2.5,
+    "Richard": 2.5,
+    "Lucille": 2.5,
+    "Mark": 2.5,
+    "Alicia": 2.5,
+    "Newberry": 2.5,
+    "Chrono-Displacement": 2.5,
+    "chrono-impaired": 2.5
+  },
+  "replacements": {}
+}

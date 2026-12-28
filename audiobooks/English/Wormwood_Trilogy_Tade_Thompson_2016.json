@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "title": "The Wormwood Trilogy",
+    "author": "Tade Thompson",
+    "publication_year": "2016",
+    "language": "en"
+  },
+  "hotwords": {
+    "Kaaro": 2.5,
+    "Aminat": 2.5,
+    "Oyin": 2.5,
+    "Da": 2.5,
+    "Eric": 2.5,
+    "Anthony": 2.5,
+    "Femi": 2.5,
+    "Molara": 2.5,
+    "Jack": 2.5,
+    "Jacques": 2.5,
+    "Bola": 2.5,
+    "Alyssa": 2.5,
+    "Rosewater": 2.5,
+    "Wormwood": 2.5,
+    "S45": 2.5,
+    "xenosphere": 2.5,
+    "xenoforms": 2.5,
+    "sensitive": 2.5,
+    "reanimation": 2.5,
+    "Utopic": 2.5,
+    "Bicycle": 2.5,
+    "Girl": 2.5
+  },
+  "replacements": {}
+}

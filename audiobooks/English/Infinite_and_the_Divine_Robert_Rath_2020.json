@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "The Infinite and the Divine",
+    "author": "Robert Rath",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Trazyn": 2.5,
+    "Orikan": 2.5,
+    "Serenade": 2.5,
+    "Solemnace": 2.5,
+    "Necrons": 2.5,
+    "Necrontyr": 2.5,
+    "C'tan": 2.5,
+    "Deceiver": 2.5,
+    "Mephet'ran": 2.5,
+    "Aeldari": 2.5,
+    "Exodites": 2.5,
+    "Vishani": 2.5,
+    "Sautekh": 2.5,
+    "Nihilakh": 2.5,
+    "Lychguard": 2.5,
+    "Cryptek": 2.5,
+    "Chronomancer": 2.5,
+    "Phaeron": 2.5,
+    "Astrarium": 2.5,
+    "Mysterios": 2.5,
+    "Biophere": 2.5,
+    "Orks": 2.5,
+    "Genestealer": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Spin",
+    "author": "Robert Charles Wilson",
+    "publication_year": "2005",
+    "language": "en"
+  },
+  "hotwords": {
+    "Tyler": 2.5,
+    "Dupree": 2.5,
+    "Jason": 2.5,
+    "Lawton": 2.5,
+    "Diane": 2.5,
+    "E.D": 2.5,
+    "Carol": 2.5,
+    "Wun": 2.5,
+    "Ngo": 2.5,
+    "Turk": 2.5,
+    "Findley": 2.5,
+    "Lise": 2.5,
+    "Adams": 2.5,
+    "Hypotheticals": 2.5,
+    "Spin": 2.5,
+    "Martian": 2.5,
+    "Ben": 2.5,
+    "Moresby": 2.5
+  },
+  "replacements": {}
+}

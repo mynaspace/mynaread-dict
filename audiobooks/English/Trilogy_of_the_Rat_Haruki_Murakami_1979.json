@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Trilogy of the Rat",
+    "author": "Haruki Murakami",
+    "publication_year": "1979",
+    "language": "en"
+  },
+  "hotwords": {
+    "Boku": 2.5,
+    "Rat": 2.5,
+    "Jay": 2.5,
+    "Naoko": 2.5,
+    "Derek": 2.5,
+    "Hartfield": 2.5,
+    "Pinball": 2.5,
+    "Spaceship": 2.5,
+    "Junitaki": 2.5,
+    "Dolphin": 2.5,
+    "Hokkaido": 2.5,
+    "Kiki": 2.5,
+    "Yuki": 2.5,
+    "Gotanda": 2.5,
+    "Ame": 2.5,
+    "Makimura": 2.5,
+    "Hiraku": 2.5,
+    "Mei": 2.5,
+    "Dick": 2.5,
+    "North": 2.5,
+    "Sapporo": 2.5
+  },
+  "replacements": {}
+}

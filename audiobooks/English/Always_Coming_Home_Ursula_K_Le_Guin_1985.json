@@ -1,0 +1,22 @@
+{
+  "_meta": {
+    "title": "Always Coming Home",
+    "author": "Ursula K. Le Guin",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Stone": 2.5,
+    "Telling": 2.5,
+    "Kesh": 2.5,
+    "Na": 2.5,
+    "Sinshan": 2.5,
+    "Telina": 2.5,
+    "Chumo": 2.5,
+    "Condor": 2.5,
+    "heya": 2.5,
+    "Keshan": 2.5,
+    "Napa": 2.5
+  },
+  "replacements": {}
+}
