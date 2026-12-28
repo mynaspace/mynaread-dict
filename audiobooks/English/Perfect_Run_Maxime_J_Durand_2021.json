@@ -1,0 +1,37 @@
+{
+  "_meta": {
+    "title": "The Perfect Run",
+    "author": "Maxime J. Durand",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Amato": 2.5,
+    "Angelo": 2.5,
+    "Augustus": 2.5,
+    "Balmung": 2.5,
+    "Chronos": 2.5,
+    "Dynamis": 2.5,
+    "Flamel": 2.5,
+    "Hector": 2.5,
+    "Len": 2.5,
+    "Livia": 2.5,
+    "Maelstrom": 2.5,
+    "Monaco": 2.5,
+    "Mordred": 2.5,
+    "Nero": 2.5,
+    "Neuroi": 2.5,
+    "Orichalcum": 2.5,
+    "Pluto": 2.5,
+    "Quicksave": 2.5,
+    "Roberto": 2.5,
+    "Romano": 2.5,
+    "Ryan": 2.5,
+    "Sarin": 2.5,
+    "Ulysses": 2.5,
+    "Valkyrie": 2.5,
+    "Vance": 2.5,
+    "Vulcan": 2.5
+  },
+  "replacements": {}
+}

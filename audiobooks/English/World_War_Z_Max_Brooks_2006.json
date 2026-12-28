@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "World War Z",
+    "author": "Max Brooks",
+    "publication_year": "2006",
+    "language": "en"
+  },
+  "hotwords": {
+    "Ackerman": 2.5,
+    "Al-Qarawiyyin": 2.5,
+    "Breckenridge": 2.5,
+    "Chongqing": 2.5,
+    "Dachang": 2.5,
+    "D'Ambrosia": 2.5,
+    "Faisal": 2.5,
+    "Grover": 2.5,
+    "Jurgen": 2.5,
+    "Kondo": 2.5,
+    "Kwang": 2.5,
+    "Lobo": 2.5,
+    "Mets": 2.5,
+    "Nury": 2.5,
+    "Phalanx": 2.5,
+    "Quisling": 2.5,
+    "Redeker": 2.5,
+    "Saladin": 2.5,
+    "Schuyler": 2.5,
+    "Shatner": 2.5,
+    "Sinclair": 2.5,
+    "Solanum": 2.5,
+    "Tate": 2.5,
+    "Tomonaga": 2.5,
+    "Vainio": 2.5,
+    "Warmbrunn": 2.5,
+    "Whacko": 2.5,
+    "Yonkers": 2.5,
+    "Zack": 2.5
+  },
+  "replacements": {}
+}

@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "title": "Rivers of London",
+    "author": "Ben Aaronovitch",
+    "publication_year": "2011",
+    "language": "en"
+  },
+  "hotwords": {
+    "Abigail": 2.5,
+    "Beverley": 2.5,
+    "Cavendish": 2.5,
+    "Effra": 2.5,
+    "Faceless": 2.5,
+    "Guleed": 2.5,
+    "Henley": 2.5,
+    "Isis": 2.5,
+    "Kamara": 2.5,
+    "Lesley": 2.5,
+    "Molly": 2.5,
+    "Nightingale": 2.5,
+    "Oberon": 2.5,
+    "Oxley": 2.5,
+    "Peter": 2.5,
+    "Sahra": 2.5,
+    "Seawoll": 2.5,
+    "Stephanopoulos": 2.5,
+    "Thames": 2.5,
+    "Toby": 2.5,
+    "Tyburn": 2.5,
+    "Varvara": 2.5,
+    "Walbrook": 2.5,
+    "Zach": 2.5
+  },
+  "replacements": {}
+}

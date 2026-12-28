@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "title": "Blood Meridian",
+    "author": "Cormac McCarthy",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Bathcat": 2.5,
+    "Chihuahua": 2.5,
+    "Comanche": 2.5,
+    "Delawares": 2.5,
+    "Glanton": 2.5,
+    "Holden": 2.5,
+    "Jackson": 2.5,
+    "Janie": 2.5,
+    "McGill": 2.5,
+    "Nacogdoches": 2.5,
+    "Shelby": 2.5,
+    "Sonora": 2.5,
+    "Sproule": 2.5,
+    "Tate": 2.5,
+    "Tobin": 2.5,
+    "Toadvine": 2.5,
+    "Trias": 2.5,
+    "Tucson": 2.5,
+    "Vandiemenlander": 2.5,
+    "Webster": 2.5,
+    "Yuma": 2.5
+  },
+  "replacements": {}
+}

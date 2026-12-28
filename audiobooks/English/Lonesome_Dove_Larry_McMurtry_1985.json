@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "Lonesome Dove",
+    "author": "Larry McMurtry",
+    "publication_year": "1985",
+    "language": "en"
+  },
+  "hotwords": {
+    "Augie": 2.5,
+    "Augustus": 2.5,
+    "Bolivar": 2.5,
+    "Clara": 2.5,
+    "Deets": 2.5,
+    "Dobbs": 2.5,
+    "Elmira": 2.5,
+    "Gus": 2.5,
+    "Jake": 2.5,
+    "Lorena": 2.5,
+    "McCrae": 2.5,
+    "Mox": 2.5,
+    "Newt": 2.5,
+    "Ogallala": 2.5,
+    "Po": 2.5,
+    "Roscoe": 2.5,
+    "Suggs": 2.5,
+    "Xavier": 2.5
+  },
+  "replacements": {}
+}

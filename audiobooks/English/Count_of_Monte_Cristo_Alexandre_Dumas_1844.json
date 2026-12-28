@@ -1,0 +1,40 @@
+{
+  "_meta": {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "publication_year": "1844",
+    "language": "en"
+  },
+  "hotwords": {
+    "Abbe": 2.5,
+    "Albert": 2.5,
+    "Andrea": 2.5,
+    "Benedetto": 2.5,
+    "Bertuccio": 2.5,
+    "Beauchamp": 2.5,
+    "Busoni": 2.5,
+    "Caderousse": 2.5,
+    "Cavalcanti": 2.5,
+    "Chateau": 2.5,
+    "Danglars": 2.5,
+    "Dantes": 2.5,
+    "Debray": 2.5,
+    "Edmond": 2.5,
+    "Eugenie": 2.5,
+    "Faria": 2.5,
+    "Fernand": 2.5,
+    "Franz": 2.5,
+    "Gaspard": 2.5,
+    "Haydee": 2.5,
+    "Heloise": 2.5,
+    "Jacopo": 2.5,
+    "Maximilien": 2.5,
+    "Mercedes": 2.5,
+    "Mondego": 2.5,
+    "Morcerf": 2.5,
+    "Morrel": 2.5,
+    "Noirtier": 2.5,
+    "Villefort": 2.5
+  },
+  "replacements": {}
+}

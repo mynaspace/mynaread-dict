@@ -1,0 +1,34 @@
+{
+  "_meta": {
+    "title": "Stormweaver",
+    "author": "Bryce O'Connor and Luke Chmilenko",
+    "publication_year": "2020",
+    "language": "en"
+  },
+  "hotwords": {
+    "Aria": 2.5,
+    "Astra": 2.5,
+    "Aten": 2.5,
+    "CAD": 2.5,
+    "Carmine": 2.5,
+    "Carrison": 2.5,
+    "Cashe": 2.5,
+    "Galens": 2.5,
+    "ISC": 2.5,
+    "Kamiya": 2.5,
+    "Kestrel": 2.5,
+    "Laurent": 2.5,
+    "Lennon": 2.5,
+    "Logan": 2.5,
+    "MIND": 2.5,
+    "Rama": 2.5,
+    "Rei": 2.5,
+    "Reidon": 2.5,
+    "Shido": 2.5,
+    "Sidorov": 2.5,
+    "Sol": 2.5,
+    "Valera": 2.5,
+    "Vysetrium": 2.5
+  },
+  "replacements": {}
+}

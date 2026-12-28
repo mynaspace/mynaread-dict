@@ -1,0 +1,31 @@
+{
+  "_meta": {
+    "title": "Between Two Fires",
+    "author": "Christopher Buehlman",
+    "publication_year": "2012",
+    "language": "en"
+  },
+  "hotwords": {
+    "Avignon": 2.5,
+    "Clement": 2.5,
+    "Delphine": 2.5,
+    "Gaston": 2.5,
+    "Gilles": 2.5,
+    "Guillaume": 2.5,
+    "Henri": 2.5,
+    "Hugues": 2.5,
+    "Jean": 2.5,
+    "Lille": 2.5,
+    "Lucifer": 2.5,
+    "Matthieu": 2.5,
+    "Normandy": 2.5,
+    "Orleans": 2.5,
+    "Père": 2.5,
+    "Pont": 2.5,
+    "Robert": 2.5,
+    "Rouen": 2.5,
+    "Satan": 2.5,
+    "Thomas": 2.5
+  },
+  "replacements": {}
+}

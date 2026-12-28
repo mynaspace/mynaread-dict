@@ -1,0 +1,29 @@
+{
+  "_meta": {
+    "title": "The Blacktongue Thief",
+    "author": "Christopher Buehlman",
+    "publication_year": "2021",
+    "language": "en"
+  },
+  "hotwords": {
+    "Alhamad": 2.5,
+    "Antea": 2.5,
+    "Bala": 2.5,
+    "Corvid": 2.5,
+    "Galt": 2.5,
+    "Galva": 2.5,
+    "Ispanthia": 2.5,
+    "Kinch": 2.5,
+    "Lyth": 2.5,
+    "Moira": 2.5,
+    "Na": 2.5,
+    "Norrigal": 2.5,
+    "Oakhaven": 2.5,
+    "Oren": 2.5,
+    "Shanna": 2.5,
+    "Trist": 2.5,
+    "Uth": 2.5,
+    "Zat": 2.5
+  },
+  "replacements": {}
+}
